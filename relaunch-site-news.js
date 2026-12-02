@@ -69,6 +69,40 @@ window.K2040_SITE_NEWS = [
     }
   },
   {
+    "id": "gaming-pinup-mayhem-playboy",
+    "projectId": "game-projects",
+    "date": "2026-11-30",
+    "pinned": false,
+    "href": "/gaming/news/pinup-mayhem-playboy/",
+    "strings": {
+      "en": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Pin-Up Magazine Mayhem — Playboy",
+        "summary": "Eight pin-up magazine editions with new HD front and back artwork."
+      },
+      "de": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Pin-Up Magazine Mayhem — Playboy",
+        "summary": "Acht Pin-up-Magazinausgaben mit neuen HD-Vorder- und Rückseiten."
+      },
+      "pt-PT": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Pin-Up Magazine Mayhem — Playboy",
+        "summary": "Oito edições de revistas pin-up com novas capas e contracapas HD."
+      },
+      "es": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Pin-Up Magazine Mayhem — Playboy",
+        "summary": "Ocho ediciones de revistas pin-up con nuevas portadas y contraportadas HD."
+      },
+      "fr": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Pin-Up Magazine Mayhem — Playboy",
+        "summary": "Huit éditions de magazines pin-up avec de nouvelles couvertures HD."
+      }
+    }
+  },
+  {
     "id": "gaming-pinup-skillbooks",
     "projectId": "game-projects",
     "date": "2026-11-28",

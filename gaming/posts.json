@@ -339,5 +339,90 @@
         }
       }
     ]
+  },
+  {
+    "slug": "pinup-mayhem-playboy",
+    "date": "2026-11-30",
+    "mod": "pinup-mayhem-playboy",
+    "translations": {
+      "en": {
+        "title": "Fallout 4: Pin-Up Magazine Mayhem — Playboy",
+        "excerpt": "Eight pin-up magazine editions with new HD front and back artwork.",
+        "paragraphs": [
+          "New front and back illustrations for all eight editions of Magazine Mayhem: Playboy by Nivea. Choose pristine artwork with clean models or weathered artwork using the original models. Both use HD textures.",
+          "Requires the original mod. Original collectibles and distribution remain unchanged. The previews show AI-generated cover illustrations, not gameplay screenshots."
+        ]
+      },
+      "de": {
+        "title": "Fallout 4: Pin-Up Magazine Mayhem — Playboy",
+        "excerpt": "Acht Pin-up-Magazinausgaben mit neuen HD-Vorder- und Rückseiten.",
+        "paragraphs": [
+          "Neue Vorder- und Rückseiten für alle acht Ausgaben von Magazine Mayhem: Playboy von Nivea. Wähle saubere Cover mit neuen Modellen oder gealterte Cover mit den Originalmodellen. Beide nutzen HD-Texturen.",
+          "Die Originalmod wird benötigt. Sammelobjekte und Verteilung bleiben unverändert. Die Vorschauen zeigen KI-generierte Cover, keine Spielscreenshot."
+        ]
+      },
+      "pt-PT": {
+        "title": "Fallout 4: Pin-Up Magazine Mayhem — Playboy",
+        "excerpt": "Oito edições de revistas pin-up com novas capas e contracapas HD.",
+        "paragraphs": [
+          "Novas capas e contracapas para as oito edições de Magazine Mayhem: Playboy de Nivea. Escolhe capas intactas com modelos limpos ou envelhecidas com os modelos originais. Ambas usam texturas HD.",
+          "Requer o mod original. Os colecionáveis e a distribuição mantêm-se. As imagens mostram ilustrações geradas por IA, não capturas do jogo."
+        ]
+      },
+      "es": {
+        "title": "Fallout 4: Pin-Up Magazine Mayhem — Playboy",
+        "excerpt": "Ocho ediciones de revistas pin-up con nuevas portadas y contraportadas HD.",
+        "paragraphs": [
+          "Nuevas portadas y contraportadas para las ocho ediciones de Magazine Mayhem: Playboy de Nivea. Elige portadas nuevas con modelos limpios o envejecidas con los modelos originales. Ambas usan texturas HD.",
+          "Requiere el mod original. Los coleccionables y su distribución no cambian. Las imágenes muestran ilustraciones generadas por IA, no capturas del juego."
+        ]
+      },
+      "fr": {
+        "title": "Fallout 4: Pin-Up Magazine Mayhem — Playboy",
+        "excerpt": "Huit éditions de magazines pin-up avec de nouvelles couvertures HD.",
+        "paragraphs": [
+          "Nouvelles couvertures pour les huit éditions de Magazine Mayhem: Playboy de Nivea. Choisissez des couvertures neuves avec des modèles propres ou vieillies avec les modèles originaux. Les deux utilisent des textures HD.",
+          "Le mod original est requis. Les objets de collection et leur distribution restent inchangés. Les aperçus montrent des illustrations générées par IA, non des captures en jeu."
+        ]
+      }
+    },
+    "artwork": [
+      {
+        "src": "/assets/gaming/pinup-mayhem-marylinn.webp",
+        "width": 1024,
+        "height": 1536,
+        "caption": {
+          "en": "December 1953 — Marylinn",
+          "de": "December 1953 — Marylinn",
+          "pt-PT": "December 1953 — Marylinn",
+          "es": "December 1953 — Marylinn",
+          "fr": "December 1953 — Marylinn"
+        }
+      },
+      {
+        "src": "/assets/gaming/pinup-mayhem-back-1953.webp",
+        "width": 1024,
+        "height": 1536,
+        "caption": {
+          "en": "December 1953 — reverse",
+          "de": "December 1953 — reverse",
+          "pt-PT": "December 1953 — reverse",
+          "es": "December 1953 — reverse",
+          "fr": "December 1953 — reverse"
+        }
+      },
+      {
+        "src": "/assets/gaming/pinup-mayhem-back-1954.webp",
+        "width": 1024,
+        "height": 1536,
+        "caption": {
+          "en": "March 1954 — reverse",
+          "de": "March 1954 — reverse",
+          "pt-PT": "March 1954 — reverse",
+          "es": "March 1954 — reverse",
+          "fr": "March 1954 — reverse"
+        }
+      }
+    ]
   }
 ]
