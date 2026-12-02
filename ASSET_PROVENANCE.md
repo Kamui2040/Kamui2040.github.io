@@ -107,3 +107,12 @@ Owner-selected AI-generated cover illustrations, composed with the approved K204
 - `assets/gaming/pinup-turntlogic-promo.webp` — 1920 × 1080; SHA-256 `d4b0c6bed259a7c23262929a339ba1ea082e25b99c7d09318a4cf8e3341b8e45`.
 - `assets/gaming/pinup-turntlogic-central-boston.webp` — 1080 × 1350; SHA-256 `32c13ed6c2797a2829937c93c54be2fe5dbc244a747e7156f328a91608916668`.
 - `assets/gaming/pinup-turntlogic-reconnaissance.webp` — 1080 × 1350; SHA-256 `5870bbbbe080237277497b0f1a1e1620b9ce730d59a88f7c3751856466c5db7b`.
+
+## Magazine Mayhem — Playboy media
+
+Owner-selected existing AI-generated artwork, with the approved K2040 frame and wordmark reused in the promotional composition. Full covers, no cropping or newly generated artwork.
+
+- `assets/gaming/pinup-mayhem-promo.webp` — SHA-256 `4e0548161ebd51c2953f503d9d31979ca53b43b47702c0ae194150074ac2e592`.
+- `assets/gaming/pinup-mayhem-marylinn.webp` — SHA-256 `3f6d7ed5430fc9b26c97f34185ed119a2be73dda82919c81722ad49fc614e0f2`.
+- `assets/gaming/pinup-mayhem-back-1953.webp` — SHA-256 `54a185cada2e2ce64bcd070f6ec83f7b6aa643c5dfc3e5e6aaf74334085f2182`.
+- `assets/gaming/pinup-mayhem-back-1954.webp` — SHA-256 `0526cf4c8051deed4dd6cddded7eab61e5d17ee3067c74c202362a0e352d1319`.

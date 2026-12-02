@@ -837,6 +837,54 @@
           "text": "Initial release: 63 publications across seven original collections, pristine and weathered finishes, optional FIS names."
         }
       ]
+    },
+    {
+      "slug": "pinup-mayhem-playboy",
+      "game": "fallout4",
+      "title": "K2040 Pin-Up Magazine Mayhem — Playboy",
+      "nexus": "https://www.nexusmods.com/fallout4/mods/112026",
+      "description": {
+        "en": "Eight pin-up magazine editions with new HD front and back artwork.",
+        "de": "Acht Pin-up-Magazinausgaben mit neuen HD-Vorder- und Rückseiten.",
+        "pt-PT": "Oito edições de revistas pin-up com novas capas e contracapas HD.",
+        "es": "Ocho ediciones de revistas pin-up con nuevas portadas y contraportadas HD.",
+        "fr": "Huit éditions de magazines pin-up avec de nouvelles couvertures HD."
+      },
+      "images": [],
+      "feature_post": "pinup-mayhem-playboy",
+      "related_mods": [
+        "pinup-magazines",
+        "pinup-magazines-standalone",
+        "pinup-skillbooks",
+        "pinup-turntlogic"
+      ],
+      "overview": {
+        "en": [
+          "New front and back illustrations for all eight editions of Magazine Mayhem: Playboy by Nivea. Choose pristine artwork with clean models or weathered artwork using the original models. Both use HD textures.",
+          "Requires the original mod. Original collectibles and distribution remain unchanged. The previews show AI-generated cover illustrations, not gameplay screenshots."
+        ],
+        "de": [
+          "Neue Vorder- und Rückseiten für alle acht Ausgaben von Magazine Mayhem: Playboy von Nivea. Wähle saubere Cover mit neuen Modellen oder gealterte Cover mit den Originalmodellen. Beide nutzen HD-Texturen.",
+          "Die Originalmod wird benötigt. Sammelobjekte und Verteilung bleiben unverändert. Die Vorschauen zeigen KI-generierte Cover, keine Spielscreenshot."
+        ],
+        "pt-PT": [
+          "Novas capas e contracapas para as oito edições de Magazine Mayhem: Playboy de Nivea. Escolhe capas intactas com modelos limpos ou envelhecidas com os modelos originais. Ambas usam texturas HD.",
+          "Requer o mod original. Os colecionáveis e a distribuição mantêm-se. As imagens mostram ilustrações geradas por IA, não capturas do jogo."
+        ],
+        "es": [
+          "Nuevas portadas y contraportadas para las ocho ediciones de Magazine Mayhem: Playboy de Nivea. Elige portadas nuevas con modelos limpios o envejecidas con los modelos originales. Ambas usan texturas HD.",
+          "Requiere el mod original. Los coleccionables y su distribución no cambian. Las imágenes muestran ilustraciones generadas por IA, no capturas del juego."
+        ],
+        "fr": [
+          "Nouvelles couvertures pour les huit éditions de Magazine Mayhem: Playboy de Nivea. Choisissez des couvertures neuves avec des modèles propres ou vieillies avec les modèles originaux. Les deux utilisent des textures HD.",
+          "Le mod original est requis. Les objets de collection et leur distribution restent inchangés. Les aperçus montrent des illustrations générées par IA, non des captures en jeu."
+        ]
+      },
+      "promo": {
+        "src": "/assets/gaming/pinup-mayhem-promo.webp",
+        "width": 1920,
+        "height": 1080
+      }
     }
   ]
 }
