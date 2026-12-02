@@ -17,3 +17,5 @@ Only explicitly released fiction, approved illustrations and verified edition li
 Preserve the physical page-turn animation in paged Reader layouts, with left/right page and adjacent-space navigation. Ignore text selections, contextual Lexicon terms and other controls; keep continuous reading and reduced-motion preferences free of page-turn animation. Validate the animation and navigation in a real browser before accepting Reader changes.
 
 Keep immersive reading optional and preserve semantic reading position when entering or leaving it. Top and bottom controls reveal without repaginating on hover; keyboard and touch users must retain access. Contextual quick previews use only the selected entry’s current spoiler-filtered name and summary; the existing click opens its full visible details.
+
+Fallout 4 pin-up promotional compositions use the existing monochrome Vault 111 backdrop; preserve the approved cover artwork, framing and proportions. Individual unframed cover previews remain unchanged.
