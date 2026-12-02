@@ -35,6 +35,40 @@ window.K2040_SITE_NEWS = [
     }
   },
   {
+    "id": "gaming-pinup-turntlogic",
+    "projectId": "game-projects",
+    "date": "2026-12-02",
+    "pinned": false,
+    "href": "/gaming/news/pinup-turntlogic/",
+    "strings": {
+      "en": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: TurntLogic Collection released",
+        "summary": "63 pin-up covers for seven TurntLogic magazine and book collections."
+      },
+      "de": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: TurntLogic Collection erschienen",
+        "summary": "63 Pin-up-Cover für sieben Magazin- und Buchsammlungen von TurntLogic."
+      },
+      "pt-PT": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: TurntLogic Collection disponível",
+        "summary": "63 capas pin-up para sete coleções de revistas e livros de TurntLogic."
+      },
+      "es": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: TurntLogic Collection disponible",
+        "summary": "63 portadas pin-up para siete colecciones de revistas y libros de TurntLogic."
+      },
+      "fr": {
+        "category": "Fallout 4",
+        "title": "Fallout 4 : sortie de TurntLogic Collection",
+        "summary": "63 couvertures pin-up pour sept collections de magazines et de livres de TurntLogic."
+      }
+    }
+  },
+  {
     "id": "gaming-pinup-skillbooks",
     "projectId": "game-projects",
     "date": "2026-11-28",
