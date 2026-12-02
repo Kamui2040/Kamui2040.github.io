@@ -92,3 +92,10 @@ Almendra Regular by Ana Sanfelippo, distributed unmodified under SIL Open Font L
 ### Released reader content
 
 The English and German reader editions, curated Lexicon and contextual reference annotations contain the approved revised Volume 1 text, Lexicon and curated annotations. The ten chapter illustrations retain the original approved files. The public book manifest omits private manuscript source metadata; the afterword retains its text with its link updated to the current Library portal. The integrity manifest records the transferred files. Prototype geography, timeline and unpublished material are not included.
+
+## Pin-Up Skill Books release media
+
+AI-generated original cover illustrations selected by the creator, composed using the existing K2040 brand. Complete selected cover artwork, proportionally scaled without cropping; not gameplay. Source masters remain private.
+
+- `assets/gaming/pinup-skillbooks-promo.webp` — 1920 × 1080; SHA-256 `51b7c9b5022f698480f4a42321c112551b0fbdf6f4de16a330e16c5aebb703d1`.
+- `assets/gaming/pinup-skillbooks-preview.webp` — 1920 × 1080; SHA-256 `902d11ba8b8a72a21d1e901691c12c2f0d09c6fc4025ad8b7b39b5ed95c3dbec`.
