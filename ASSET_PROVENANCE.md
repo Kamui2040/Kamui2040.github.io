@@ -27,9 +27,9 @@ Owner-approved promotional illustrations. The magazine compositions use existing
 The owner-selected final standalone release compositions: one separate branded promotional thumbnail and three ordered gallery previews. Original artwork, proportions, typography and corner frames are preserved in WebP derivatives. These are promotional compositions, not gameplay screenshots.
 
 - `assets/gaming/pinup-standalone-promo.webp` — 1920 × 1080; SHA-256 `d6ae99a09866158e64eb8fe0d8022b2994edb0a8d2da0d18e3115a7182ee967a`; source PNG SHA-256 `c1ad5dad4109502f075f68f04e6d7d17996e1345fe77b7c54526de8ca48ea55b`.
-- `assets/gaming/pinup-standalone-pulp-adventures.webp` — 1920 × 1080; SHA-256 `08a7c3f3e7c0b93192ab422fbc4e74b2ab9fa46c803b0f0c94aa3844b2d52ac1`; source PNG SHA-256 `ca20594aac49e2cf3c51e0891d90047d7f3527ba342172c74e848f3b0e85b198`.
-- `assets/gaming/pinup-standalone-retro-life-and-science.webp` — 1920 × 1080; SHA-256 `558ea5dba908a7168086087ff3ef3261810cadeb79e127c59a8451da14d7f98c`; source PNG SHA-256 `2d4f41b5cb015ac411fb8d8b7d54bbcda398fc48b9c1423919efd40ccd6bce8d`.
-- `assets/gaming/pinup-standalone-life-in-the-wasteland.webp` — 1920 × 1080; SHA-256 `c55b69f2bb096f48a4d38f15f9849ddbac6aad1d2e26d438e5c11e442c3e8a95`; source PNG SHA-256 `d9706f68e3ab8fe1afb7def4bb71baa6eb7da8fd4b79d3b38a365fa9fd78f9ab`.
+- `assets/gaming/pinup-standalone-pulp-adventures.webp` — 1920 × 1080; SHA-256 `d60b17ded02ffb861854cffe72cae908bbd4074779f285767343420d0e4943f5`; source PNG SHA-256 `ca20594aac49e2cf3c51e0891d90047d7f3527ba342172c74e848f3b0e85b198`.
+- `assets/gaming/pinup-standalone-retro-life-and-science.webp` — 1920 × 1080; SHA-256 `900e86b62ad8f1be91b8f87b2334dee71fd04038fef3ef49af90c047932d7c3d`; source PNG SHA-256 `2d4f41b5cb015ac411fb8d8b7d54bbcda398fc48b9c1423919efd40ccd6bce8d`.
+- `assets/gaming/pinup-standalone-life-in-the-wasteland.webp` — 1920 × 1080; SHA-256 `b362452388649af48cb3269a8226b5b06645feff7504fbdfbfdab5f714d458cc`; source PNG SHA-256 `d9706f68e3ab8fe1afb7def4bb71baa6eb7da8fd4b79d3b38a365fa9fd78f9ab`.
 
 ## Restored gaming catalogue media
 
@@ -97,8 +97,8 @@ The English and German reader editions, curated Lexicon and contextual reference
 
 AI-generated original cover illustrations selected by the creator, composed using the existing K2040 brand. Complete selected cover artwork, proportionally scaled without cropping; not gameplay. Source masters remain private.
 
-- `assets/gaming/pinup-skillbooks-promo.webp` — 1920 × 1080; SHA-256 `51b7c9b5022f698480f4a42321c112551b0fbdf6f4de16a330e16c5aebb703d1`.
-- `assets/gaming/pinup-skillbooks-preview.webp` — 1920 × 1080; SHA-256 `902d11ba8b8a72a21d1e901691c12c2f0d09c6fc4025ad8b7b39b5ed95c3dbec`.
+- `assets/gaming/pinup-skillbooks-promo.webp` — 1920 × 1080; SHA-256 `45e0afcc34abc08d2dee06594ca3e840901a7db3f3487bb6093e728c10274498`.
+- `assets/gaming/pinup-skillbooks-preview.webp` — 1920 × 1080; SHA-256 `8ad0371f4f0737f10db045a8a5173221d0e2d564945eb43e1b03ffd3cb7fe925`.
 
 ## TurntLogic Collection release media
 
@@ -112,7 +112,11 @@ Owner-selected AI-generated cover illustrations, composed with the approved K204
 
 Owner-selected existing AI-generated artwork, with the approved K2040 frame and wordmark reused in the promotional composition. Full covers, no cropping or newly generated artwork.
 
-- `assets/gaming/pinup-mayhem-promo.webp` — SHA-256 `4e0548161ebd51c2953f503d9d31979ca53b43b47702c0ae194150074ac2e592`.
+- `assets/gaming/pinup-mayhem-promo.webp` — SHA-256 `34ff22be4b41706c61923abe71912579a7e1bfd4d9b08e754190f29a6563c4db`.
 - `assets/gaming/pinup-mayhem-marylinn.webp` — SHA-256 `3f6d7ed5430fc9b26c97f34185ed119a2be73dda82919c81722ad49fc614e0f2`.
 - `assets/gaming/pinup-mayhem-back-1953.webp` — SHA-256 `54a185cada2e2ce64bcd070f6ec83f7b6aa643c5dfc3e5e6aaf74334085f2182`.
 - `assets/gaming/pinup-mayhem-back-1954.webp` — SHA-256 `0526cf4c8051deed4dd6cddded7eab61e5d17ee3067c74c202362a0e352d1319`.
+
+## Vault 111 composition consistency
+
+Six previously flat-background website compositions now use the same monochrome Vault 111 backdrop as the standalone promotional thumbnail. Existing full-cover rectangles are pixel-identical to their previous website exports; the existing lettering and corner frames are retained. Individual cover previews and compositions already using Vault 111 remain unchanged.
