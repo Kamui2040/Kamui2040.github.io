@@ -195,5 +195,71 @@
         }
       }
     ]
+  },
+  {
+    "slug": "pinup-skillbooks",
+    "date": "2026-11-28",
+    "mod": "pinup-skillbooks",
+    "translations": {
+      "en": {
+        "title": "Fallout 4: Pin-Up Skill Books released",
+        "excerpt": "11 pin-up book and magazine covers, with replacer and standalone options.",
+        "paragraphs": [
+          "My new Fallout 4 mod redesigns 11 covers from Perk Magazines and Books, with matching backs and spines. Choose the replacer to retain the original perks, or standalone collectibles without perks. The replacer requires the original mod by El Ha, uploaded by Zorkaz.",
+          "Both editions share one installer, with pristine and weathered finishes and standard or HD textures. Tested on Fallout 4 1.10.163; other versions are untested. See the official release for requirements and optional distribution.",
+          "The previews show selected complete AI-generated covers, not gameplay screenshots."
+        ]
+      },
+      "de": {
+        "title": "Fallout 4: Pin-Up Skill Books erschienen",
+        "excerpt": "11 Pin-up-Buch- und Magazincover, als Replacer oder Standalone.",
+        "paragraphs": [
+          "Meine neue Fallout-4-Mod gestaltet 11 Cover aus Perk Magazines and Books neu, mit passenden Rückseiten und Buchrücken. Der Replacer behält die Originalboni bei. Die Standalone-Version bietet eigenständige Sammelobjekte ohne Boni. Der Replacer benötigt die Originalmod von El Ha, hochgeladen von Zorkaz.",
+          "Beide Varianten nutzen einen Installer mit sauberer oder gealterter Optik und Standard- oder HD-Texturen. Getestet mit Fallout 4 1.10.163; andere Versionen wurden nicht getestet. Voraussetzungen und optionale Verteilung stehen auf der Modseite.",
+          "Die Vorschauen zeigen ausgewählte vollständige KI-generierte Cover, keine Screenshots aus dem Spiel."
+        ]
+      },
+      "pt-PT": {
+        "title": "Fallout 4: Pin-Up Skill Books disponível",
+        "excerpt": "11 capas pin-up de livros e revistas, com opções de substituição ou edição independente.",
+        "paragraphs": [
+          "O meu novo mod para Fallout 4 redesenha 11 capas de Perk Magazines and Books, com contracapas e lombadas a condizer. A substituição mantém os benefícios originais; a edição independente acrescenta colecionáveis sem benefícios. A substituição requer o mod original de El Ha, publicado por Zorkaz.",
+          "As duas edições partilham um instalador, com acabamentos intactos ou envelhecidos e texturas normais ou HD. Testado no Fallout 4 1.10.163; outras versões não foram testadas. Consulta os requisitos e a distribuição opcional na página do mod.",
+          "As imagens mostram capas completas selecionadas, geradas por IA, não capturas do jogo."
+        ]
+      },
+      "es": {
+        "title": "Fallout 4: Pin-Up Skill Books ya disponible",
+        "excerpt": "11 portadas pin-up de libros y revistas, con opciones de reemplazo o edición independiente.",
+        "paragraphs": [
+          "Mi nuevo mod para Fallout 4 rediseña 11 portadas de Perk Magazines and Books, con contraportadas y lomos a juego. El reemplazo conserva las ventajas originales; la edición independiente añade coleccionables sin ventajas. El reemplazo requiere el mod original de El Ha, subido por Zorkaz.",
+          "Ambas ediciones comparten un instalador, con acabados nuevos o envejecidos y texturas estándar o HD. Probado en Fallout 4 1.10.163; no se han probado otras versiones. Consulta los requisitos y la distribución opcional en la página del mod.",
+          "Las imágenes muestran una selección de portadas completas generadas por IA, no capturas del juego."
+        ]
+      },
+      "fr": {
+        "title": "Fallout 4 : sortie de Pin-Up Skill Books",
+        "excerpt": "11 couvertures pin-up de livres et de magazines, en remplacement ou en édition autonome.",
+        "paragraphs": [
+          "Mon nouveau mod pour Fallout 4 redessine 11 couvertures de Perk Magazines and Books, avec dos et quatrièmes de couverture assortis. Le remplacement conserve les avantages d’origine ; l’édition autonome ajoute des objets de collection sans avantages. Le remplacement nécessite le mod original d’El Ha, mis en ligne par Zorkaz.",
+          "Les deux éditions partagent un installateur, avec des finitions neuves ou vieillies et des textures standard ou HD. Testé sur Fallout 4 1.10.163 ; les autres versions n’ont pas été testées. Consultez les prérequis et la distribution facultative sur la page du mod.",
+          "Les images montrent une sélection de couvertures complètes générées par IA, et non des captures en jeu."
+        ]
+      }
+    },
+    "artwork": [
+      {
+        "src": "/assets/gaming/pinup-skillbooks-preview.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": {
+          "en": "Science Front and Charisma — full covers",
+          "de": "Science Front und Charisma – vollständige Cover",
+          "pt-PT": "Science Front e Charisma — capas completas",
+          "es": "Science Front y Charisma — portadas completas",
+          "fr": "Science Front et Charisma — couvertures complètes"
+        }
+      }
+    ]
   }
 ]

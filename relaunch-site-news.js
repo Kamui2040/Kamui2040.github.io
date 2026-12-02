@@ -35,6 +35,40 @@ window.K2040_SITE_NEWS = [
     }
   },
   {
+    "id": "gaming-pinup-skillbooks",
+    "projectId": "game-projects",
+    "date": "2026-11-28",
+    "pinned": false,
+    "href": "/gaming/news/pinup-skillbooks/",
+    "strings": {
+      "en": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Pin-Up Skill Books released",
+        "summary": "11 pin-up book and magazine covers, with replacer and standalone options."
+      },
+      "de": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Pin-Up Skill Books erschienen",
+        "summary": "11 Pin-up-Buch- und Magazincover, als Replacer oder Standalone."
+      },
+      "pt-PT": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Pin-Up Skill Books disponível",
+        "summary": "11 capas pin-up de livros e revistas, com opções de substituição ou edição independente."
+      },
+      "es": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Pin-Up Skill Books ya disponible",
+        "summary": "11 portadas pin-up de libros y revistas, con opciones de reemplazo o edición independiente."
+      },
+      "fr": {
+        "category": "Fallout 4",
+        "title": "Fallout 4 : sortie de Pin-Up Skill Books",
+        "summary": "11 couvertures pin-up de livres et de magazines, en remplacement ou en édition autonome."
+      }
+    }
+  },
+  {
     "id": "gaming-pinup-magazines-standalone",
     "projectId": "game-projects",
     "date": "2026-11-25",
