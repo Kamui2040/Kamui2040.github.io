@@ -99,3 +99,11 @@ AI-generated original cover illustrations selected by the creator, composed usin
 
 - `assets/gaming/pinup-skillbooks-promo.webp` — 1920 × 1080; SHA-256 `51b7c9b5022f698480f4a42321c112551b0fbdf6f4de16a330e16c5aebb703d1`.
 - `assets/gaming/pinup-skillbooks-preview.webp` — 1920 × 1080; SHA-256 `902d11ba8b8a72a21d1e901691c12c2f0d09c6fc4025ad8b7b39b5ed95c3dbec`.
+
+## TurntLogic Collection release media
+
+Owner-selected AI-generated cover illustrations, composed with the approved K2040 frame and wordmark. Complete Central Boston and Principles of Reconnaissance covers, not gameplay screenshots. Original masters remain private.
+
+- `assets/gaming/pinup-turntlogic-promo.webp` — 1920 × 1080; SHA-256 `d4b0c6bed259a7c23262929a339ba1ea082e25b99c7d09318a4cf8e3341b8e45`.
+- `assets/gaming/pinup-turntlogic-central-boston.webp` — 1080 × 1350; SHA-256 `32c13ed6c2797a2829937c93c54be2fe5dbc244a747e7156f328a91608916668`.
+- `assets/gaming/pinup-turntlogic-reconnaissance.webp` — 1080 × 1350; SHA-256 `5870bbbbe080237277497b0f1a1e1620b9ce730d59a88f7c3751856466c5db7b`.

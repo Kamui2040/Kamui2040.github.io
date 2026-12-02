@@ -779,6 +779,64 @@
           "text": "Initial release: 11 covers, replacer and standalone options."
         }
       ]
+    },
+    {
+      "slug": "pinup-turntlogic",
+      "game": "fallout4",
+      "title": "K2040 Pin-Up Magazines — TurntLogic Collection",
+      "nexus": "https://www.nexusmods.com/fallout4/mods/112094",
+      "description": {
+        "en": "63 pin-up covers for seven TurntLogic magazine and book collections.",
+        "de": "63 Pin-up-Cover für sieben Magazin- und Buchsammlungen von TurntLogic.",
+        "pt-PT": "63 capas pin-up para sete coleções de revistas e livros de TurntLogic.",
+        "es": "63 portadas pin-up para siete colecciones de revistas y libros de TurntLogic.",
+        "fr": "63 couvertures pin-up pour sept collections de magazines et de livres de TurntLogic."
+      },
+      "images": [],
+      "feature_post": "pinup-turntlogic",
+      "related_mods": [
+        "pinup-magazines",
+        "pinup-magazines-standalone",
+        "pinup-skillbooks"
+      ],
+      "overview": {
+        "en": [
+          "The TurntLogic Collection redesigns 51 magazines and 12 hardcover books with HD front covers, matching backs and printed spines. Choose pristine or weathered artwork in one installer.",
+          "Install and enable the original TurntLogic mods you want to replace. The installer lets you select all detected collections or individual ones. No official DLC is required. Original perks and locations remain unchanged; optional FIS sorting names are available.",
+          "Original collections by TurntLogic. The selected previews show complete AI-generated cover illustrations, not gameplay screenshots."
+        ],
+        "de": [
+          "Die TurntLogic Collection gestaltet 51 Magazine und 12 Hardcover-Bücher mit HD-Covern, passenden Rückseiten und bedruckten Buchrücken neu. Ein Installer bietet saubere oder gealterte Optik.",
+          "Installiere und aktiviere die gewünschten Originalmods von TurntLogic. Im Installer kannst du alle erkannten oder einzelne Sammlungen auswählen. Offizielle DLCs sind nicht erforderlich. Originalboni und Fundorte bleiben unverändert; FIS-Sortiernamen sind optional.",
+          "Originalsammlungen von TurntLogic. Die Vorschauen zeigen vollständige KI-generierte Cover, keine Screenshots aus dem Spiel."
+        ],
+        "pt-PT": [
+          "A TurntLogic Collection redesenha 51 revistas e 12 livros de capa dura com capas HD, contracapas e lombadas a condizer. Um único instalador permite escolher acabamentos intactos ou envelhecidos.",
+          "Instala e ativa os mods originais de TurntLogic que pretendes substituir. Escolhe todas as coleções detetadas ou apenas algumas. Não são necessários DLC oficiais. Os benefícios e locais originais mantêm-se; os nomes para ordenação FIS são opcionais.",
+          "Coleções originais de TurntLogic. As imagens mostram capas completas geradas por IA, não capturas do jogo."
+        ],
+        "es": [
+          "TurntLogic Collection rediseña 51 revistas y 12 libros de tapa dura con portadas HD, contraportadas y lomos a juego. Un único instalador permite elegir acabados nuevos o envejecidos.",
+          "Instala y activa los mods originales de TurntLogic que quieras reemplazar. Selecciona todas las colecciones detectadas o solo algunas. No se requieren DLC oficiales. Las ventajas y ubicaciones originales se conservan; los nombres de clasificación FIS son opcionales.",
+          "Colecciones originales de TurntLogic. Las imágenes muestran portadas completas generadas por IA, no capturas del juego."
+        ],
+        "fr": [
+          "TurntLogic Collection redessine 51 magazines et 12 livres reliés avec des couvertures HD, des dos et des quatrièmes de couverture assortis. Un seul installateur propose des finitions neuves ou vieillies.",
+          "Installez et activez les mods originaux de TurntLogic que vous souhaitez remplacer. Sélectionnez toutes les collections détectées ou seulement certaines. Aucun DLC officiel requis. Les avantages et emplacements d’origine sont conservés ; les noms de tri FIS sont facultatifs.",
+          "Collections originales de TurntLogic. Les aperçus montrent des couvertures complètes générées par IA, et non des captures en jeu."
+        ]
+      },
+      "promo": {
+        "src": "/assets/gaming/pinup-turntlogic-promo.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "changelog": [
+        {
+          "version": "1.0",
+          "text": "Initial release: 63 publications across seven original collections, pristine and weathered finishes, optional FIS names."
+        }
+      ]
     }
   ]
 }
