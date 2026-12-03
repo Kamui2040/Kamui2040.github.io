@@ -431,48 +431,48 @@
     "mod": "fo4-ui-framework",
     "translations": {
       "en": {
-        "title": "K2040 FO4 UI Framework 1.0",
+        "title": "Fallout 4: K2040 FO4 UI Framework released",
         "excerpt": "Quick Attach Menu, Quest Journal and Prisma Minimap in one modular UI suite for Fallout 4 Old Gen.",
         "paragraphs": [
           "Choose the modules you want: change weapon attachments during gameplay, browse quests and track objectives, or use a customizable minimap. Manage colors, controls and layout in one shared settings menu with a live layout editor.",
           "Version 1.0 targets Fallout 4 Old Gen (1.10.163). Requires matching F4SE, Address Library, PrismaUI F4 and MCM. Full HUD replacement is not included; colored interior maps remain experimental. Disable the corresponding older standalone mods before installing.",
-          "The promotional compositions use genuine game UI captures over the approved Vault 111 background."
+          "The promotional images use genuine in-game UI captures over the Vault 111 background. They are compositions, not unedited gameplay screenshots."
         ]
       },
       "de": {
-        "title": "K2040 FO4 UI Framework 1.0",
+        "title": "Fallout 4: K2040 FO4 UI Framework veröffentlicht",
         "excerpt": "Quick Attach Menu, Quest Journal und Prisma Minimap in einer modularen UI-Suite für Fallout 4 Old Gen.",
         "paragraphs": [
           "Wähle die gewünschten Module: Waffenaufsätze direkt im Spiel wechseln, Quests und Ziele verfolgen oder eine anpassbare Minikarte nutzen. Farben, Steuerung und Layout lassen sich im gemeinsamen Einstellungsmenü mit Live-Layout-Editor ändern.",
           "Version 1.0 ist für Fallout 4 Old Gen (1.10.163). Benötigt passende Versionen von F4SE, Address Library, PrismaUI F4 und MCM. Kein vollständiger HUD-Ersatz; farbige Innenkarten sind experimentell. Deaktiviere die entsprechenden älteren Einzelmods vor der Installation.",
-          "Die Werbegrafiken zeigen echte UI-Aufnahmen vor dem freigegebenen Vault-111-Hintergrund."
+          "Die Werbegrafiken zeigen echte UI-Aufnahmen vor dem Vault-111-Hintergrund. Es sind Kompositionen, keine unbearbeiteten Spielscreenshots."
         ]
       },
       "pt-PT": {
-        "title": "K2040 FO4 UI Framework 1.0",
+        "title": "Fallout 4: lançamento do K2040 FO4 UI Framework",
         "excerpt": "Quick Attach Menu, Quest Journal e Prisma Minimap num conjunto modular de interface para Fallout 4 Old Gen.",
         "paragraphs": [
           "Escolhe os módulos que pretendes: altera acessórios de armas durante o jogo, consulta missões e objetivos ou utiliza um minimapa personalizável. Ajusta cores, controlos e disposição num menu de definições comum com editor de disposição em tempo real.",
           "A versão 1.0 destina-se a Fallout 4 Old Gen (1.10.163). Requer versões compatíveis de F4SE, Address Library, PrismaUI F4 e MCM. Não inclui substituição integral do HUD; os mapas interiores a cores são experimentais. Desativa os mods independentes correspondentes antes de instalar.",
-          "As imagens promocionais usam capturas reais da interface sobre o fundo aprovado do Vault 111."
+          "As imagens promocionais usam capturas reais da interface sobre o fundo do Vault 111. São composições, não capturas de jogo sem edição."
         ]
       },
       "es": {
-        "title": "K2040 FO4 UI Framework 1.0",
+        "title": "Fallout 4: lanzamiento de K2040 FO4 UI Framework",
         "excerpt": "Quick Attach Menu, Quest Journal y Prisma Minimap en un paquete de interfaz modular para Fallout 4 Old Gen.",
         "paragraphs": [
           "Elige los módulos que quieras: cambia accesorios de armas durante la partida, consulta misiones y objetivos o utiliza un minimapa personalizable. Ajusta los colores, controles y diseño desde un menú común con editor de diseño en directo.",
           "La versión 1.0 está destinada a Fallout 4 Old Gen (1.10.163). Requiere versiones compatibles de F4SE, Address Library, PrismaUI F4 y MCM. No incluye un reemplazo completo del HUD; los mapas interiores en color son experimentales. Desactiva los mods independientes correspondientes antes de instalar.",
-          "Las composiciones promocionales usan capturas reales de la interfaz sobre el fondo aprobado del refugio 111."
+          "Las imágenes promocionales usan capturas reales de la interfaz sobre el fondo del refugio 111. Son composiciones, no capturas del juego sin editar."
         ]
       },
       "fr": {
-        "title": "K2040 FO4 UI Framework 1.0",
+        "title": "Fallout 4 : sortie de K2040 FO4 UI Framework",
         "excerpt": "Quick Attach Menu, Quest Journal et Prisma Minimap réunis dans une interface modulaire pour Fallout 4 Old Gen.",
         "paragraphs": [
           "Choisissez vos modules : changez les accessoires d’armes en jeu, consultez vos quêtes et objectifs ou utilisez une minicarte personnalisable. Réglez les couleurs, les commandes et la disposition dans un menu commun avec éditeur en direct.",
           "La version 1.0 vise Fallout 4 Old Gen (1.10.163). Elle nécessite des versions compatibles de F4SE, Address Library, PrismaUI F4 et MCM. Le remplacement complet du HUD n’est pas inclus ; les cartes intérieures en couleur restent expérimentales. Désactivez les anciens mods autonomes correspondants avant l’installation.",
-          "Les visuels promotionnels utilisent de véritables captures de l’interface sur le fond approuvé de l’abri 111."
+          "Les visuels promotionnels utilisent de véritables captures de l’interface sur le fond de l’abri 111. Ce sont des compositions, et non des captures en jeu non retouchées."
         ]
       }
     },

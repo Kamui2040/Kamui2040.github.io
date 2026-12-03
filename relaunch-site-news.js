@@ -43,27 +43,27 @@ window.K2040_SITE_NEWS = [
     "strings": {
       "en": {
         "category": "Fallout 4",
-        "title": "K2040 FO4 UI Framework 1.0",
+        "title": "Fallout 4: K2040 FO4 UI Framework released",
         "summary": "Quick Attach Menu, Quest Journal and Prisma Minimap in one modular UI suite for Fallout 4 Old Gen."
       },
       "de": {
         "category": "Fallout 4",
-        "title": "K2040 FO4 UI Framework 1.0",
+        "title": "Fallout 4: K2040 FO4 UI Framework veröffentlicht",
         "summary": "Quick Attach Menu, Quest Journal und Prisma Minimap in einer modularen UI-Suite für Fallout 4 Old Gen."
       },
       "pt-PT": {
         "category": "Fallout 4",
-        "title": "K2040 FO4 UI Framework 1.0",
+        "title": "Fallout 4: lançamento do K2040 FO4 UI Framework",
         "summary": "Quick Attach Menu, Quest Journal e Prisma Minimap num conjunto modular de interface para Fallout 4 Old Gen."
       },
       "es": {
         "category": "Fallout 4",
-        "title": "K2040 FO4 UI Framework 1.0",
+        "title": "Fallout 4: lanzamiento de K2040 FO4 UI Framework",
         "summary": "Quick Attach Menu, Quest Journal y Prisma Minimap en un paquete de interfaz modular para Fallout 4 Old Gen."
       },
       "fr": {
         "category": "Fallout 4",
-        "title": "K2040 FO4 UI Framework 1.0",
+        "title": "Fallout 4 : sortie de K2040 FO4 UI Framework",
         "summary": "Quick Attach Menu, Quest Journal et Prisma Minimap réunis dans une interface modulaire pour Fallout 4 Old Gen."
       }
     }
