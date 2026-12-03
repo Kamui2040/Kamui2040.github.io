@@ -146,130 +146,14 @@
       "title": "K2040's Quick Attach Menu",
       "nexus": "https://www.nexusmods.com/fallout4/mods/109575",
       "description": {
-        "en": "Change compatible weapon attachments directly in an in-game menu.",
-        "de": "Kompatible Waffenaufsätze direkt im Spielmenü wechseln.",
-        "pt-PT": "Altera acessórios de armas compatíveis diretamente num menu do jogo.",
-        "es": "Cambia accesorios de armas compatibles directamente desde un menú del juego.",
-        "fr": "Changez les accessoires d’armes compatibles directement dans un menu en jeu."
+        "en": "Retired standalone mod. Use the K2040 FO4 UI Framework instead.",
+        "de": "Eingestellter Einzelmod. Verwende stattdessen das K2040 FO4 UI Framework.",
+        "pt-PT": "Mod independente descontinuado. Utiliza o K2040 FO4 UI Framework.",
+        "es": "Mod independiente retirado. Utiliza K2040 FO4 UI Framework.",
+        "fr": "Mod autonome abandonné. Utilisez désormais K2040 FO4 UI Framework."
       },
-      "images": [
-        {
-          "src": "/assets/gaming/quick-attach-menu-release-01-in-game-quick-menu.webp",
-          "width": 1920,
-          "height": 1080,
-          "caption": {
-            "en": "In-game quick menu",
-            "de": "Schnellmenü im Spiel",
-            "pt-PT": "Menu rápido no jogo",
-            "es": "Menú rápido en el juego",
-            "fr": "Menu rapide en jeu"
-          }
-        },
-        {
-          "src": "/assets/gaming/quick-attach-menu-release-02-menu-builder.webp",
-          "width": 1920,
-          "height": 1080,
-          "caption": {
-            "en": "Menu Builder",
-            "de": "Menü-Builder",
-            "pt-PT": "Editor de menus",
-            "es": "Editor de menús",
-            "fr": "Éditeur de menus"
-          }
-        },
-        {
-          "src": "/assets/gaming/quick-attach-menu-release-03-radial-wheel-settings.webp",
-          "width": 1920,
-          "height": 1080,
-          "caption": {
-            "en": "Radial wheel settings",
-            "de": "Radialmenü-Einstellungen",
-            "pt-PT": "Definições do menu radial",
-            "es": "Ajustes del menú radial",
-            "fr": "Paramètres du menu radial"
-          }
-        },
-        {
-          "src": "/assets/gaming/quick-attach-menu-release-04-controls-and-cascade.webp",
-          "width": 1920,
-          "height": 1080,
-          "caption": {
-            "en": "Controls and Cascade",
-            "de": "Steuerung und Cascade",
-            "pt-PT": "Controlos e Cascade",
-            "es": "Controles y Cascade",
-            "fr": "Commandes et Cascade"
-          }
-        }
-      ],
-      "promo": {
-        "src": "/assets/gaming/quick-attach-menu-promo.webp",
-        "width": 1280,
-        "height": 720
-      },
-      "overview": {
-        "en": [
-          "Change attachments without a workbench using one of four menu styles: Cascade, Radial Wheel, Compact Hybrid or Horizontal Bar. The per-weapon Builder organizes attachment categories, names, visibility and order. Keyboard, mouse and controller are supported; appearance and profiles are customizable."
-        ],
-        "de": [
-          "Wechsle Aufsätze ohne Werkbank mit vier Menüstilen: Cascade, Radial Wheel, Compact Hybrid oder Horizontal Bar. Im Builder lassen sich Kategorien, Namen, Sichtbarkeit und Reihenfolge pro Waffe anpassen. Tastatur, Maus und Controller werden unterstützt; Aussehen und Profile sind anpassbar."
-        ],
-        "pt-PT": [
-          "Altera acessórios sem bancada com quatro estilos de menu: Cascade, Radial Wheel, Compact Hybrid ou Horizontal Bar. O Builder permite organizar categorias, nomes, visibilidade e ordem por arma. Suporta teclado, rato e comando, com aparência e perfis configuráveis."
-        ],
-        "es": [
-          "Cambia accesorios sin banco de trabajo con cuatro estilos de menú: Cascade, Radial Wheel, Compact Hybrid y Horizontal Bar. El Builder permite organizar categorías, nombres, visibilidad y orden por arma. Admite teclado, ratón y mando, con apariencia y perfiles personalizables."
-        ],
-        "fr": [
-          "Changez les accessoires sans établi avec quatre styles de menu : Cascade, Radial Wheel, Compact Hybrid ou Horizontal Bar. Le Builder organise les catégories, les noms, la visibilité et l’ordre par arme. Clavier, souris et manette sont pris en charge ; l’apparence et les profils sont personnalisables."
-        ]
-      },
-      "changelog": [
-        {
-          "version": "0.5.222",
-          "text": "Restored the Quick Attach Builder shortcut in MCM. Fixed the Quick Attach page display with MCM Categorizer. Fixed Hunting Rifle attachment swaps, improved category navigation and ordering, kept clipped items in view, and added optional movement and mouse-look while the Quick Attach Menu is open."
-        },
-        {
-          "version": "0.5.220",
-          "text": "Fixed keybind synchronization between Settings and MCM, including reset and clearing controls. MCM now handles keybind changes and persistence directly. Fixed Mouse 4/5 recognition, modifier combinations, invalid keycodes and duplicate MCM entries. Improved Proton and PrismaUI keybind handling, JSON handling and keybind registry validation. Generated menus prioritize OMOD display names over loose-mod item names, while preserving custom names and ECO-authored labels. Improved compatibility without native MCM."
-        },
-        {
-          "version": "0.5.219",
-          "text": "Fixed MCM hotkeys showing None or reverting after assignment; default shortcuts initialize correctly on fresh installations. Fixed the Pip-Boy opening when closing Quick Menu or Menu Builder using their keyboard shortcuts. Improved shortcut handling when closing or switching menus, preserving custom keybindings."
-        },
-        {
-          "version": "0.5.216",
-          "text": "Fixed RIS rail attachment compatibility when another installed OMOD supplies the required weapon-target keyword; dynamic keywords remain subject to active OMOD and live-instance evidence. Added controller shortcuts, movement and confirmation in Quick Menu layouts, plus navigation in Builder and Settings. Text editing and drag-based reordering still use keyboard or mouse. Unified K2040 Mods MCM includes shared parent and child configuration, hotkeys and settings; native MCM is optional. Added experimental Cheat mode, disabled by default, to bypass loose OMOD inventory requirements while retaining attachment and weapon validation and transaction safeguards."
-        },
-        {
-          "version": "0.5.213",
-          "text": "Added controller navigation in Quick Menu, Builder and Settings, using thumbsticks or D-pad. Attachments are applied only on confirmation. Improved navigation across all four layouts, corrected reversed Compact Hybrid controls, and improved dropdowns, sliders and confirmation dialogs. Added controller shortcut options and radial wheel pagination. Fixed an Anniversary Edition crash caused by an incompatible weapon refresh function; added automatic re-equipping after closing the menu, improved default material handling, hid internal configuration slots and improved generated attachment compatibility checks. Improved keyboard, mouse and controller behavior. Fallout 4 AE 1.11.240 remained beta; the visual refresh could reset loaded ammunition. Fallout 4 1.10.163 retained its original refresh method."
-        },
-        {
-          "version": "0.5.199",
-          "text": "Fixed safe installation into restored attachment points, including the reported SREP M203 barrel-to-muzzle path."
-        },
-        {
-          "version": "0.5.198",
-          "text": "Fixed Tactical Reload compatibility causing false attachment swap safety errors. Improved internal/provider OMOD handling and attachment dependency ordering. Added a per-weapon Force Unsafe Swaps option for unsupported or unusual setups; safe swapping remains enabled by default."
-        },
-        {
-          "version": "0.5.197",
-          "text": "Added persistent diagnostic logging controls and menu slowdown from 0% to 100%, including normal speed, slow motion and full pause. Fixed hidden categories and attachments reappearing after changes in Cascade view, restricted mouse movement in Quick Menu, Builder and Settings, and cursor handling when switching between Builder and Settings."
-        },
-        {
-          "version": "0.5.192",
-          "text": "Addressed the attachment bug and prevented menu hotkeys from opening the menus during dialogue."
-        },
-        {
-          "version": "0.5.181",
-          "text": "Fixed generated attachment compatibility so unrelated weapon mods no longer appear. Builder shows compatible player-facing attachments, while Quick Menu shows installed and carried options. Fixed false unsafe-to-replace errors, Prisma Dock registration and filtering of internal helper OMODs."
-        },
-        {
-          "version": "0.5.180",
-          "text": "Initial release: change compatible weapon attachments from an in-game quick menu using ECO-authored or runtime-generated menus. Four layouts: Cascade, Radial Wheel, Compact Hybrid and Horizontal Bar. Configure per-weapon visibility, order, labels, bracket handling and menu source through Builder. Customize keybindings, scale, position, opacity, themes, colors, hints and behavior in Settings. Export and import per-weapon profiles. Validated provider/child ordering, inventory checks, post-change verification and rollback for supported attachment operations."
-        }
-      ]
+      "images": [],
+      "superseded_by": "fo4-ui-framework"
     },
     {
       "slug": "eco-single-patches",
@@ -417,78 +301,14 @@
       "title": "K2040's Quest Journal",
       "nexus": "https://www.nexusmods.com/fallout4/mods/110911",
       "description": {
-        "en": "A full-screen quest journal and customizable quest tracker for Fallout 4.",
-        "de": "Ein Vollbild-Questjournal und anpassbarer Questtracker für Fallout 4.",
-        "pt-PT": "Um diário de missões em ecrã inteiro e um rastreador personalizável para Fallout 4.",
-        "es": "Un diario de misiones a pantalla completa y un rastreador personalizable para Fallout 4.",
-        "fr": "Un journal de quêtes plein écran et un suivi personnalisable pour Fallout 4."
+        "en": "Retired standalone mod. Use the K2040 FO4 UI Framework instead.",
+        "de": "Eingestellter Einzelmod. Verwende stattdessen das K2040 FO4 UI Framework.",
+        "pt-PT": "Mod independente descontinuado. Utiliza o K2040 FO4 UI Framework.",
+        "es": "Mod independiente retirado. Utiliza K2040 FO4 UI Framework.",
+        "fr": "Mod autonome abandonné. Utilisez désormais K2040 FO4 UI Framework."
       },
-      "images": [
-        {
-          "src": "/assets/gaming/quest-journal-release-01-quest-journal.webp",
-          "width": 1920,
-          "height": 1080,
-          "caption": {
-            "en": "Quest journal",
-            "de": "Questjournal",
-            "pt-PT": "Diário de missões",
-            "es": "Diario de misiones",
-            "fr": "Journal de quêtes"
-          }
-        },
-        {
-          "src": "/assets/gaming/quest-journal-release-02-tracker-appearance.webp",
-          "width": 1920,
-          "height": 1080,
-          "caption": {
-            "en": "Tracker appearance",
-            "de": "Tracker-Design",
-            "pt-PT": "Aspeto do rastreador",
-            "es": "Aspecto del rastreador",
-            "fr": "Apparence du suivi"
-          }
-        },
-        {
-          "src": "/assets/gaming/quest-journal-release-03-quest-tracker-styles.webp",
-          "width": 1920,
-          "height": 1080,
-          "caption": {
-            "en": "Quest tracker styles",
-            "de": "Questtracker-Stile",
-            "pt-PT": "Estilos do rastreador",
-            "es": "Estilos del rastreador",
-            "fr": "Styles de suivi de quêtes"
-          }
-        }
-      ],
-      "promo": {
-        "src": "/assets/gaming/quest-journal-promo.webp",
-        "width": 1280,
-        "height": 720
-      },
-      "overview": {
-        "en": [
-          "Browse active and completed quests using search, categories, sorting and favorites. Keep objectives visible with a configurable HUD tracker and synchronize supported quests with the Pip-Boy. Five themes, custom colors, keyboard and controller navigation, and optional MCM settings are included."
-        ],
-        "de": [
-          "Durchsuche aktive und abgeschlossene Quests mit Suche, Kategorien, Sortierung und Favoriten. Behalte Ziele mit einem konfigurierbaren HUD-Tracker im Blick und synchronisiere unterstützte Quests mit dem Pip-Boy. Fünf Designs, eigene Farben, Tastatur- und Controllersteuerung sowie optionale MCM-Einstellungen sind enthalten."
-        ],
-        "pt-PT": [
-          "Consulta missões ativas e concluídas com pesquisa, categorias, ordenação e favoritos. Mantém os objetivos visíveis com um rastreador HUD configurável e sincroniza missões suportadas com o Pip-Boy. Inclui cinco temas, cores personalizadas, navegação por teclado e comando e MCM opcional."
-        ],
-        "es": [
-          "Consulta misiones activas y completadas con búsqueda, categorías, orden y favoritos. Mantén los objetivos visibles con un rastreador HUD configurable y sincroniza misiones compatibles con el Pip-Boy. Incluye cinco temas, colores personalizados, teclado y mando, y MCM opcional."
-        ],
-        "fr": [
-          "Parcourez les quêtes actives et terminées avec recherche, catégories, tri et favoris. Gardez les objectifs visibles grâce au suivi HUD configurable et synchronisez les quêtes prises en charge avec le Pip-Boy. Cinq thèmes, couleurs personnalisées, clavier et manette, ainsi que MCM facultatif sont inclus."
-        ]
-      },
-      "changelog": [
-        {
-          "version": "0.0.2",
-          "text": "Full-screen quest journal, compact HUD tracker, quest tracking, themes, and customizable settings."
-        }
-      ]
+      "images": [],
+      "superseded_by": "fo4-ui-framework"
     },
     {
       "slug": "gm-genie",
@@ -885,6 +705,59 @@
         "width": 1920,
         "height": 1080
       }
+    },
+    {
+      "slug": "fo4-ui-framework",
+      "game": "fallout4",
+      "title": "K2040 FO4 UI Framework",
+      "nexus": "https://www.nexusmods.com/fallout4/mods/112161",
+      "description": {
+        "en": "Quick Attach Menu, Quest Journal and Prisma Minimap in one modular UI suite for Fallout 4 Old Gen.",
+        "de": "Quick Attach Menu, Quest Journal und Prisma Minimap in einer modularen UI-Suite für Fallout 4 Old Gen.",
+        "pt-PT": "Quick Attach Menu, Quest Journal e Prisma Minimap num conjunto modular de interface para Fallout 4 Old Gen.",
+        "es": "Quick Attach Menu, Quest Journal y Prisma Minimap en un paquete de interfaz modular para Fallout 4 Old Gen.",
+        "fr": "Quick Attach Menu, Quest Journal et Prisma Minimap réunis dans une interface modulaire pour Fallout 4 Old Gen."
+      },
+      "images": [],
+      "feature_post": "fo4-ui-framework",
+      "overview": {
+        "en": [
+          "Choose the modules you want: change weapon attachments during gameplay, browse quests and track objectives, or use a customizable minimap. Manage colors, controls and layout in one shared settings menu with a live layout editor.",
+          "Version 1.0 targets Fallout 4 Old Gen (1.10.163). Requires matching F4SE, Address Library, PrismaUI F4 and MCM. Full HUD replacement is not included; colored interior maps remain experimental. Disable the corresponding older standalone mods before installing.",
+          "The promotional images use genuine in-game UI captures over the Vault 111 background. They are compositions, not unedited gameplay screenshots."
+        ],
+        "de": [
+          "Wähle die gewünschten Module: Waffenaufsätze direkt im Spiel wechseln, Quests und Ziele verfolgen oder eine anpassbare Minikarte nutzen. Farben, Steuerung und Layout lassen sich im gemeinsamen Einstellungsmenü mit Live-Layout-Editor ändern.",
+          "Version 1.0 ist für Fallout 4 Old Gen (1.10.163). Benötigt passende Versionen von F4SE, Address Library, PrismaUI F4 und MCM. Kein vollständiger HUD-Ersatz; farbige Innenkarten sind experimentell. Deaktiviere die entsprechenden älteren Einzelmods vor der Installation.",
+          "Die Werbegrafiken zeigen echte UI-Aufnahmen vor dem Vault-111-Hintergrund. Es sind Kompositionen, keine unbearbeiteten Spielscreenshots."
+        ],
+        "pt-PT": [
+          "Escolhe os módulos que pretendes: altera acessórios de armas durante o jogo, consulta missões e objetivos ou utiliza um minimapa personalizável. Ajusta cores, controlos e disposição num menu de definições comum com editor de disposição em tempo real.",
+          "A versão 1.0 destina-se a Fallout 4 Old Gen (1.10.163). Requer versões compatíveis de F4SE, Address Library, PrismaUI F4 e MCM. Não inclui substituição integral do HUD; os mapas interiores a cores são experimentais. Desativa os mods independentes correspondentes antes de instalar.",
+          "As imagens promocionais usam capturas reais da interface sobre o fundo do Vault 111. São composições, não capturas de jogo sem edição."
+        ],
+        "es": [
+          "Elige los módulos que quieras: cambia accesorios de armas durante la partida, consulta misiones y objetivos o utiliza un minimapa personalizable. Ajusta los colores, controles y diseño desde un menú común con editor de diseño en directo.",
+          "La versión 1.0 está destinada a Fallout 4 Old Gen (1.10.163). Requiere versiones compatibles de F4SE, Address Library, PrismaUI F4 y MCM. No incluye un reemplazo completo del HUD; los mapas interiores en color son experimentales. Desactiva los mods independientes correspondientes antes de instalar.",
+          "Las imágenes promocionales usan capturas reales de la interfaz sobre el fondo del refugio 111. Son composiciones, no capturas del juego sin editar."
+        ],
+        "fr": [
+          "Choisissez vos modules : changez les accessoires d’armes en jeu, consultez vos quêtes et objectifs ou utilisez une minicarte personnalisable. Réglez les couleurs, les commandes et la disposition dans un menu commun avec éditeur en direct.",
+          "La version 1.0 vise Fallout 4 Old Gen (1.10.163). Elle nécessite des versions compatibles de F4SE, Address Library, PrismaUI F4 et MCM. Le remplacement complet du HUD n’est pas inclus ; les cartes intérieures en couleur restent expérimentales. Désactivez les anciens mods autonomes correspondants avant l’installation.",
+          "Les visuels promotionnels utilisent de véritables captures de l’interface sur le fond de l’abri 111. Ce sont des compositions, et non des captures en jeu non retouchées."
+        ]
+      },
+      "promo": {
+        "src": "/assets/gaming/fo4-ui-framework-promo.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "changelog": [
+        {
+          "version": "1.0",
+          "text": "Initial release: unified settings, color customization and live layout editor; independently selectable Quick Attach Menu, Quest Journal and Prisma Minimap. No replacement HUD. Colored interior maps remain experimental."
+        }
+      ]
     }
   ]
 }
