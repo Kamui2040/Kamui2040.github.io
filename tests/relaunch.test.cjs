@@ -409,6 +409,12 @@ test("All restored Nexus catalogue entries have unique destinations, localized d
  for(const m of mods){
   assert.deepEqual(Object.keys(m.description).sort(),Object.keys(translations).sort());
   const detail=file("gaming/mods/"+m.slug+"/index.html");
+  if(m.superseded_by){
+   assert.ok(!index.includes('href="/gaming/mods/'+m.slug+'/"'));
+   assert.ok(detail.includes('href="/gaming/mods/'+m.superseded_by+'/"'));
+   assert.ok(!detail.includes('href="'+m.nexus+'"'));
+   continue;
+  }
   assert.ok(index.includes('href="/gaming/mods/'+m.slug+'/"'));
   assert.ok(detail.includes('href="'+m.nexus+'"'));
   if(m.promo){
@@ -468,24 +474,23 @@ test("Both magazine editions retain their published release history in newest-fi
  }
 });
 
-test("Quick Attach Menu and Quest Journal follow the verified Nexus release histories",()=>{
+test("Retired standalone UI mods lead visitors to the current Framework",()=>{
  const mods=JSON.parse(file("gaming/catalog.json")).mods;
- const qam=mods.find(m=>m.slug==="quick-attach-menu");
- const journal=mods.find(m=>m.slug==="quest-journal");
- assert.deepEqual(qam.changelog.map(e=>e.version),["0.5.222","0.5.220","0.5.219","0.5.216","0.5.213","0.5.199","0.5.198","0.5.197","0.5.192","0.5.181","0.5.180"]);
- assert.ok(qam.changelog[0].text.includes("Hunting Rifle"));
- assert.ok(qam.changelog[4].text.includes("controller navigation"));
- assert.deepEqual(journal.changelog.map(e=>e.version),["0.0.2"]);
- for(const m of [qam,journal]){
-  const html=file("gaming/mods/"+m.slug+"/index.html");
-  let last=html.indexOf("mod-changelog");
-  assert.ok(last>=0);
-  for(const e of m.changelog){
-   const pos=html.indexOf("<strong>"+e.version+"</strong>",last);
-   assert.ok(pos>last);
-   last=pos;
-  }
+ const suite=mods.find(m=>m.slug==="fo4-ui-framework");
+ assert.equal(suite.nexus,"https://www.nexusmods.com/fallout4/mods/112161");
+ assert.equal(suite.feature_post,suite.slug);
+ for(const slug of ["quick-attach-menu","quest-journal"]){
+  const old=mods.find(m=>m.slug===slug);
+  assert.equal(old.superseded_by,suite.slug);
+  const html=file("gaming/mods/"+slug+"/index.html");
+  assert.ok(html.includes('href="/gaming/mods/'+suite.slug+'/"'));
+  assert.ok(!html.includes('href="'+old.nexus+'"'));
+  assert.ok(!file("gaming/mods/index.html").includes('href="/gaming/mods/'+slug+'/"'));
  }
+ const detail=file("gaming/mods/"+suite.slug+"/index.html");
+ assert.ok(detail.includes(suite.nexus));
+ assert.ok(detail.includes("1.10.163"));
+ assert.ok(detail.includes("experimental"));
 });
 
 test("Latest confirmed release is featured automatically before the game directory",()=>{

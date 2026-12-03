@@ -35,6 +35,40 @@ window.K2040_SITE_NEWS = [
     }
   },
   {
+    "id": "gaming-fo4-ui-framework",
+    "projectId": "game-projects",
+    "date": "2026-12-03",
+    "pinned": false,
+    "href": "/gaming/news/fo4-ui-framework/",
+    "strings": {
+      "en": {
+        "category": "Fallout 4",
+        "title": "K2040 FO4 UI Framework 1.0",
+        "summary": "Quick Attach Menu, Quest Journal and Prisma Minimap in one modular UI suite for Fallout 4 Old Gen."
+      },
+      "de": {
+        "category": "Fallout 4",
+        "title": "K2040 FO4 UI Framework 1.0",
+        "summary": "Quick Attach Menu, Quest Journal und Prisma Minimap in einer modularen UI-Suite für Fallout 4 Old Gen."
+      },
+      "pt-PT": {
+        "category": "Fallout 4",
+        "title": "K2040 FO4 UI Framework 1.0",
+        "summary": "Quick Attach Menu, Quest Journal e Prisma Minimap num conjunto modular de interface para Fallout 4 Old Gen."
+      },
+      "es": {
+        "category": "Fallout 4",
+        "title": "K2040 FO4 UI Framework 1.0",
+        "summary": "Quick Attach Menu, Quest Journal y Prisma Minimap en un paquete de interfaz modular para Fallout 4 Old Gen."
+      },
+      "fr": {
+        "category": "Fallout 4",
+        "title": "K2040 FO4 UI Framework 1.0",
+        "summary": "Quick Attach Menu, Quest Journal et Prisma Minimap réunis dans une interface modulaire pour Fallout 4 Old Gen."
+      }
+    }
+  },
+  {
     "id": "gaming-pinup-turntlogic",
     "projectId": "game-projects",
     "date": "2026-12-02",

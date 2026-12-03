@@ -120,3 +120,11 @@ Owner-selected existing AI-generated artwork, with the approved K2040 frame and 
 ## Vault 111 composition consistency
 
 Six previously flat-background website compositions now use the same monochrome Vault 111 backdrop as the standalone promotional thumbnail. Existing full-cover rectangles are pixel-identical to their previous website exports; the existing lettering and corner frames are retained. Individual cover previews and compositions already using Vault 111 remain unchanged.
+
+## FO4 UI Framework release media
+
+Approved K2040 promotional compositions using genuine game UI captures and the canonical blurred monochrome Vault 111 background. WebP conversions preserve decoded pixels and dimensions; original design masters remain private.
+
+- `assets/gaming/fo4-ui-framework-promo.webp` — 1920 × 1080; SHA-256 `7dcde42ae497809555544e97d534e70b9f1126213b0014fd023cc4027ffca633`; approved composition SHA-256 `ec750b63f45098a7cc018f36edbb0b8dbcd8f242af34f43083cc07cd0dd510fd`.
+- `assets/gaming/fo4-ui-framework-overview.webp` — 1080 × 1350; SHA-256 `5d7b78fd457af81c867fd6f28f4d093df674c760fc92293d5c1fddc47c9e24c0`; approved composition SHA-256 `5b08cddba76eb1178290fd29de731f7695db96bdfd38ce9f91de5ccf8d40baf9`.
+- `assets/gaming/fo4-ui-framework-tracker.webp` — 1080 × 1350; SHA-256 `dce1878976b322aa111432c29fb901686265760985cbf207b1d28f6204987d2b`; approved composition SHA-256 `4df53620a68531216967a7882cecd86eb59d3363ab38bed08efd0ba6528229e4`.

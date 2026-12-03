@@ -41,6 +41,11 @@ def load(root, langs):
         related=mod.get("related_mods",[])
         assert isinstance(related,list) and len(related)==len(set(related))
         assert all(slug in seen and slug!=mod["slug"] for slug in related)
+    for mod in catalog["mods"]:
+        if "superseded_by" in mod:
+            successor=next((m for m in catalog["mods"] if m["slug"]==mod["superseded_by"]),None)
+            assert successor and successor["slug"]!=mod["slug"] and successor["game"]==mod["game"]
+            assert "superseded_by" not in successor and "feature_post" not in mod
     assert isinstance(posts,list)
     seen=set()
     for post in posts:
@@ -129,7 +134,7 @@ def pages(data,langs,head,header,footer,copy,localized):
         return f'<section class="gaming-section" aria-labelledby="gallery-heading"><h2 id="gallery-heading">{label}</h2><div class="gaming-gallery">{"".join(figures)}</div><dialog class="gaming-lightbox" aria-labelledby="gallery-heading"><div class="lightbox-tools"><button type="button" data-gallery-prev class="control">{c("previous","Previous")}</button><button type="button" data-gallery-next class="control">{c("next","Next")}</button><button type="button" data-gallery-close class="control">{c("close","Close")}</button></div><img alt=""><p class="lightbox-caption" aria-live="polite"></p></dialog></section>'
     tiles=[]
     for g in games.values():
-        count=sum(m["game"]==g["id"] for m in mods.values())
+        count=sum(m["game"]==g["id"] and "superseded_by" not in m for m in mods.values())
         tiles.append(f'<a class="game-tile" href="/gaming/mods/#{g["id"]}">{art(g)}<div><h3>{escape(g["title"])}</h3><p>{count} {c("mods","Mods")}</p></div></a>')
     intro=c("intro","Browse my released mods by game. Download the current versions and read installation instructions on Nexus Mods.")
     featured_section=""
@@ -146,7 +151,7 @@ def pages(data,langs,head,header,footer,copy,localized):
     result["gaming/index.html"]=wrap("gaming","Game mods and tools","Browse released game mods.","/gaming/",body)
     groups=[]
     for g in games.values():
-        group_mods=[m for m in mods.values() if m["game"]==g["id"]]
+        group_mods=[m for m in mods.values() if m["game"]==g["id"] and "superseded_by" not in m]
         group_mods.sort(key=lambda m:post_index[m["feature_post"]]["date"] if m.get("feature_post") else "",reverse=True)
         cards="".join(modcard(m) for m in group_mods)
         groups.append(f'<section id="{g["id"]}" class="gaming-section game-group"><div class="game-group-header">{art(g)}<h2>{escape(g["title"])}</h2></div><div class="mod-grid">{cards}</div></section>')
@@ -156,6 +161,12 @@ def pages(data,langs,head,header,footer,copy,localized):
         game=games[mod["game"]]
         desc=mod["description"]["en"]
         title=translated({l:mod["title"] for l in langs})
+        if "superseded_by" in mod:
+            successor=mods[mod["superseded_by"]]
+            uri=modlink(mod)
+            body=f'''<main id="main" class="shell gaming-main"><div class="note-back">{button("/gaming/mods/","back","Back to all mods","text-link")}</div><article class="mod-detail"><header class="page-intro gaming-intro"><p class="eyebrow">{escape(game["title"])}</p><h1>{title}</h1><p>{translated(mod["description"])}</p><div class="actions"><a class="action" href="{modlink(successor)}">{escape(successor["title"])}</a></div></header></article></main>'''
+            result[uri.lstrip("/")+"index.html"]=wrap("gamingMod",mod["title"],desc,uri,body)
+            continue
         featured=post_index.get(mod.get("feature_post"))
         overview="".join(f'<p data-post-locale="{l}">{escape(line)}</p>' for l in langs for line in mod.get("overview",{}).get(l,[]))
         introduction=f'<section class="gaming-section mod-overview">{overview}</section>' if overview else ""
