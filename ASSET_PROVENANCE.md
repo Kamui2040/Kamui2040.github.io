@@ -128,3 +128,11 @@ Approved K2040 promotional compositions using genuine game UI captures and the c
 - `assets/gaming/fo4-ui-framework-promo.webp` — 1920 × 1080; SHA-256 `7dcde42ae497809555544e97d534e70b9f1126213b0014fd023cc4027ffca633`; approved composition SHA-256 `ec750b63f45098a7cc018f36edbb0b8dbcd8f242af34f43083cc07cd0dd510fd`.
 - `assets/gaming/fo4-ui-framework-overview.webp` — 1080 × 1350; SHA-256 `5d7b78fd457af81c867fd6f28f4d093df674c760fc92293d5c1fddc47c9e24c0`; approved composition SHA-256 `5b08cddba76eb1178290fd29de731f7695db96bdfd38ce9f91de5ccf8d40baf9`.
 - `assets/gaming/fo4-ui-framework-tracker.webp` — 1080 × 1350; SHA-256 `dce1878976b322aa111432c29fb901686265760985cbf207b1d28f6204987d2b`; approved composition SHA-256 `4df53620a68531216967a7882cecd86eb59d3363ab38bed08efd0ba6528229e4`.
+
+## Nuka-World Recipe Books release media
+
+K2040-selected AI-generated cover illustrations used in the published social campaign. Existing monochrome Vault 111 backdrop, original K2040 frame and wordmark. Full Nuka-Sunrise and Nuka-Berry covers, no cropping or new artwork. Lossless WebP conversions preserve decoded pixels and dimensions. Source masters remain private.
+
+- `assets/gaming/pinup-nuka-recipe-books-promo.webp` — 1920 × 1080; SHA-256 `51946b483f8bf0eccfd6a8e9b466371f23682b3f00b702fb00549fd8730ad02e`; approved composition SHA-256 `498c895a5e0d023d3b82f656e85d047e558004868db8e36f50703a0bb438e723`.
+- `assets/gaming/pinup-nuka-recipe-books-sunrise.webp` — 1080 × 1350; SHA-256 `0c8ed196312b1fc3d2f4f2fdea2cb9257da47ddf50a740e5c8f197c0ebe30651`; approved composition SHA-256 `87ddf38d7ad110f4ec3a002e6cd0758d5665281cfa7c42646f6e70b8aa42818d`.
+- `assets/gaming/pinup-nuka-recipe-books-berry.webp` — 1080 × 1350; SHA-256 `f2504162c220deb0a49a12a237c4b6310eb4303a325c1c5f1d15b68098b3be91`; approved composition SHA-256 `cbaaafad3359c77fe0447892bc50a456bfa08ee04acc95ebd29fe0072f4942cc`.

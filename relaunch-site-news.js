@@ -35,6 +35,40 @@ window.K2040_SITE_NEWS = [
     }
   },
   {
+    "id": "gaming-pinup-nuka-recipe-books",
+    "projectId": "game-projects",
+    "date": "2026-12-04",
+    "pinned": false,
+    "href": "/gaming/news/pinup-nuka-recipe-books/",
+    "strings": {
+      "en": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Nuka-World Recipe Books released",
+        "summary": "15 pin-up recipe book designs with matching HD covers, backs and spines."
+      },
+      "de": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Nuka-World Recipe Books erschienen",
+        "summary": "15 Pin-up-Rezeptbücher mit passenden HD-Covern, Rückseiten und Buchrücken."
+      },
+      "pt-PT": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: lançamento de Nuka-World Recipe Books",
+        "summary": "15 livros de receitas pin-up com capas, contracapas e lombadas HD a condizer."
+      },
+      "es": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Nuka-World Recipe Books disponible",
+        "summary": "15 libros de recetas pin-up con portadas, contraportadas y lomos HD a juego."
+      },
+      "fr": {
+        "category": "Fallout 4",
+        "title": "Fallout 4 : sortie de Nuka-World Recipe Books",
+        "summary": "15 livres de recettes pin-up avec couvertures, dos et quatrièmes de couverture HD assortis."
+      }
+    }
+  },
+  {
     "id": "gaming-fo4-ui-framework",
     "projectId": "game-projects",
     "date": "2026-12-03",
