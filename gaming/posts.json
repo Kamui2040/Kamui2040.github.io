@@ -502,5 +502,83 @@
         }
       }
     ]
+  },
+  {
+    "slug": "pinup-nuka-recipe-books",
+    "date": "2026-12-04",
+    "mod": "pinup-nuka-recipe-books",
+    "translations": {
+      "en": {
+        "title": "Fallout 4: Nuka-World Recipe Books released",
+        "excerpt": "15 pin-up recipe book designs with matching HD covers, backs and spines.",
+        "paragraphs": [
+          "All 15 Nuka-World recipe books receive new pin-up illustrations, with matching backs and spines. Choose pristine or weathered artwork in the HD installer.",
+          "The replacer requires Nuka-World and preserves the original recipe unlocks. Optional FIS-compatible names are available. See the Nexus page for installation choices and requirements.",
+          "The previews show complete AI-generated cover illustrations over the Vault 111 background, not gameplay screenshots."
+        ]
+      },
+      "de": {
+        "title": "Fallout 4: Nuka-World Recipe Books erschienen",
+        "excerpt": "15 Pin-up-Rezeptbücher mit passenden HD-Covern, Rückseiten und Buchrücken.",
+        "paragraphs": [
+          "Alle 15 Nuka-World-Rezeptbücher erhalten neue Pin-up-Illustrationen mit passenden Rückseiten und Buchrücken. Der HD-Installer bietet saubere oder gealterte Optik.",
+          "Der Replacer benötigt Nuka-World und erhält die ursprünglichen Rezeptfreischaltungen. FIS-kompatible Namen sind optional. Installationsoptionen und Voraussetzungen stehen auf der Nexus-Seite.",
+          "Die Vorschauen zeigen vollständige KI-generierte Cover vor dem Vault-111-Hintergrund, keine Screenshots aus dem Spiel."
+        ]
+      },
+      "pt-PT": {
+        "title": "Fallout 4: lançamento de Nuka-World Recipe Books",
+        "excerpt": "15 livros de receitas pin-up com capas, contracapas e lombadas HD a condizer.",
+        "paragraphs": [
+          "Os 15 livros de receitas de Nuka-World recebem novas ilustrações pin-up, com contracapas e lombadas a condizer. O instalador HD permite escolher acabamentos intactos ou envelhecidos.",
+          "O replacer requer Nuka-World e mantém o desbloqueio das receitas originais. Os nomes compatíveis com FIS são opcionais. Consulta a página do Nexus para conhecer as opções de instalação e os requisitos.",
+          "As imagens mostram capas completas geradas por IA sobre o fundo do Vault 111, não capturas do jogo."
+        ]
+      },
+      "es": {
+        "title": "Fallout 4: Nuka-World Recipe Books disponible",
+        "excerpt": "15 libros de recetas pin-up con portadas, contraportadas y lomos HD a juego.",
+        "paragraphs": [
+          "Los 15 libros de recetas de Nuka-World reciben nuevas ilustraciones pin-up, con contraportadas y lomos a juego. El instalador HD permite elegir un acabado nuevo o envejecido.",
+          "El reemplazo requiere Nuka-World y conserva el desbloqueo de las recetas originales. Los nombres compatibles con FIS son opcionales. Consulta la página de Nexus para ver las opciones de instalación y los requisitos.",
+          "Las imágenes muestran portadas completas generadas por IA sobre el fondo del refugio 111, no capturas del juego."
+        ]
+      },
+      "fr": {
+        "title": "Fallout 4 : sortie de Nuka-World Recipe Books",
+        "excerpt": "15 livres de recettes pin-up avec couvertures, dos et quatrièmes de couverture HD assortis.",
+        "paragraphs": [
+          "Les 15 livres de recettes de Nuka-World reçoivent de nouvelles illustrations pin-up, avec des dos et quatrièmes de couverture assortis. L’installateur HD propose des finitions neuves ou vieillies.",
+          "Le mod de remplacement nécessite Nuka-World et conserve le déblocage des recettes d’origine. Les noms compatibles avec FIS sont facultatifs. Consultez la page Nexus pour les options d’installation et les prérequis.",
+          "Les visuels montrent des couvertures complètes générées par IA sur le fond de l’abri 111, et non des captures en jeu."
+        ]
+      }
+    },
+    "artwork": [
+      {
+        "src": "/assets/gaming/pinup-nuka-recipe-books-sunrise.webp",
+        "width": 1080,
+        "height": 1350,
+        "caption": {
+          "en": "Nuka-Sunrise",
+          "de": "Nuka-Sunrise",
+          "pt-PT": "Nuka-Sunrise",
+          "es": "Nuka-Sunrise",
+          "fr": "Nuka-Sunrise"
+        }
+      },
+      {
+        "src": "/assets/gaming/pinup-nuka-recipe-books-berry.webp",
+        "width": 1080,
+        "height": 1350,
+        "caption": {
+          "en": "Nuka-Berry",
+          "de": "Nuka-Berry",
+          "pt-PT": "Nuka-Berry",
+          "es": "Nuka-Berry",
+          "fr": "Nuka-Berry"
+        }
+      }
+    ]
   }
 ]

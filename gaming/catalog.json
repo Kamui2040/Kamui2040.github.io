@@ -758,6 +758,65 @@
           "text": "Initial release: unified settings, color customization and live layout editor; independently selectable Quick Attach Menu, Quest Journal and Prisma Minimap. No replacement HUD. Colored interior maps remain experimental."
         }
       ]
+    },
+    {
+      "slug": "pinup-nuka-recipe-books",
+      "game": "fallout4",
+      "title": "K2040 - Pin-Up Nuka-World Recipe Books",
+      "nexus": "https://www.nexusmods.com/fallout4/mods/112183",
+      "description": {
+        "en": "15 pin-up recipe book designs with matching HD covers, backs and spines.",
+        "de": "15 Pin-up-Rezeptbücher mit passenden HD-Covern, Rückseiten und Buchrücken.",
+        "pt-PT": "15 livros de receitas pin-up com capas, contracapas e lombadas HD a condizer.",
+        "es": "15 libros de recetas pin-up con portadas, contraportadas y lomos HD a juego.",
+        "fr": "15 livres de recettes pin-up avec couvertures, dos et quatrièmes de couverture HD assortis."
+      },
+      "images": [],
+      "feature_post": "pinup-nuka-recipe-books",
+      "related_mods": [
+        "pinup-magazines",
+        "pinup-magazines-standalone",
+        "pinup-skillbooks",
+        "pinup-turntlogic"
+      ],
+      "overview": {
+        "en": [
+          "All 15 Nuka-World recipe books receive new pin-up illustrations, with matching backs and spines. Choose pristine or weathered artwork in the HD installer.",
+          "The replacer requires Nuka-World and preserves the original recipe unlocks. Optional FIS-compatible names are available. See the Nexus page for installation choices and requirements.",
+          "The previews show complete AI-generated cover illustrations over the Vault 111 background, not gameplay screenshots."
+        ],
+        "de": [
+          "Alle 15 Nuka-World-Rezeptbücher erhalten neue Pin-up-Illustrationen mit passenden Rückseiten und Buchrücken. Der HD-Installer bietet saubere oder gealterte Optik.",
+          "Der Replacer benötigt Nuka-World und erhält die ursprünglichen Rezeptfreischaltungen. FIS-kompatible Namen sind optional. Installationsoptionen und Voraussetzungen stehen auf der Nexus-Seite.",
+          "Die Vorschauen zeigen vollständige KI-generierte Cover vor dem Vault-111-Hintergrund, keine Screenshots aus dem Spiel."
+        ],
+        "pt-PT": [
+          "Os 15 livros de receitas de Nuka-World recebem novas ilustrações pin-up, com contracapas e lombadas a condizer. O instalador HD permite escolher acabamentos intactos ou envelhecidos.",
+          "O replacer requer Nuka-World e mantém o desbloqueio das receitas originais. Os nomes compatíveis com FIS são opcionais. Consulta a página do Nexus para conhecer as opções de instalação e os requisitos.",
+          "As imagens mostram capas completas geradas por IA sobre o fundo do Vault 111, não capturas do jogo."
+        ],
+        "es": [
+          "Los 15 libros de recetas de Nuka-World reciben nuevas ilustraciones pin-up, con contraportadas y lomos a juego. El instalador HD permite elegir un acabado nuevo o envejecido.",
+          "El reemplazo requiere Nuka-World y conserva el desbloqueo de las recetas originales. Los nombres compatibles con FIS son opcionales. Consulta la página de Nexus para ver las opciones de instalación y los requisitos.",
+          "Las imágenes muestran portadas completas generadas por IA sobre el fondo del refugio 111, no capturas del juego."
+        ],
+        "fr": [
+          "Les 15 livres de recettes de Nuka-World reçoivent de nouvelles illustrations pin-up, avec des dos et quatrièmes de couverture assortis. L’installateur HD propose des finitions neuves ou vieillies.",
+          "Le mod de remplacement nécessite Nuka-World et conserve le déblocage des recettes d’origine. Les noms compatibles avec FIS sont facultatifs. Consultez la page Nexus pour les options d’installation et les prérequis.",
+          "Les visuels montrent des couvertures complètes générées par IA sur le fond de l’abri 111, et non des captures en jeu."
+        ]
+      },
+      "promo": {
+        "src": "/assets/gaming/pinup-nuka-recipe-books-promo.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "changelog": [
+        {
+          "version": "1.0",
+          "text": "Initial release: 15 HD recipe book designs, matching backs and spines, pristine and weathered finishes, optional FIS names."
+        }
+      ]
     }
   ]
 }
