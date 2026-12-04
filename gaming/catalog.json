@@ -35,45 +35,49 @@
       "title": "K2040 Pin-up Magazine Covers — Replacer",
       "nexus": "https://www.nexusmods.com/fallout4/mods/111814",
       "description": {
-        "en": "134 retro-style magazine covers for Fallout 4, its DLCs and optional Creation Club content.",
-        "de": "134 Retro-Magazincover für Fallout 4, seine DLCs und optionale Creation-Club-Inhalte.",
-        "pt-PT": "134 capas de revistas de estilo retro para Fallout 4, os seus DLC e conteúdos opcionais do Creation Club.",
-        "es": "134 portadas de revistas de estilo retro para Fallout 4, sus DLC y contenido opcional del Creation Club.",
-        "fr": "134 couvertures de magazines rétro pour Fallout 4, ses DLC et les contenus optionnels du Creation Club."
+        "en": "130 pin-up magazine covers for Fallout 4 and its DLCs, plus optional Creation Club covers.",
+        "de": "130 Pin-up-Magazincover für Fallout 4 und seine DLCs sowie optionale Creation-Club-Cover.",
+        "pt-PT": "130 capas de revistas pin-up para Fallout 4 e os seus DLC, além de capas opcionais do Creation Club.",
+        "es": "130 portadas de revistas pin-up para Fallout 4 y sus DLC, más portadas opcionales del Creation Club.",
+        "fr": "130 couvertures de magazines pin-up pour Fallout 4 et ses DLC, plus des couvertures facultatives du Creation Club."
       },
       "images": [],
       "feature_post": "pinup-magazines",
       "overview": {
         "en": [
-          "A collection of 134 redesigned magazine covers for Fallout 4: 130 for the base game, Far Harbor and Nuka-World, plus four for optional Creation Club content. The illustrations draw on vintage pin-up art, retro science fiction and the world of Fallout.",
-          "Choose between standard and high-resolution versions. The gallery shows a selection of the AI-assisted cover artwork, rather than in-game screenshots.",
-          "Optional Creation Club packs are also available for Halloween Workshop (one cover) and Enclave Remnants (three covers), both in standard and high resolution."
+          "A collection of 130 redesigned magazine covers for the base game, Far Harbor and Nuka-World, plus optional Creation Club covers. Original placement and perks are preserved.",
+          "One installer offers standard or HD textures and optional FIS sorting. Choose which Creation Club covers to replace, with original content required. Three additional Creation Club covers are experimental.",
+          "The gallery shows selected AI-assisted cover artwork rather than gameplay screenshots."
         ],
         "de": [
-          "Eine Sammlung von 134 neu gestalteten Magazincovern für Fallout 4: 130 für das Hauptspiel, Far Harbor und Nuka-World sowie vier für optionale Creation-Club-Inhalte. Die Illustrationen verbinden klassische Pin-up-Kunst, Retro-Science-Fiction und die Welt von Fallout.",
-          "Zur Auswahl stehen eine Standard- und eine hochauflösende Version. Die Galerie zeigt ausgewählte, mit KI-Unterstützung erstellte Cover und keine Screenshots aus dem Spiel.",
-          "Optionale Creation-Club-Pakete für Halloween Workshop (ein Cover) und Enclave Remnants (drei Cover) sind ebenfalls erhältlich, jeweils in Standard- und hoher Auflösung."
+          "Eine Sammlung von 130 neu gestalteten Magazincovern für Hauptspiel, Far Harbor und Nuka-World sowie optionalen Creation-Club-Covern. Originalfundorte und Boni bleiben erhalten.",
+          "Ein Installer bietet Standard- oder HD-Texturen und optionale FIS-Sortierung. Wähle, welche Creation-Club-Cover ersetzt werden sollen; die Originalinhalte werden benötigt. Drei zusätzliche Creation-Club-Cover sind experimentell.",
+          "Die Galerie zeigt ausgewählte KI-unterstützte Cover und keine Screenshots aus dem Spiel."
         ],
         "pt-PT": [
-          "Uma coleção de 134 capas de revistas redesenhadas para Fallout 4: 130 para o jogo base, Far Harbor e Nuka-World, e quatro para conteúdos opcionais do Creation Club. As ilustrações inspiram-se na arte pin-up clássica, na ficção científica retro e no mundo de Fallout.",
-          "Escolhe entre as versões de resolução normal e alta. A galeria mostra uma seleção de capas criadas com o auxílio de IA, não capturas do jogo.",
-          "Também estão disponíveis pacotes opcionais do Creation Club para Halloween Workshop (uma capa) e Enclave Remnants (três capas), ambos em resolução normal e alta."
+          "Uma coleção de 130 capas redesenhadas para o jogo base, Far Harbor e Nuka-World, além de capas opcionais do Creation Club. Os locais e benefícios originais mantêm-se.",
+          "Um instalador oferece texturas normais ou HD e ordenação FIS opcional. Escolhe as capas do Creation Club a substituir; os conteúdos originais são necessários. Três capas adicionais são experimentais.",
+          "A galeria mostra capas selecionadas criadas com auxílio de IA, não capturas do jogo."
         ],
         "es": [
-          "Una colección de 134 portadas de revistas rediseñadas para Fallout 4: 130 para el juego base, Far Harbor y Nuka-World, y cuatro para contenido opcional del Creation Club. Las ilustraciones se inspiran en el arte pin-up clásico, la ciencia ficción retro y el mundo de Fallout.",
-          "Puedes elegir entre las versiones de resolución estándar y alta. La galería muestra una selección de portadas creadas con ayuda de IA, no capturas del juego.",
-          "También están disponibles paquetes opcionales de Creation Club para Halloween Workshop (una portada) y Enclave Remnants (tres portadas), ambos en resolución estándar y alta."
+          "Una colección de 130 portadas rediseñadas para el juego base, Far Harbor y Nuka-World, más portadas opcionales del Creation Club. Se conservan las ubicaciones y ventajas originales.",
+          "Un instalador ofrece texturas estándar o HD y clasificación FIS opcional. Elige qué portadas del Creation Club reemplazar; se requiere el contenido original. Tres portadas adicionales son experimentales.",
+          "La galería muestra portadas seleccionadas creadas con ayuda de IA, no capturas del juego."
         ],
         "fr": [
-          "Une collection de 134 couvertures de magazines revisitées pour Fallout 4 : 130 pour le jeu de base, Far Harbor et Nuka-World, et quatre pour les contenus optionnels du Creation Club. Les illustrations s’inspirent de l’art pin-up classique, de la science-fiction rétro et de l’univers de Fallout.",
-          "Deux versions sont disponibles, en résolution standard et haute. La galerie présente une sélection de couvertures créées avec l’aide de l’IA, et non des captures en jeu.",
-          "Des packs optionnels Creation Club sont également disponibles pour Halloween Workshop (une couverture) et Enclave Remnants (trois couvertures), en résolution standard et haute."
+          "Une collection de 130 couvertures revisitées pour le jeu de base, Far Harbor et Nuka-World, avec des couvertures facultatives du Creation Club. Les emplacements et avantages d’origine sont conservés.",
+          "Un installateur propose des textures standard ou HD et le tri FIS facultatif. Choisissez les couvertures du Creation Club à remplacer ; les contenus d’origine sont nécessaires. Trois couvertures supplémentaires sont expérimentales.",
+          "La galerie présente des couvertures sélectionnées créées avec l’aide de l’IA, et non des captures en jeu."
         ]
       },
       "related_mods": [
         "pinup-magazines-standalone"
       ],
       "changelog": [
+        {
+          "version": "1.1",
+          "text": "Combined Standard and HD in one installer. Added optional FIS sorting for 130 base-game and DLC magazines, integrated Enclave Remnants and Halloween Workshop, and added experimental Coffee and Donuts Workshop, Holiday Workshop and Sentinel Control System covers. Individual Replace/Skip choices check the original Creation Club content. Original placement, perks and loading-screen artwork are preserved."
+        },
         {
           "version": "1.0",
           "text": "130 new pin-up magazine covers for the base game, Far Harbor and Nuka-World. New covers for world objects, inventory inspection and loading screens."
@@ -86,11 +90,11 @@
       "title": "K2040’s Pin-Up Magazines — Standalone",
       "nexus": "https://www.nexusmods.com/fallout4/mods/111851",
       "description": {
-        "en": "134 separate collectible magazines with vintage pin-up artwork. Original magazines and their perks remain unchanged.",
-        "de": "134 eigenständige Sammelmagazine im Retro-Pin-up-Stil. Die Originalmagazine und ihre Boni bleiben unverändert.",
-        "pt-PT": "134 revistas colecionáveis independentes com ilustrações pin-up retro. As revistas originais e os seus benefícios permanecem inalterados.",
-        "es": "134 revistas coleccionables independientes con ilustraciones pin-up retro. Las revistas originales y sus ventajas no cambian.",
-        "fr": "134 magazines de collection indépendants aux illustrations pin-up rétro. Les magazines d’origine et leurs avantages restent inchangés."
+        "en": "130–137 independent collectible magazines with pin-up artwork. Original magazines and perks remain unchanged.",
+        "de": "130–137 eigenständige Sammelmagazine mit Pin-up-Artwork. Originalmagazine und Boni bleiben unverändert.",
+        "pt-PT": "130–137 revistas colecionáveis independentes com ilustrações pin-up. As revistas e os benefícios originais mantêm-se.",
+        "es": "130–137 revistas coleccionables independientes con ilustraciones pin-up. Las revistas y ventajas originales se conservan.",
+        "fr": "130 à 137 magazines de collection indépendants aux illustrations pin-up. Les magazines et avantages d’origine restent inchangés."
       },
       "images": [],
       "feature_post": "pinup-magazines-standalone",
@@ -99,27 +103,27 @@
       ],
       "overview": {
         "en": [
-          "Collect 134 additional issues without replacing the original magazines or gaining new perks. Choose distribution in the world, in loot, or both. The standalone edition can be used without the replacer or alongside it.",
+          "Collect 130 to 137 additional issues without replacing original magazines or gaining perks. Select optional collections, pickup animation and FIS names. Manually choose world distribution, loot and vendor distribution, both, or neither; install the requirements for the selected method.",
           "Standard and high-resolution textures are available. Tested with Fallout 4 version 1.10.163; other versions have not been tested. Check the official mod page for requirements and known issues.",
           "The gallery shows selected AI-generated cover artwork, not gameplay screenshots."
         ],
         "de": [
-          "Sammle 134 zusätzliche Ausgaben, ohne die Originalmagazine zu ersetzen oder neue Boni zu erhalten. Wähle die Verteilung in der Spielwelt, als Beute oder beides. Die Standalone-Version kann allein oder zusammen mit dem Replacer verwendet werden.",
+          "Sammle 130 bis 137 zusätzliche Ausgaben, ohne Originalmagazine zu ersetzen oder Boni zu erhalten. Wähle optionale Sammlungen, Aufhebeanimation und FIS-Namen. Wähle die Verteilung in der Spielwelt, als Beute und bei Händlern, beides oder keine Verteilung manuell; installiere die benötigten Voraussetzungen.",
           "Standard- und hochauflösende Texturen stehen zur Auswahl. Getestet mit Fallout 4 in Version 1.10.163; andere Versionen wurden nicht getestet. Voraussetzungen und bekannte Probleme findest du auf der offiziellen Modseite.",
           "Die Galerie zeigt ausgewählte KI-generierte Cover, keine Screenshots aus dem Spiel."
         ],
         "pt-PT": [
-          "Coleciona 134 edições adicionais sem substituir as revistas originais nem ganhar novos benefícios. Escolhe a distribuição pelo mundo, como saque ou ambas. A edição independente pode ser utilizada sozinha ou em conjunto com o mod de substituição.",
+          "Coleciona 130 a 137 edições adicionais sem substituir revistas originais nem obter benefícios. Escolhe coleções opcionais, animação de recolha e nomes FIS. Seleciona manualmente a distribuição no mundo, por saque e vendedores, ambas ou nenhuma; instala os requisitos do método escolhido.",
           "Estão disponíveis texturas de resolução normal e alta. Testada com Fallout 4 na versão 1.10.163; outras versões não foram testadas. Consulta a página oficial do mod para conhecer os requisitos e problemas conhecidos.",
           "A galeria mostra capas selecionadas geradas por IA, não capturas do jogo."
         ],
         "es": [
-          "Colecciona 134 números adicionales sin reemplazar las revistas originales ni obtener nuevas ventajas. Elige la distribución por el mundo, como botín o ambas. La edición independiente puede usarse sola o junto con la versión de reemplazo.",
+          "Colecciona de 130 a 137 números adicionales sin reemplazar revistas originales ni obtener ventajas. Elige colecciones opcionales, animación de recogida y nombres FIS. Selecciona manualmente la distribución por el mundo, botín y comerciantes, ambas o ninguna; instala los requisitos del método elegido.",
           "Hay texturas de resolución estándar y alta. Probado con Fallout 4 en la versión 1.10.163; no se han probado otras versiones. Consulta la página oficial del mod para ver los requisitos y problemas conocidos.",
           "La galería muestra una selección de portadas generadas por IA, no capturas del juego."
         ],
         "fr": [
-          "Collectionnez 134 numéros supplémentaires sans remplacer les magazines d’origine ni obtenir de nouveaux avantages. Choisissez la distribution dans le monde, dans le butin ou les deux. L’édition autonome peut être utilisée seule ou avec la version de remplacement.",
+          "Collectionnez 130 à 137 numéros supplémentaires sans remplacer les magazines d’origine ni obtenir de bonus. Choisissez les collections facultatives, l’animation de ramassage et les noms FIS. Sélectionnez manuellement la distribution dans le monde, le butin et les marchands, les deux ou aucune ; installez les prérequis correspondants.",
           "Des textures en résolution standard et haute sont disponibles. Testé avec Fallout 4 en version 1.10.163 ; les autres versions n’ont pas été testées. Consultez la page officielle du mod pour les prérequis et les problèmes connus.",
           "La galerie présente une sélection de couvertures générées par IA, et non des captures en jeu."
         ]
@@ -130,6 +134,18 @@
         "height": 1080
       },
       "changelog": [
+        {
+          "version": "1.5",
+          "text": "Removed automatic Base Object Swapper and RobCo Patcher detection. Choose world distribution, loot and vendor distribution, both, or neither manually. No distribution is the default. Game files and other options are unchanged."
+        },
+        {
+          "version": "1.4",
+          "text": "Improved automatic framework detection and recommendations, with manual confirmation available. Superseded by manual-only selection in 1.5."
+        },
+        {
+          "version": "1.3",
+          "text": "Combined Standard and HD in one installer, added three independent collectible covers and five optional collectible sets (130–137 issues), and added optional FIS sorting. Preserved collectible IDs and optional pickup animation; distribution uses only installed editions."
+        },
         {
           "version": "1.1",
           "text": "Fixed Vortex XML error."
@@ -595,6 +611,18 @@
       },
       "changelog": [
         {
+          "version": "1.3",
+          "text": "Removed automatic Base Object Swapper and RobCo Patcher detection. Choose world distribution, loot and vendor distribution, both, or neither manually. No distribution is the default. Game files and other options are unchanged."
+        },
+        {
+          "version": "1.2",
+          "text": "Added optional FIS sorting tags to all 11 items in both editions. Original names remain the default. Preserved perks, collectible IDs, pickup animation, distribution and visual choices."
+        },
+        {
+          "version": "1.1",
+          "text": "Added an optional native discovery animation for all 11 standalone collectibles. The standalone items still grant no perks; replacer and visual options are unchanged."
+        },
+        {
           "version": "1.0",
           "text": "Initial release: 11 covers, replacer and standalone options."
         }
@@ -623,26 +651,31 @@
         "en": [
           "The TurntLogic Collection redesigns 51 magazines and 12 hardcover books with HD front covers, matching backs and printed spines. Choose pristine or weathered artwork in one installer.",
           "Install and enable the original TurntLogic mods you want to replace. The installer lets you select all detected collections or individual ones. No official DLC is required. Original perks and locations remain unchanged; optional FIS sorting names are available.",
+          "Seven individual optional installers are also available. Each requires only its corresponding original mod; do not install the same collection through both the AIO and its individual installer.",
           "Original collections by TurntLogic. The selected previews show complete AI-generated cover illustrations, not gameplay screenshots."
         ],
         "de": [
           "Die TurntLogic Collection gestaltet 51 Magazine und 12 Hardcover-Bücher mit HD-Covern, passenden Rückseiten und bedruckten Buchrücken neu. Ein Installer bietet saubere oder gealterte Optik.",
           "Installiere und aktiviere die gewünschten Originalmods von TurntLogic. Im Installer kannst du alle erkannten oder einzelne Sammlungen auswählen. Offizielle DLCs sind nicht erforderlich. Originalboni und Fundorte bleiben unverändert; FIS-Sortiernamen sind optional.",
+          "Sieben einzelne optionale Installer sind ebenfalls verfügbar. Jeder benötigt nur die zugehörige Originalmod; installiere dieselbe Sammlung nicht sowohl über den AIO als auch über den Einzelinstaller.",
           "Originalsammlungen von TurntLogic. Die Vorschauen zeigen vollständige KI-generierte Cover, keine Screenshots aus dem Spiel."
         ],
         "pt-PT": [
           "A TurntLogic Collection redesenha 51 revistas e 12 livros de capa dura com capas HD, contracapas e lombadas a condizer. Um único instalador permite escolher acabamentos intactos ou envelhecidos.",
           "Instala e ativa os mods originais de TurntLogic que pretendes substituir. Escolhe todas as coleções detetadas ou apenas algumas. Não são necessários DLC oficiais. Os benefícios e locais originais mantêm-se; os nomes para ordenação FIS são opcionais.",
+          "Também estão disponíveis sete instaladores individuais opcionais. Cada um requer apenas o mod original correspondente; não instales a mesma coleção através do AIO e do instalador individual.",
           "Coleções originais de TurntLogic. As imagens mostram capas completas geradas por IA, não capturas do jogo."
         ],
         "es": [
           "TurntLogic Collection rediseña 51 revistas y 12 libros de tapa dura con portadas HD, contraportadas y lomos a juego. Un único instalador permite elegir acabados nuevos o envejecidos.",
           "Instala y activa los mods originales de TurntLogic que quieras reemplazar. Selecciona todas las colecciones detectadas o solo algunas. No se requieren DLC oficiales. Las ventajas y ubicaciones originales se conservan; los nombres de clasificación FIS son opcionales.",
+          "También hay siete instaladores individuales opcionales. Cada uno requiere solo el mod original correspondiente; no instales la misma colección mediante el AIO y el instalador individual.",
           "Colecciones originales de TurntLogic. Las imágenes muestran portadas completas generadas por IA, no capturas del juego."
         ],
         "fr": [
           "TurntLogic Collection redessine 51 magazines et 12 livres reliés avec des couvertures HD, des dos et des quatrièmes de couverture assortis. Un seul installateur propose des finitions neuves ou vieillies.",
           "Installez et activez les mods originaux de TurntLogic que vous souhaitez remplacer. Sélectionnez toutes les collections détectées ou seulement certaines. Aucun DLC officiel requis. Les avantages et emplacements d’origine sont conservés ; les noms de tri FIS sont facultatifs.",
+          "Sept installateurs individuels facultatifs sont également disponibles. Chacun ne nécessite que le mod original correspondant ; n’installez pas la même collection via l’AIO et l’installateur individuel.",
           "Collections originales de TurntLogic. Les aperçus montrent des couvertures complètes générées par IA, et non des captures en jeu."
         ]
       },
@@ -654,7 +687,7 @@
       "changelog": [
         {
           "version": "1.0",
-          "text": "Initial release: 63 publications across seven original collections, pristine and weathered finishes, optional FIS names."
+          "text": "Initial release: 63 publications across seven original collections, pristine and weathered HD finishes, optional FIS names. Added seven individual optional installers alongside the all-in-one package; each requires only its own original collection. Use either the AIO or individual installer for the same collection."
         }
       ]
     },
@@ -704,7 +737,17 @@
         "src": "/assets/gaming/pinup-mayhem-promo.webp",
         "width": 1920,
         "height": 1080
-      }
+      },
+      "changelog": [
+        {
+          "version": "1.1",
+          "text": "Added optional FIS sorting tags to all eight magazine editions for both finishes. Original names remain the default; HD textures, model choices, original mod dependency and distribution are preserved."
+        },
+        {
+          "version": "1.0",
+          "text": "Initial release: eight HD magazine editions with new front and back artwork, pristine or weathered finishes; original mod required."
+        }
+      ]
     },
     {
       "slug": "fo4-ui-framework",
@@ -755,7 +798,7 @@
       "changelog": [
         {
           "version": "1.0",
-          "text": "Initial release: unified settings, color customization and live layout editor; independently selectable Quick Attach Menu, Quest Journal and Prisma Minimap. No replacement HUD. Colored interior maps remain experimental."
+          "text": "Initial release: unified settings, color customization and live layout editor; independently selectable Quick Attach Menu, Quest Journal and Prisma Minimap. No replacement HUD. Colored interior maps remain experimental. Installer hotfix: corrected Vortex FOMOD validation and schema declaration without changing gameplay files."
         }
       ]
     },
@@ -783,26 +826,31 @@
         "en": [
           "All 15 Nuka-World recipe books receive new pin-up illustrations, with matching backs and spines. Choose pristine or weathered artwork in the HD installer.",
           "The replacer requires Nuka-World and preserves the original recipe unlocks. Optional FIS-compatible names are available. See the Nexus page for installation choices and requirements.",
+          "The standalone edition adds decorative collectibles without recipe unlocks. Manually choose optional world or loot/vendor distribution, both, or neither; install the selected frameworks first.",
           "The previews show complete AI-generated cover illustrations over the Vault 111 background, not gameplay screenshots."
         ],
         "de": [
           "Alle 15 Nuka-World-Rezeptbücher erhalten neue Pin-up-Illustrationen mit passenden Rückseiten und Buchrücken. Der HD-Installer bietet saubere oder gealterte Optik.",
           "Der Replacer benötigt Nuka-World und erhält die ursprünglichen Rezeptfreischaltungen. FIS-kompatible Namen sind optional. Installationsoptionen und Voraussetzungen stehen auf der Nexus-Seite.",
+          "Die Standalone-Version bietet dekorative Sammelobjekte ohne Rezeptfreischaltung. Wähle die optionale Verteilung in der Welt, als Beute und bei Händlern, beides oder keine Verteilung manuell; installiere zuerst die benötigten Frameworks.",
           "Die Vorschauen zeigen vollständige KI-generierte Cover vor dem Vault-111-Hintergrund, keine Screenshots aus dem Spiel."
         ],
         "pt-PT": [
           "Os 15 livros de receitas de Nuka-World recebem novas ilustrações pin-up, com contracapas e lombadas a condizer. O instalador HD permite escolher acabamentos intactos ou envelhecidos.",
           "O replacer requer Nuka-World e mantém o desbloqueio das receitas originais. Os nomes compatíveis com FIS são opcionais. Consulta a página do Nexus para conhecer as opções de instalação e os requisitos.",
+          "A edição independente acrescenta colecionáveis decorativos sem desbloquear receitas. Escolhe manualmente a distribuição no mundo, por saque e vendedores, ambas ou nenhuma; instala primeiro os sistemas necessários.",
           "As imagens mostram capas completas geradas por IA sobre o fundo do Vault 111, não capturas do jogo."
         ],
         "es": [
           "Los 15 libros de recetas de Nuka-World reciben nuevas ilustraciones pin-up, con contraportadas y lomos a juego. El instalador HD permite elegir un acabado nuevo o envejecido.",
           "El reemplazo requiere Nuka-World y conserva el desbloqueo de las recetas originales. Los nombres compatibles con FIS son opcionales. Consulta la página de Nexus para ver las opciones de instalación y los requisitos.",
+          "La edición independiente añade coleccionables decorativos sin desbloquear recetas. Elige manualmente la distribución por el mundo, botín y comerciantes, ambas o ninguna; instala primero los requisitos correspondientes.",
           "Las imágenes muestran portadas completas generadas por IA sobre el fondo del refugio 111, no capturas del juego."
         ],
         "fr": [
           "Les 15 livres de recettes de Nuka-World reçoivent de nouvelles illustrations pin-up, avec des dos et quatrièmes de couverture assortis. L’installateur HD propose des finitions neuves ou vieillies.",
           "Le mod de remplacement nécessite Nuka-World et conserve le déblocage des recettes d’origine. Les noms compatibles avec FIS sont facultatifs. Consultez la page Nexus pour les options d’installation et les prérequis.",
+          "L’édition autonome ajoute des objets de collection décoratifs sans débloquer de recettes. Choisissez manuellement la distribution dans le monde, le butin et les marchands, les deux ou aucune ; installez d’abord les prérequis.",
           "Les visuels montrent des couvertures complètes générées par IA sur le fond de l’abri 111, et non des captures en jeu."
         ]
       },
@@ -813,8 +861,12 @@
       },
       "changelog": [
         {
+          "version": "1.1",
+          "text": "Removed automatic Base Object Swapper and RobCo Patcher detection. Choose world distribution, loot and vendor distribution, both, or neither manually. No distribution is the default. Game files and other options are unchanged."
+        },
+        {
           "version": "1.0",
-          "text": "Initial release: 15 HD recipe book designs, matching backs and spines, pristine and weathered finishes, optional FIS names."
+          "text": "Initial release: 15 HD recipe book designs with matching backs and spines, pristine and weathered finishes, optional FIS names, and a choice between original-recipe replacer and decorative standalone collectibles. Standalone supports optional pickup reveal and distribution."
         }
       ]
     }

@@ -463,10 +463,10 @@ test("Both magazine editions retain their published release history in newest-fi
  const mods=JSON.parse(file("gaming/catalog.json")).mods;
  const a=mods.find(m=>m.slug==="pinup-magazines");
  const b=mods.find(m=>m.slug==="pinup-magazines-standalone");
- assert.deepEqual(a.changelog.map(r=>r.version),["1.0"]);
- assert.deepEqual(b.changelog.map(r=>r.version),["1.1","1.0"]);
- assert.ok(a.changelog[0].text.includes("130 new pin-up magazine covers"));
- assert.ok(b.changelog[0].text.includes("Vortex XML error"));
+ assert.deepEqual(a.changelog.map(r=>r.version),["1.1","1.0"]);
+ assert.deepEqual(b.changelog.map(r=>r.version),["1.5","1.4","1.3","1.1","1.0"]);
+ assert.ok(a.changelog.at(-1).text.includes("130 new pin-up magazine covers"));
+ assert.ok(b.changelog.find(r=>r.version==="1.1").text.includes("Vortex XML error"));
  for(const m of [a,b]){
   const html=file("gaming/mods/"+m.slug+"/index.html");
   assert.ok(html.includes("mod-changelog"));
@@ -595,4 +595,22 @@ test("Library catalogue preserves released edition languages, exact files and co
  for(const store of b.stores){assert.equal(store.language,"en");assert.ok(html.includes(store.url));}
  for(const m of JSON.parse(file("fiction/media.json")))assert.equal(digest(m.path.slice(1)),m.sha256);
  for(const d of Object.values(translations))assert.equal(Object.keys(d.fiction).length,26);
+});
+
+
+test("Current mod update notes preserve the installer-only release facts",()=>{
+ const mods=JSON.parse(file("gaming/catalog.json")).mods;
+ const latest={"pinup-magazines":"1.1","pinup-magazines-standalone":"1.5","pinup-skillbooks":"1.3","pinup-nuka-recipe-books":"1.1","pinup-mayhem-playboy":"1.1","pinup-turntlogic":"1.0","fo4-ui-framework":"1.0"};
+ for(const [slug,version] of Object.entries(latest)){
+  const mod=mods.find(m=>m.slug===slug);
+  assert.equal(mod.changelog[0].version,version);
+  assert.equal(new Set(mod.changelog.map(r=>r.version)).size,mod.changelog.length);
+ }
+ for(const slug of ["pinup-magazines-standalone","pinup-skillbooks","pinup-nuka-recipe-books"]){
+  const mod=mods.find(m=>m.slug===slug);
+  assert.match(mod.changelog[0].text,/Removed automatic Base Object Swapper and RobCo Patcher detection/);
+  assert.match(mod.changelog[0].text,/No distribution is the default/);
+ }
+ assert.match(mods.find(m=>m.slug==="pinup-turntlogic").changelog[0].text,/seven individual optional installers/);
+ assert.match(mods.find(m=>m.slug==="fo4-ui-framework").changelog[0].text,/Vortex FOMOD validation/);
 });
