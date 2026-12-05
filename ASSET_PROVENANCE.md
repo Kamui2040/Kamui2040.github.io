@@ -136,3 +136,10 @@ K2040-selected AI-generated cover illustrations used in the published social cam
 - `assets/gaming/pinup-nuka-recipe-books-promo.webp` — 1920 × 1080; SHA-256 `51946b483f8bf0eccfd6a8e9b466371f23682b3f00b702fb00549fd8730ad02e`; approved composition SHA-256 `498c895a5e0d023d3b82f656e85d047e558004868db8e36f50703a0bb438e723`.
 - `assets/gaming/pinup-nuka-recipe-books-sunrise.webp` — 1080 × 1350; SHA-256 `0c8ed196312b1fc3d2f4f2fdea2cb9257da47ddf50a740e5c8f197c0ebe30651`; approved composition SHA-256 `87ddf38d7ad110f4ec3a002e6cd0758d5665281cfa7c42646f6e70b8aa42818d`.
 - `assets/gaming/pinup-nuka-recipe-books-berry.webp` — 1080 × 1350; SHA-256 `f2504162c220deb0a49a12a237c4b6310eb4303a325c1c5f1d15b68098b3be91`; approved composition SHA-256 `cbaaafad3359c77fe0447892bc50a456bfa08ee04acc95ebd29fe0072f4942cc`.
+
+## Chilacinhchila Collection release media
+
+Selected AI-generated cover illustrations, using the established K2040 frame, wordmark and monochrome Vault 111 backdrop. Complete Locksmith Reader and Salesman Weekly covers from the approved public campaign. Lossless WebP conversions preserve decoded pixels and dimensions; original masters remain private.
+- `assets/gaming/pinup-chilacinhchila-promo.webp` — 1920 × 1080; SHA-256 `bcc05fcc8a4e6382ebdaab72197272a8a0460b250811258e063d3e709989dc86`; approved composition SHA-256 `61a76d7de5938874fc3a48217783e2d107f176c8c360b8edb44508f315bc3861`.
+- `assets/gaming/pinup-chilacinhchila-locksmith-reader.webp` — 1080 × 1350; SHA-256 `df4b8f22eddfdec71fc5442cdc186be53cbad3c4fd9b09e099b7a18c96a9ddea`; approved composition SHA-256 `7c010dbde44ca63fe39ac77c70e533b9b0ee59f3684837464643d95acc1f23e6`.
+- `assets/gaming/pinup-chilacinhchila-salesman-weekly.webp` — 1080 × 1350; SHA-256 `660e45016ba57421621f386b6437dd57c446a9afa0816815792a3fce9cc2e6ef`; approved composition SHA-256 `ecfb9f690a64835c29a12e567c199875876cc0865fcbb6159806e4e5fdf6e634`.

@@ -869,6 +869,69 @@
           "text": "Initial release: 15 HD recipe book designs with matching backs and spines, pristine and weathered finishes, optional FIS names, and a choice between original-recipe replacer and decorative standalone collectibles. Standalone supports optional pickup reveal and distribution."
         }
       ]
+    },
+    {
+      "slug": "pinup-chilacinhchila",
+      "game": "fallout4",
+      "title": "K2040 Pin-Up Magazines — Chilacinhchila Collection",
+      "nexus": "https://www.nexusmods.com/fallout4/mods/112241",
+      "description": {
+        "en": "32 HD pin-up magazine covers across three collections by chilacinhchila.",
+        "de": "32 Pin-up-Magazincover in HD für drei Sammlungen von chilacinhchila.",
+        "pt-PT": "32 capas pin-up de revistas em HD para três coleções de chilacinhchila.",
+        "es": "32 portadas pin-up de revistas en HD para tres colecciones de chilacinhchila.",
+        "fr": "32 couvertures de magazines pin-up HD pour trois collections de chilacinhchila."
+      },
+      "images": [],
+      "feature_post": "pinup-chilacinhchila",
+      "related_mods": [
+        "pinup-turntlogic",
+        "pinup-magazines",
+        "pinup-skillbooks"
+      ],
+      "overview": {
+        "en": [
+          "New artwork for 15 Cat’s Paw magazines, 16 New Vegas Skill Magazines in the Commonwealth, and Slocum’s Buzzbites Recipe. All 32 designs include HD covers, matching backs and printed spines, with pristine or weathered finishes.",
+          "Install the corresponding original mods by chilacinhchila. Choose each collection individually in the all-in-one installer, or use one of the three individual installers. Cat’s Paw requires the normal edition. Do not install the same collection twice.",
+          "Original perks, recipe and locations are retained. Optional FIS-compatible names are available. Designed for Fallout 4 Old Gen (1.10.163).",
+          "The gallery shows selected complete AI-generated cover illustrations, not gameplay screenshots."
+        ],
+        "de": [
+          "Neue Illustrationen für 15 Cat’s Paw-Magazine, 16 New Vegas Skill Magazines in the Commonwealth und Slocum’s Buzzbites Recipe. Alle 32 Motive erhalten HD-Cover, passende Rückseiten und bedruckte Buchrücken in sauberer oder gealterter Optik.",
+          "Installiere die jeweiligen Originalmods von chilacinhchila. Wähle die Sammlungen einzeln im AIO oder nutze einen der drei Einzelinstaller. Für Cat’s Paw wird die normale Version benötigt. Installiere dieselbe Sammlung nicht doppelt.",
+          "Originalboni, Rezept und Fundorte bleiben erhalten. FIS-kompatible Namen sind optional. Für Fallout 4 Old Gen (1.10.163) entwickelt.",
+          "Die Galerie zeigt ausgewählte vollständige KI-generierte Cover, keine Screenshots aus dem Spiel."
+        ],
+        "pt-PT": [
+          "Novas ilustrações para 15 revistas Cat’s Paw, 16 New Vegas Skill Magazines in the Commonwealth e Slocum’s Buzzbites Recipe. Os 32 motivos incluem capas HD, contracapas e lombadas impressas a condizer, com acabamento intacto ou envelhecido.",
+          "Instala os mods originais correspondentes de chilacinhchila. Seleciona cada coleção no instalador AIO ou utiliza um dos três instaladores individuais. Cat’s Paw requer a edição normal. Não instales a mesma coleção duas vezes.",
+          "Os benefícios, a receita e os locais originais mantêm-se. Os nomes compatíveis com FIS são opcionais. Concebido para Fallout 4 Old Gen (1.10.163).",
+          "A galeria mostra capas completas selecionadas, geradas por IA, e não capturas do jogo."
+        ],
+        "es": [
+          "Nuevas ilustraciones para 15 revistas Cat’s Paw, 16 New Vegas Skill Magazines in the Commonwealth y Slocum’s Buzzbites Recipe. Los 32 diseños incluyen portadas HD, contraportadas y lomos impresos a juego, con acabado nuevo o envejecido.",
+          "Instala los mods originales correspondientes de chilacinhchila. Selecciona cada colección en el instalador AIO o utiliza uno de los tres instaladores individuales. Cat’s Paw requiere la edición normal. No instales dos veces la misma colección.",
+          "Se conservan las ventajas, la receta y las ubicaciones originales. Los nombres compatibles con FIS son opcionales. Diseñado para Fallout 4 Old Gen (1.10.163).",
+          "La galería muestra portadas completas seleccionadas, generadas por IA, no capturas del juego."
+        ],
+        "fr": [
+          "Nouvelles illustrations pour 15 magazines Cat’s Paw, 16 New Vegas Skill Magazines in the Commonwealth et Slocum’s Buzzbites Recipe. Les 32 créations comprennent des couvertures HD, des quatrièmes de couverture et des dos imprimés assortis, neufs ou vieillis.",
+          "Installez les mods originaux correspondants de chilacinhchila. Sélectionnez chaque collection dans l’installateur AIO ou utilisez l’un des trois installateurs individuels. Cat’s Paw nécessite l’édition normale. N’installez pas deux fois la même collection.",
+          "Les avantages, la recette et les emplacements d’origine sont conservés. Les noms compatibles avec FIS sont facultatifs. Conçu pour Fallout 4 Old Gen (1.10.163).",
+          "La galerie présente une sélection de couvertures complètes générées par IA, et non des captures en jeu."
+        ]
+      },
+      "promo": {
+        "src": "/assets/gaming/pinup-chilacinhchila-promo.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "changelog": [
+        {
+          "version": "1.0",
+          "text": "Initial release: 32 magazine designs across three original collections. HD covers, matching backs and printed spines; pristine and weathered finishes. Selectable AIO and three individual installers; original perks, recipe and locations retained; optional FIS sorting."
+        }
+      ]
     }
   ]
 }
