@@ -35,6 +35,40 @@ window.K2040_SITE_NEWS = [
     }
   },
   {
+    "id": "gaming-pinup-chilacinhchila",
+    "projectId": "game-projects",
+    "date": "2026-12-05",
+    "pinned": false,
+    "href": "/gaming/news/pinup-chilacinhchila/",
+    "strings": {
+      "en": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Chilacinhchila Collection released",
+        "summary": "32 HD pin-up magazine covers across three collections by chilacinhchila."
+      },
+      "de": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Chilacinhchila Collection erschienen",
+        "summary": "32 Pin-up-Magazincover in HD für drei Sammlungen von chilacinhchila."
+      },
+      "pt-PT": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: lançamento da Chilacinhchila Collection",
+        "summary": "32 capas pin-up de revistas em HD para três coleções de chilacinhchila."
+      },
+      "es": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Chilacinhchila Collection disponible",
+        "summary": "32 portadas pin-up de revistas en HD para tres colecciones de chilacinhchila."
+      },
+      "fr": {
+        "category": "Fallout 4",
+        "title": "Fallout 4 : sortie de la Chilacinhchila Collection",
+        "summary": "32 couvertures de magazines pin-up HD pour trois collections de chilacinhchila."
+      }
+    }
+  },
+  {
     "id": "gaming-pinup-nuka-recipe-books",
     "projectId": "game-projects",
     "date": "2026-12-04",
