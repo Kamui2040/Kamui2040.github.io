@@ -146,8 +146,8 @@ Selected AI-generated cover illustrations, using the established K2040 frame, wo
 
 ## Mutant Menagerie Collection release media
 
-K2040 promotional graphics using the established monochrome Vault 111 backdrop, brand frame and wordmark. These three graphics use type and labels only: no cover artwork, models, gameplay screenshots or newly generated artwork. Source masters stay private.
+K2040 promotional graphics using the established monochrome Vault 111 backdrop, brand frame and wordmark. The overview uses the supplied Boils, Broils & Bakes and Mutfruit & Hubflower covers. The article gallery uses the supplied Mutant Menagerie Volume I and Bloodleaf & Siltbean covers. Covers are shown in full, without retouching. Source files stay private.
 
-- `assets/gaming/pinup-mutant-menagerie-promo.webp` — 1920 × 1080; SHA-256 `8d28b1efe2abdabc12d1149fe6d11f638a7abd1b9ba1b6a650a53f6da7be75d7`.
-- `assets/gaming/pinup-mutant-menagerie-collection.webp` — 1080 × 1350; SHA-256 `fe3b44b9a1b9c966b52c601a2f3751ad46186322591cfa77561b66fe5a3f4e42`.
-- `assets/gaming/pinup-mutant-menagerie-features.webp` — 1080 × 1350; SHA-256 `2609af16c00f1160dd1322fddea49aa3f85e7b064b8561769dc8e1db8a443aa8`.
+- `assets/gaming/pinup-mutant-menagerie-promo.webp` — 1920 × 1080; SHA-256 `ea6447261878f86b4f2e304f9b78384761f0d839d339a838cc89786433db5fe3`.
+- `assets/gaming/pinup-mutant-menagerie-collection.webp` — 1080 × 1350; SHA-256 `214ada39316649d2da3cdb8716de65a18be9e128f9d15cb01ec846cd1ed28ef7`.
+- `assets/gaming/pinup-mutant-menagerie-features.webp` — 1080 × 1350; SHA-256 `ff717ef915739e1583a24d84f8401b56bdf99b4b074ba65d87fd022e1ffe9ea4`.
