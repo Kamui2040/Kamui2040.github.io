@@ -35,6 +35,40 @@ window.K2040_SITE_NEWS = [
     }
   },
   {
+    "id": "gaming-pinup-mutant-menagerie",
+    "projectId": "game-projects",
+    "date": "2026-12-06",
+    "pinned": false,
+    "href": "/gaming/news/pinup-mutant-menagerie/",
+    "strings": {
+      "en": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Mutant Menagerie Collection released",
+        "summary": "19 HD pin-up designs for Mutant Menagerie, with matching backs and spines."
+      },
+      "de": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Mutant Menagerie Collection erschienen",
+        "summary": "19 Pin-up-Motive in HD für Mutant Menagerie mit passenden Rückseiten und Buchrücken."
+      },
+      "pt-PT": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: lançamento da Mutant Menagerie Collection",
+        "summary": "19 ilustrações pin-up em HD para Mutant Menagerie, com contracapas e lombadas a condizer."
+      },
+      "es": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Mutant Menagerie Collection disponible",
+        "summary": "19 diseños pin-up en HD para Mutant Menagerie, con contraportadas y lomos a juego."
+      },
+      "fr": {
+        "category": "Fallout 4",
+        "title": "Fallout 4 : sortie de la Mutant Menagerie Collection",
+        "summary": "19 illustrations pin-up HD pour Mutant Menagerie, avec quatrièmes de couverture et dos assortis."
+      }
+    }
+  },
+  {
     "id": "gaming-pinup-chilacinhchila",
     "projectId": "game-projects",
     "date": "2026-12-05",
