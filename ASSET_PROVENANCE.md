@@ -143,3 +143,11 @@ Selected AI-generated cover illustrations, using the established K2040 frame, wo
 - `assets/gaming/pinup-chilacinhchila-promo.webp` — 1920 × 1080; SHA-256 `bcc05fcc8a4e6382ebdaab72197272a8a0460b250811258e063d3e709989dc86`; approved composition SHA-256 `61a76d7de5938874fc3a48217783e2d107f176c8c360b8edb44508f315bc3861`.
 - `assets/gaming/pinup-chilacinhchila-locksmith-reader.webp` — 1080 × 1350; SHA-256 `df4b8f22eddfdec71fc5442cdc186be53cbad3c4fd9b09e099b7a18c96a9ddea`; approved composition SHA-256 `7c010dbde44ca63fe39ac77c70e533b9b0ee59f3684837464643d95acc1f23e6`.
 - `assets/gaming/pinup-chilacinhchila-salesman-weekly.webp` — 1080 × 1350; SHA-256 `660e45016ba57421621f386b6437dd57c446a9afa0816815792a3fce9cc2e6ef`; approved composition SHA-256 `ecfb9f690a64835c29a12e567c199875876cc0865fcbb6159806e4e5fdf6e634`.
+
+## Mutant Menagerie Collection release media
+
+K2040 promotional graphics using the established monochrome Vault 111 backdrop, brand frame and wordmark. These three graphics use type and labels only: no cover artwork, models, gameplay screenshots or newly generated artwork. Source masters stay private.
+
+- `assets/gaming/pinup-mutant-menagerie-promo.webp` — 1920 × 1080; SHA-256 `8d28b1efe2abdabc12d1149fe6d11f638a7abd1b9ba1b6a650a53f6da7be75d7`.
+- `assets/gaming/pinup-mutant-menagerie-collection.webp` — 1080 × 1350; SHA-256 `fe3b44b9a1b9c966b52c601a2f3751ad46186322591cfa77561b66fe5a3f4e42`.
+- `assets/gaming/pinup-mutant-menagerie-features.webp` — 1080 × 1350; SHA-256 `2609af16c00f1160dd1322fddea49aa3f85e7b064b8561769dc8e1db8a443aa8`.

@@ -932,6 +932,69 @@
           "text": "Initial release: 32 magazine designs across three original collections. HD covers, matching backs and printed spines; pristine and weathered finishes. Selectable AIO and three individual installers; original perks, recipe and locations retained; optional FIS sorting."
         }
       ]
+    },
+    {
+      "slug": "pinup-mutant-menagerie",
+      "game": "fallout4",
+      "title": "K2040 - Pin-Up Mutant Menagerie Collection",
+      "nexus": "https://www.nexusmods.com/fallout4/mods/112283",
+      "description": {
+        "en": "19 HD pin-up designs for Mutant Menagerie, with matching backs and spines.",
+        "de": "19 Pin-up-Motive in HD für Mutant Menagerie mit passenden Rückseiten und Buchrücken.",
+        "pt-PT": "19 ilustrações pin-up em HD para Mutant Menagerie, com contracapas e lombadas a condizer.",
+        "es": "19 diseños pin-up en HD para Mutant Menagerie, con contraportadas y lomos a juego.",
+        "fr": "19 illustrations pin-up HD pour Mutant Menagerie, avec quatrièmes de couverture et dos assortis."
+      },
+      "images": [],
+      "feature_post": "pinup-mutant-menagerie",
+      "related_mods": [
+        "pinup-chilacinhchila",
+        "pinup-magazines",
+        "pinup-nuka-recipe-books"
+      ],
+      "overview": {
+        "en": [
+          "New artwork for five bestiary volumes, the Full Compendium, three farming guides and ten cooking guides. All 19 designs have matching HD fronts, backs and single-line spines. Choose a pristine or weathered finish.",
+          "Mutant Menagerie - Life Finds A Way by StamperDoesMods is required. The replacer keeps the original gameplay, reading content, recipe unlocks and locations. The standalone adds decorative copies without perks or recipe unlocks. Craft them under Chemistry Station > Collectibles for one cloth and one adhesive each. You need the matching original, but crafting does not consume it.",
+          "Designed for Fallout 4 Old Gen (1.10.163). FIS sorting is optional. For the standalone, choose Base Object Swapper, RobCo Patcher, both or neither manually. Neither is needed for crafting.",
+          "The gallery shows promotional graphics, not gameplay screenshots. The cover illustrations in the mod were generated with AI."
+        ],
+        "de": [
+          "Neue Illustrationen für fünf Bestiarium-Bände, das vollständige Kompendium, drei Landwirtschafts- und zehn Kochratgeber. Alle 19 Motive haben passende Vorder- und Rückseiten in HD sowie einzeilig beschriftete Buchrücken. Wähle zwischen sauberer und gealterter Optik.",
+          "Mutant Menagerie - Life Finds A Way von StamperDoesMods wird benötigt. Der Replacer erhält das ursprüngliche Gameplay, die Lesetexte, die Rezeptfreischaltungen und die Fundorte. Die Standalone-Version bietet dekorative Exemplare ohne Boni oder Rezeptfreischaltungen. An der Chemiestation unter „Collectibles“ kostet jedes Exemplar einmal Stoff und einmal Klebstoff. Das passende Original ist erforderlich, wird aber nicht verbraucht.",
+          "Für Fallout 4 Old Gen (1.10.163) entwickelt. FIS-Sortierung ist optional. Wähle für die Standalone-Version Base Object Swapper, RobCo Patcher, beide oder keinen davon manuell aus. Zum Herstellen brauchst du keines der beiden Programme.",
+          "Die Galerie zeigt Werbegrafiken, keine Screenshots aus dem Spiel. Die Cover-Illustrationen im Mod wurden mit KI erstellt."
+        ],
+        "pt-PT": [
+          "Novas ilustrações para cinco volumes do bestiário, o compêndio completo, três guias de agricultura e dez guias de culinária. Os 19 motivos incluem capas e contracapas em HD e lombadas com texto numa só linha. Podes escolher um acabamento intacto ou envelhecido.",
+          "É necessário o mod Mutant Menagerie - Life Finds A Way de StamperDoesMods. A versão de substituição mantém a jogabilidade, os textos, o desbloqueio de receitas e os locais originais. A versão autónoma acrescenta cópias decorativas sem vantagens nem desbloqueios. Fabrica-as na estação de química, em «Collectibles», com uma unidade de tecido e uma de adesivo por cópia. Precisas do original correspondente, mas este não é consumido.",
+          "Concebido para Fallout 4 Old Gen (1.10.163). A ordenação FIS é opcional. Para a versão autónoma, seleciona manualmente Base Object Swapper, RobCo Patcher, ambos ou nenhum. Não precisas de nenhum para fabricar as cópias.",
+          "A galeria mostra imagens promocionais, não capturas do jogo. As ilustrações das capas no mod foram geradas por IA."
+        ],
+        "es": [
+          "Nuevas ilustraciones para cinco volúmenes del bestiario, el compendio completo, tres guías de agricultura y diez guías de cocina. Los 19 diseños incluyen portadas y contraportadas en HD y lomos con texto en una sola línea. Elige un acabado nuevo o envejecido.",
+          "Se requiere Mutant Menagerie - Life Finds A Way de StamperDoesMods. El reemplazo conserva la jugabilidad, los textos, el desbloqueo de recetas y las ubicaciones originales. La versión independiente añade copias decorativas sin ventajas ni desbloqueos. Fabrícalas en la estación química, en «Collectibles», con una unidad de tela y una de adhesivo por copia. Necesitas el original correspondiente, pero no se consume.",
+          "Diseñado para Fallout 4 Old Gen (1.10.163). La clasificación FIS es opcional. Para la versión independiente, elige manualmente Base Object Swapper, RobCo Patcher, ambos o ninguno. No necesitas ninguno para fabricar las copias.",
+          "La galería muestra imágenes promocionales, no capturas del juego. Las ilustraciones de las portadas del mod se generaron con IA."
+        ],
+        "fr": [
+          "Nouvelles illustrations pour cinq volumes du bestiaire, le compendium complet, trois guides d’agriculture et dix guides de cuisine. Les 19 créations comprennent des couvertures et quatrièmes de couverture HD et des dos au texte sur une seule ligne. Choisissez une finition neuve ou vieillie.",
+          "Le mod Mutant Menagerie - Life Finds A Way de StamperDoesMods est requis. La version de remplacement conserve le fonctionnement, les textes, le déblocage des recettes et les emplacements d’origine. La version indépendante ajoute des copies décoratives sans bonus ni déblocages. Fabriquez-les à la station de chimie, dans « Collectibles », avec un tissu et un adhésif par copie. L’original correspondant est requis, mais n’est pas consommé.",
+          "Conçu pour Fallout 4 Old Gen (1.10.163). Le tri FIS est facultatif. Pour la version indépendante, sélectionnez manuellement Base Object Swapper, RobCo Patcher, les deux ou aucun. Aucun des deux n’est nécessaire à la fabrication.",
+          "La galerie montre des visuels promotionnels, pas des captures en jeu. Les illustrations des couvertures du mod ont été générées par IA."
+        ]
+      },
+      "promo": {
+        "src": "/assets/gaming/pinup-mutant-menagerie-promo.webp",
+        "width": 1920,
+        "height": 1080
+      },
+      "changelog": [
+        {
+          "version": "1.0",
+          "text": "Initial release: 19 HD fronts, backs and single-line spines, with pristine or weathered finishes. Choose the replacer or craft decorative copies without consuming the original. Optional FIS sorting and manual standalone distribution through BOS, RobCo, both or neither."
+        }
+      ]
     }
   ]
 }
