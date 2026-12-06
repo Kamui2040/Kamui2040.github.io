@@ -251,7 +251,7 @@ test("Supported languages selectable and persist without old storage dependency"
 });
 test("Public links manifest contains only approved hosts",()=>{
  const expected={"github":"github.com","instagram":"www.instagram.com","facebook":"www.facebook.com",
- "threads":"www.threads.com","nexus":"www.nexusmods.com","ko-fi":"ko-fi.com","crypto-donations":"trocador.app","patreon":"www.patreon.com"};
+ "threads":"www.threads.com","x":"x.com","nexus":"www.nexusmods.com","ko-fi":"ko-fi.com","crypto-donations":"trocador.app","patreon":"www.patreon.com"};
  assert.deepEqual(keys(manifest),keys(expected));
  for(const [label,href] of Object.entries(manifest)){
   const parsed=new URL(href);
@@ -275,6 +275,7 @@ test("Links introduction is compact and Patreon lives among social profiles",()=
  const profile=html.split('aria-labelledby="profile-title">')[1].split("</section>")[0];
  const support=html.split('aria-labelledby="support-title">')[1].split("</section>")[0];
  assert.ok(profile.includes("<strong>Patreon</strong>"));
+ assert.match(profile, /href="https:\/\/x\.com\/K2040Projects"[^>]*><strong>X<\/strong><span>@K2040Projects<\/span>/);
  assert.ok(!support.includes("Patreon"));
  assert.ok(profile.indexOf("Nexus Mods") < profile.indexOf("Patreon"));
  assert.ok(profile.indexOf("Patreon") < profile.indexOf("<strong>X</strong>"));
@@ -288,7 +289,8 @@ test("Unverified platforms and offline project sites are non-clickable",()=>{
  for(const name of ["Patreon","TikTok",">X<"]){
   assert.ok(html.includes(name),name);
  }
- assert.equal((html.match(/class="directory-item directory-item--unavailable"/g)||[]).length,2);
+ assert.equal((html.match(/class="directory-item directory-item--unavailable"/g)||[]).length,1);
+ assert.ok(html.includes('<strong>TikTok</strong>'));
  assert.ok(html.includes('class="directory-item" href="/gaming/"'));
  assert.ok(html.includes('href="https://www.patreon.com/cw/k2040"'));
  assert.ok(!html.includes('href="https://kamui2040.github.io/K2040-Gaming-Mods/'));

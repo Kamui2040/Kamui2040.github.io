@@ -17,7 +17,7 @@ import fiction
 
 ROOT=Path(__file__).resolve().parent.parent
 DEST=json.loads((ROOT/"relaunch-destinations.json").read_text())
-HOSTS={"github":"github.com","instagram":"www.instagram.com","facebook":"www.facebook.com","threads":"www.threads.com","nexus":"www.nexusmods.com","ko-fi":"ko-fi.com","crypto-donations":"trocador.app","patreon":"www.patreon.com"}
+HOSTS={"github":"github.com","instagram":"www.instagram.com","facebook":"www.facebook.com","threads":"www.threads.com","x":"x.com","nexus":"www.nexusmods.com","ko-fi":"ko-fi.com","crypto-donations":"trocador.app","patreon":"www.patreon.com"}
 assert set(DEST)==set(HOSTS)
 for key, url in DEST.items():
     parsed=urlparse(url)
@@ -263,7 +263,7 @@ def directory() -> str:
       {directory_entry("Threads","@k2040.projects","threads")}
       {directory_entry("Nexus Mods","K2040","nexus")}
       {directory_entry("Patreon","patreon.com/cw/k2040","patreon")}
-      {directory_entry("X",copy("links.notLive","Not available yet"),disabled=True)}
+      {directory_entry("X","@K2040Projects","x")}
       {directory_entry("TikTok",copy("links.notLive","Not available yet"),disabled=True)}
     </div>
   </section>
