@@ -602,7 +602,7 @@ test("Library catalogue preserves released edition languages, exact files and co
 
 test("Current mod update notes preserve the installer-only release facts",()=>{
  const mods=JSON.parse(file("gaming/catalog.json")).mods;
- const latest={"pinup-magazines":"1.1","pinup-magazines-standalone":"1.5","pinup-skillbooks":"1.3","pinup-nuka-recipe-books":"1.1","pinup-mayhem-playboy":"1.1","pinup-turntlogic":"1.0","fo4-ui-framework":"1.0"};
+ const latest={"pinup-magazines":"1.1","pinup-magazines-standalone":"1.5","pinup-skillbooks":"1.3","pinup-nuka-recipe-books":"1.2","pinup-mutant-menagerie":"1.1.1","pinup-chilacinhchila":"1.1","pinup-mayhem-playboy":"1.1","pinup-turntlogic":"1.0","fo4-ui-framework":"1.0"};
  for(const [slug,version] of Object.entries(latest)){
   const mod=mods.find(m=>m.slug===slug);
   assert.equal(mod.changelog[0].version,version);
@@ -610,9 +610,27 @@ test("Current mod update notes preserve the installer-only release facts",()=>{
  }
  for(const slug of ["pinup-magazines-standalone","pinup-skillbooks","pinup-nuka-recipe-books"]){
   const mod=mods.find(m=>m.slug===slug);
-  assert.match(mod.changelog[0].text,/Removed automatic Base Object Swapper and RobCo Patcher detection/);
-  assert.match(mod.changelog[0].text,/No distribution is the default/);
+  const distribution=slug==="pinup-nuka-recipe-books" ? mod.changelog.find(r=>r.version==="1.1") : mod.changelog[0];
+  assert.match(distribution.text,/Removed automatic Base Object Swapper and RobCo Patcher detection/);
+  assert.match(distribution.text,/No distribution is the default/);
  }
  assert.match(mods.find(m=>m.slug==="pinup-turntlogic").changelog[0].text,/seven individual optional installers/);
  assert.match(mods.find(m=>m.slug==="fo4-ui-framework").changelog[0].text,/Vortex FOMOD validation/);
+});
+
+test("Workshop poster roundup includes every confirmed mod and locale",()=>{
+ const html=file("gaming/news/magazine-workshop-posters/index.html");
+ const posts=JSON.parse(file("gaming/posts.json"));
+ const post=posts.find(p=>p.slug==="magazine-workshop-posters");
+ assert.deepEqual(post.also_covers,["pinup-chilacinhchila","pinup-nuka-recipe-books"]);
+ for(const l of Object.keys(translations)){
+  assert.ok(post.translations[l].paragraphs[0].includes("1.1.1"));
+  assert.ok(post.translations[l].paragraphs[0].includes("1.2"));
+ }
+ for(const id of ["112283","112241","112183"]){
+  const href='href="https://www.nexusmods.com/fallout4/mods/'+id+'"';
+  assert.equal(html.split(href).length,2);
+ }
+ assert.equal(post.artwork.length,3);
+ assert.equal(JSON.parse(file("gaming/catalog.json")).mods.filter(m=>m.feature_post===post.slug).length,0);
 });

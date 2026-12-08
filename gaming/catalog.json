@@ -861,6 +861,10 @@
       },
       "changelog": [
         {
+          "version": "1.2",
+          "text": "Added 90 optional Workshop posters, improved rack fit and previews, and fixed an installer error in Vortex. Standalone no longer shows the incorrect Nuka-World DLC warning."
+        },
+        {
           "version": "1.1",
           "text": "Removed automatic Base Object Swapper and RobCo Patcher detection. Choose world distribution, loot and vendor distribution, both, or neither manually. No distribution is the default. Game files and other options are unchanged."
         },
@@ -928,6 +932,10 @@
       },
       "changelog": [
         {
+          "version": "1.1",
+          "text": "Added 192 optional Workshop posters, improved rack fit and previews, corrected cover prices, and updated the all-in-one and three individual installers."
+        },
+        {
           "version": "1.0",
           "text": "Initial release: 32 magazine designs across three original collections. HD covers, matching backs and printed spines; pristine and weathered finishes. Selectable AIO and three individual installers; original perks, recipe and locations retained; optional FIS sorting."
         }
@@ -990,6 +998,14 @@
         "height": 1080
       },
       "changelog": [
+        {
+          "version": "1.1.1",
+          "text": "Fixed an installer error in Vortex."
+        },
+        {
+          "version": "1.1",
+          "text": "Added 114 optional Workshop posters, improved rack fit and previews, and fixed Full-edition references and the chemistry-station freeze when crafting decorative copies."
+        },
         {
           "version": "1.0",
           "text": "Initial release: 19 HD fronts, backs and single-line spines, with pristine or weathered finishes. Choose the replacer or craft decorative copies without consuming the original. Optional FIS sorting and manual standalone distribution through BOS, RobCo, both or neither."

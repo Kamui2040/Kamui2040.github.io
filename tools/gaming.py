@@ -49,10 +49,15 @@ def load(root, langs):
     assert isinstance(posts,list)
     seen=set()
     for post in posts:
-        assert set(post)=={"slug","date","mod","translations","artwork"}
+        required={"slug","date","mod","translations","artwork"}
+        assert required <= set(post) <= required | {"also_covers"}
         assert SLUG.fullmatch(post["slug"]) and post["slug"] not in seen
         seen.add(post["slug"])
-        assert post["mod"] in {m["slug"] for m in catalog["mods"]}
+        mod_games={m["slug"]:m["game"] for m in catalog["mods"]}
+        assert post["mod"] in mod_games
+        also_covers=post.get("also_covers",[])
+        assert isinstance(also_covers,list) and len(also_covers)==len(set(also_covers))
+        assert all(slug != post["mod"] and mod_games.get(slug)==mod_games[post["mod"]] for slug in also_covers)
         assert date.fromisoformat(post["date"]).isoformat()==post["date"] and date.fromisoformat(post["date"])<=date.today()
         assert set(post["translations"])==set(langs)
         for body in post["translations"].values():
@@ -190,7 +195,11 @@ def pages(data,langs,head,header,footer,copy,localized):
     for post in posts:
         mod=mods[post["mod"]]
         uri="/gaming/news/"+post["slug"]+"/"
+        downloads=button(modlink(mod),"details","View mod")+button(mod["nexus"],"nexus","Open on Nexus Mods","action action--quiet")
+        if post.get("also_covers"):
+            downloads="".join(f'<a class="action action--quiet" href="{escape(item["nexus"],quote=True)}">{escape(item["title"])}</a>'
+                              for item in [mod,*(mods[slug] for slug in post["also_covers"])])
         content="".join(f'<p data-post-locale="{l}">{escape(line)}</p>' for l in langs for line in post["translations"][l]["paragraphs"])
-        body=f'''<main id="main" class="shell gaming-main"><div class="note-back">{button("/gaming/news/","allNews","All gaming news","text-link")}</div><article class="note-article"><header class="note-article__header"><p class="eyebrow">{escape(games[mod["game"]]["title"])}</p><time datetime="{post["date"]}">{post["date"]}</time><h1 data-note-title>{localized(post,"title")}</h1><p data-note-summary>{localized(post,"excerpt")}</p></header><div class="note-article__body">{content}</div>{gallery(post["artwork"],"art")}<div class="actions">{button(modlink(mod),"details","View mod")}{button(mod["nexus"],"nexus","Open on Nexus Mods","action action--quiet")}</div></article></main>'''
+        body=f'''<main id="main" class="shell gaming-main"><div class="note-back">{button("/gaming/news/","allNews","All gaming news","text-link")}</div><article class="note-article"><header class="note-article__header"><p class="eyebrow">{escape(games[mod["game"]]["title"])}</p><time datetime="{post["date"]}">{post["date"]}</time><h1 data-note-title>{localized(post,"title")}</h1><p data-note-summary>{localized(post,"excerpt")}</p></header><div class="note-article__body">{content}</div>{gallery(post["artwork"],"art")}<div class="actions">{downloads}</div></article></main>'''
         result[uri.lstrip("/")+"index.html"]=wrap("gamingArticle",post["translations"]["en"]["title"],post["translations"]["en"]["excerpt"],uri,body)
     return result

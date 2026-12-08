@@ -35,6 +35,40 @@ window.K2040_SITE_NEWS = [
     }
   },
   {
+    "id": "gaming-magazine-workshop-posters",
+    "projectId": "game-projects",
+    "date": "2026-12-08",
+    "pinned": false,
+    "href": "/gaming/news/magazine-workshop-posters/",
+    "strings": {
+      "en": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Workshop posters for three magazine mods",
+        "summary": "Three magazine and book collections now include optional craftable Workshop posters and fit magazine racks better."
+      },
+      "de": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Werkstattposter für drei Magazinmods",
+        "summary": "Drei Magazin- und Buchsammlungen bieten jetzt optionale Poster zum Bauen in der Werkstatt und passen besser ins Zeitschriftenregal."
+      },
+      "pt-PT": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: pósteres de oficina para três mods de revistas",
+        "summary": "Três coleções de revistas e livros incluem agora pósteres opcionais para fabricar na oficina e encaixam melhor nas estantes."
+      },
+      "es": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: pósteres de taller para tres mods de revistas",
+        "summary": "Tres colecciones de revistas y libros incluyen ahora pósteres opcionales que puedes fabricar en el taller y encajan mejor en los revisteros."
+      },
+      "fr": {
+        "category": "Fallout 4",
+        "title": "Fallout 4 : des affiches d’atelier pour trois mods de magazines",
+        "summary": "Trois collections de magazines et de livres proposent maintenant des affiches facultatives à fabriquer dans l’atelier et s’insèrent mieux dans les présentoirs."
+      }
+    }
+  },
+  {
     "id": "gaming-pinup-mutant-menagerie",
     "projectId": "game-projects",
     "date": "2026-12-06",
