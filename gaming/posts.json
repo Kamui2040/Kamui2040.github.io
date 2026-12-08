@@ -746,5 +746,94 @@
         }
       }
     ]
+  },
+  {
+    "slug": "magazine-workshop-posters",
+    "date": "2026-12-08",
+    "mod": "pinup-mutant-menagerie",
+    "translations": {
+      "en": {
+        "title": "Fallout 4: Workshop posters for three magazine mods",
+        "excerpt": "Three magazine and book collections now include optional craftable Workshop posters and fit magazine racks better.",
+        "paragraphs": [
+          "The updates are available for Mutant Menagerie Collection 1.1.1, Chilacinhchila Collection 1.1 and Nuka-World Recipe Books 1.2.",
+          "Choose Workshop Posters in the installer to build them in your settlements. The covers shown here are promotional artwork, not gameplay screenshots."
+        ]
+      },
+      "de": {
+        "title": "Fallout 4: Werkstattposter für drei Magazinmods",
+        "excerpt": "Drei Magazin- und Buchsammlungen bieten jetzt optionale Poster zum Bauen in der Werkstatt und passen besser ins Zeitschriftenregal.",
+        "paragraphs": [
+          "Die Updates sind für Mutant Menagerie Collection 1.1.1, Chilacinhchila Collection 1.1 und Nuka-World Recipe Books 1.2 verfügbar.",
+          "Wähle im Installer „Workshop Posters“, um sie in deinen Siedlungen zu bauen. Die gezeigten Cover sind Werbegrafiken, keine Screenshots aus dem Spiel."
+        ]
+      },
+      "pt-PT": {
+        "title": "Fallout 4: pósteres de oficina para três mods de revistas",
+        "excerpt": "Três coleções de revistas e livros incluem agora pósteres opcionais para fabricar na oficina e encaixam melhor nas estantes.",
+        "paragraphs": [
+          "As atualizações estão disponíveis para Mutant Menagerie Collection 1.1.1, Chilacinhchila Collection 1.1 e Nuka-World Recipe Books 1.2.",
+          "Seleciona «Workshop Posters» no instalador para os construíres nos teus povoados. As capas são imagens promocionais, não capturas do jogo."
+        ]
+      },
+      "es": {
+        "title": "Fallout 4: pósteres de taller para tres mods de revistas",
+        "excerpt": "Tres colecciones de revistas y libros incluyen ahora pósteres opcionales que puedes fabricar en el taller y encajan mejor en los revisteros.",
+        "paragraphs": [
+          "Las actualizaciones están disponibles para Mutant Menagerie Collection 1.1.1, Chilacinhchila Collection 1.1 y Nuka-World Recipe Books 1.2.",
+          "Selecciona «Workshop Posters» en el instalador para fabricarlos en tus asentamientos. Las portadas son imágenes promocionales, no capturas del juego."
+        ]
+      },
+      "fr": {
+        "title": "Fallout 4 : des affiches d’atelier pour trois mods de magazines",
+        "excerpt": "Trois collections de magazines et de livres proposent maintenant des affiches facultatives à fabriquer dans l’atelier et s’insèrent mieux dans les présentoirs.",
+        "paragraphs": [
+          "Les mises à jour sont disponibles pour Mutant Menagerie Collection 1.1.1, Chilacinhchila Collection 1.1 et Nuka-World Recipe Books 1.2.",
+          "Choisis « Workshop Posters » dans l’installateur pour les fabriquer dans tes colonies. Les couvertures sont des visuels promotionnels, pas des captures en jeu."
+        ]
+      }
+    },
+    "artwork": [
+      {
+        "src": "/assets/gaming/pinup-mutant-menagerie-collection.webp",
+        "width": 1080,
+        "height": 1350,
+        "caption": {
+          "en": "Mutant Menagerie — Volume I",
+          "de": "Mutant Menagerie — Volume I",
+          "pt-PT": "Mutant Menagerie — Volume I",
+          "es": "Mutant Menagerie — Volume I",
+          "fr": "Mutant Menagerie — Volume I"
+        }
+      },
+      {
+        "src": "/assets/gaming/pinup-chilacinhchila-locksmith-reader.webp",
+        "width": 1080,
+        "height": 1350,
+        "caption": {
+          "en": "Locksmith Reader",
+          "de": "Locksmith Reader",
+          "pt-PT": "Locksmith Reader",
+          "es": "Locksmith Reader",
+          "fr": "Locksmith Reader"
+        }
+      },
+      {
+        "src": "/assets/gaming/pinup-nuka-recipe-books-sunrise.webp",
+        "width": 1080,
+        "height": 1350,
+        "caption": {
+          "en": "Nuka-Sunrise",
+          "de": "Nuka-Sunrise",
+          "pt-PT": "Nuka-Sunrise",
+          "es": "Nuka-Sunrise",
+          "fr": "Nuka-Sunrise"
+        }
+      }
+    ],
+    "also_covers": [
+      "pinup-chilacinhchila",
+      "pinup-nuka-recipe-books"
+    ]
   }
 ]
