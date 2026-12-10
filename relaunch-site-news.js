@@ -35,6 +35,40 @@ window.K2040_SITE_NEWS = [
     }
   },
   {
+    "id": "gaming-magazine-racks",
+    "projectId": "game-projects",
+    "date": "2026-12-10",
+    "pinned": false,
+    "href": "/gaming/news/magazine-racks/",
+    "strings": {
+      "en": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: K2040 Magazine Racks is out",
+        "summary": "46 new looks for standing and rotating magazine racks, in pristine and damaged finishes."
+      },
+      "de": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: K2040 Magazine Racks ist da",
+        "summary": "46 neue Designs für stehende und drehbare Magazinregale, in makelloser und beschädigter Optik."
+      },
+      "pt-PT": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: K2040 Magazine Racks já está disponível",
+        "summary": "46 novos visuais para expositores de revistas fixos e giratórios, com acabamentos intactos ou danificados."
+      },
+      "es": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: K2040 Magazine Racks ya está disponible",
+        "summary": "46 diseños nuevos para expositores de revistas fijos y giratorios, con acabados impecables y dañados."
+      },
+      "fr": {
+        "category": "Fallout 4",
+        "title": "Fallout 4 : K2040 Magazine Racks est disponible",
+        "summary": "46 nouvelles apparences pour les présentoirs à magazines fixes et rotatifs, en versions intactes ou abîmées."
+      }
+    }
+  },
+  {
     "id": "gaming-atomic-collectibles-binder",
     "projectId": "game-projects",
     "date": "2026-12-10",

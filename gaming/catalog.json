@@ -1011,6 +1011,58 @@
           "text": "Initial release: 19 HD fronts, backs and single-line spines, with pristine or weathered finishes. Choose the replacer or craft decorative copies without consuming the original. Optional FIS sorting and manual standalone distribution through BOS, RobCo, both or neither."
         }
       ]
+    },
+    {
+      "slug": "magazine-racks",
+      "game": "fallout4",
+      "title": "K2040 - Magazine Racks",
+      "nexus": "https://www.nexusmods.com/fallout4/mods/112412",
+      "description": {
+        "en": "46 new looks for standing and rotating magazine racks, in pristine and damaged finishes.",
+        "de": "46 neue Designs für stehende und drehbare Magazinregale, in makelloser und beschädigter Optik.",
+        "pt-PT": "46 novos visuais para expositores de revistas fixos e giratórios, com acabamentos intactos ou danificados.",
+        "es": "46 diseños nuevos para expositores de revistas fijos y giratorios, con acabados impecables y dañados.",
+        "fr": "46 nouvelles apparences pour les présentoirs à magazines fixes et rotatifs, en versions intactes ou abîmées."
+      },
+      "images": [],
+      "feature_post": "magazine-racks",
+      "related_mods": [
+        "pinup-magazines",
+        "pinup-magazines-standalone"
+      ],
+      "overview": {
+        "en": [
+          "Replace the vanilla rack textures, build separate racks in your settlements, or use both in the same install. The standalone racks still display magazines.",
+          "Made for Fallout 4 Old Gen (1.10.163). No DLC or other mods are required for the replacer or the standard Workshop racks."
+        ],
+        "de": [
+          "Ersetze die Originaltexturen, baue zusätzliche Regale in deinen Siedlungen oder kombiniere beides. Die zusätzlichen Regale zeigen deine Magazine wie gewohnt an.",
+          "Für Fallout 4 Old Gen (1.10.163). Für den Texturersatz und die Standard-Werkstattregale sind weder DLCs noch andere Mods nötig."
+        ],
+        "pt-PT": [
+          "Substitui as texturas originais, constrói expositores adicionais nos teus assentamentos ou combina as duas opções. Os expositores adicionais continuam a mostrar as revistas.",
+          "Concebido para Fallout 4 Old Gen (1.10.163). A substituição de texturas e os expositores da oficina padrão não exigem DLC nem outros mods."
+        ],
+        "es": [
+          "Sustituye las texturas originales, construye expositores adicionales en tus asentamientos o combina las dos opciones. Los expositores adicionales siguen mostrando las revistas.",
+          "Diseñado para Fallout 4 Old Gen (1.10.163). El reemplazo de texturas y los expositores del taller estándar no requieren DLC ni otros mods."
+        ],
+        "fr": [
+          "Remplacez les textures d’origine, construisez des présentoirs supplémentaires dans vos colonies ou combinez les deux options. Les présentoirs supplémentaires affichent toujours vos magazines.",
+          "Conçu pour Fallout 4 Old Gen (1.10.163). Le remplacement des textures et les présentoirs standards de l’atelier ne nécessitent ni DLC ni autre mod."
+        ]
+      },
+      "promo": {
+        "src": "/assets/gaming/magazine-racks-promo.png",
+        "width": 1920,
+        "height": 1080
+      },
+      "changelog": [
+        {
+          "version": "1.0",
+          "text": "Initial release: 22 standing and 24 rotating rack appearances, with a global texture replacer and optional functional Workshop racks."
+        }
+      ]
     }
   ]
 }

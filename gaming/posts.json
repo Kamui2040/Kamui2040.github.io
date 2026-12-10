@@ -891,5 +891,78 @@
         }
       }
     ]
+  },
+  {
+    "slug": "magazine-racks",
+    "date": "2026-12-10",
+    "mod": "magazine-racks",
+    "translations": {
+      "en": {
+        "title": "Fallout 4: K2040 Magazine Racks is out",
+        "excerpt": "46 new looks for standing and rotating magazine racks, in pristine and damaged finishes.",
+        "paragraphs": [
+          "Replace the vanilla rack textures, build separate racks in your settlements, or use both in the same install. The standalone racks still display magazines.",
+          "Made for Fallout 4 Old Gen (1.10.163). No DLC or other mods are required for the replacer or the standard Workshop racks."
+        ]
+      },
+      "de": {
+        "title": "Fallout 4: K2040 Magazine Racks ist da",
+        "excerpt": "46 neue Designs für stehende und drehbare Magazinregale, in makelloser und beschädigter Optik.",
+        "paragraphs": [
+          "Ersetze die Originaltexturen, baue zusätzliche Regale in deinen Siedlungen oder kombiniere beides. Die zusätzlichen Regale zeigen deine Magazine wie gewohnt an.",
+          "Für Fallout 4 Old Gen (1.10.163). Für den Texturersatz und die Standard-Werkstattregale sind weder DLCs noch andere Mods nötig."
+        ]
+      },
+      "pt-PT": {
+        "title": "Fallout 4: K2040 Magazine Racks já está disponível",
+        "excerpt": "46 novos visuais para expositores de revistas fixos e giratórios, com acabamentos intactos ou danificados.",
+        "paragraphs": [
+          "Substitui as texturas originais, constrói expositores adicionais nos teus assentamentos ou combina as duas opções. Os expositores adicionais continuam a mostrar as revistas.",
+          "Concebido para Fallout 4 Old Gen (1.10.163). A substituição de texturas e os expositores da oficina padrão não exigem DLC nem outros mods."
+        ]
+      },
+      "es": {
+        "title": "Fallout 4: K2040 Magazine Racks ya está disponible",
+        "excerpt": "46 diseños nuevos para expositores de revistas fijos y giratorios, con acabados impecables y dañados.",
+        "paragraphs": [
+          "Sustituye las texturas originales, construye expositores adicionales en tus asentamientos o combina las dos opciones. Los expositores adicionales siguen mostrando las revistas.",
+          "Diseñado para Fallout 4 Old Gen (1.10.163). El reemplazo de texturas y los expositores del taller estándar no requieren DLC ni otros mods."
+        ]
+      },
+      "fr": {
+        "title": "Fallout 4 : K2040 Magazine Racks est disponible",
+        "excerpt": "46 nouvelles apparences pour les présentoirs à magazines fixes et rotatifs, en versions intactes ou abîmées.",
+        "paragraphs": [
+          "Remplacez les textures d’origine, construisez des présentoirs supplémentaires dans vos colonies ou combinez les deux options. Les présentoirs supplémentaires affichent toujours vos magazines.",
+          "Conçu pour Fallout 4 Old Gen (1.10.163). Le remplacement des textures et les présentoirs standards de l’atelier ne nécessitent ni DLC ni autre mod."
+        ]
+      }
+    },
+    "artwork": [
+      {
+        "src": "/assets/gaming/magazine-racks-promo.png",
+        "width": 1920,
+        "height": 1080,
+        "caption": {
+          "en": "K2040 Magazine Racks promotional render with standing and rotating racks.",
+          "de": "Werberendering von K2040 Magazine Racks mit stehenden und drehbaren Magazinregalen.",
+          "pt-PT": "Imagem promocional renderizada de K2040 Magazine Racks, com expositores fixos e giratórios.",
+          "es": "Imagen promocional renderizada de K2040 Magazine Racks con expositores fijos y giratorios.",
+          "fr": "Rendu promotionnel de K2040 Magazine Racks avec des présentoirs fixes et rotatifs."
+        }
+      },
+      {
+        "src": "/assets/gaming/magazine-racks-finish-comparison.png",
+        "width": 1920,
+        "height": 1080,
+        "caption": {
+          "en": "Side-by-side model renders comparing pristine and damaged magazine racks.",
+          "de": "Modellrenderings zeigen makellose und beschädigte Magazinregale im direkten Vergleich.",
+          "pt-PT": "Modelos renderizados lado a lado, comparando acabamentos intactos e danificados.",
+          "es": "Modelos renderizados uno al lado del otro para comparar los acabados impecables y dañados.",
+          "fr": "Rendus côte à côte des modèles intacts et abîmés."
+        }
+      }
+    ]
   }
 ]
