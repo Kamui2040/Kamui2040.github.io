@@ -69,3 +69,5 @@
   .release-feature-copy .actions { margin-top:16px; }
   .release-feature-copy .actions a { max-width:100%; white-space:normal; }
 }
+
+.gaming-gallery--teaser { grid-template-columns: minmax(0,1fr); }

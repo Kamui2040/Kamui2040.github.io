@@ -115,6 +115,7 @@ CASES = [
     (ARTICLE, 390, "es"),
     ("/gaming/", 320, "de"), ("/gaming/mods/", 390, "fr"),
     ("/gaming/mods/pinup-magazines/", 320, "pt-PT"), ("/gaming/news/", 280, "es"), ("/gaming/news/pinup-magazines/", 320, "en"),
+    ("/gaming/news/atomic-collectibles-binder/", 320, "de"),
     ("/gaming/mods/pinup-magazines-standalone/", 320, "de"), ("/gaming/news/pinup-magazines-standalone/", 280, "fr")
 ]
 

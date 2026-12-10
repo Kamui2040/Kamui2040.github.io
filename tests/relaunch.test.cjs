@@ -362,7 +362,17 @@ test("New gaming announcements enter the shared news index exactly once",()=>{
  for(const p of posts){
    const entry=entries.find(x=>x.id==="gaming-"+p.slug);
    assert.ok(entry);
-   assert.ok(catalog.mods.some(m=>m.slug===p.mod));
+   if(p.game){
+     assert.ok(catalog.games.some(g=>g.id===p.game));
+     assert.equal(p.mod,undefined);
+     assert.ok(!catalog.mods.some(m=>m.feature_post===p.slug));
+     const article=file("gaming/news/"+p.slug+"/index.html").split("<main")[1].split("</main>")[0];
+     assert.ok(!article.includes("nexusmods.com"));
+     assert.ok(article.includes(p.artwork[0].src));
+     assert.ok(article.includes("gaming-gallery--teaser"));
+   } else {
+     assert.ok(catalog.mods.some(m=>m.slug===p.mod));
+   }
    assert.equal(entry.href,"/gaming/news/"+p.slug+"/");
    assert.ok(fs.existsSync(path.join(root,entry.href,"index.html")));
    for(const lang of Object.keys(translations)){

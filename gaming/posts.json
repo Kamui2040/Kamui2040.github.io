@@ -835,5 +835,61 @@
       "pinup-chilacinhchila",
       "pinup-nuka-recipe-books"
     ]
+  },
+  {
+    "slug": "atomic-collectibles-binder",
+    "date": "2026-12-10",
+    "game": "fallout4",
+    "translations": {
+      "en": {
+        "title": "Fallout 4: Atomic Collectibles binder preview",
+        "excerpt": "A first look at the Atomic Collectibles binder for Fallout 4.",
+        "paragraphs": [
+          "Red cloth, cream lettering, and a place for your trading cards."
+        ]
+      },
+      "de": {
+        "title": "Fallout 4: Vorschau auf den Atomic Collectibles-Sammelordner",
+        "excerpt": "Ein erster Blick auf den Atomic Collectibles-Sammelordner für Fallout 4.",
+        "paragraphs": [
+          "Roter Stoff, cremefarbene Schrift und Platz für deine Sammelkarten."
+        ]
+      },
+      "pt-PT": {
+        "title": "Fallout 4: Primeiro olhar ao álbum Atomic Collectibles",
+        "excerpt": "Uma primeira espreitadela ao álbum Atomic Collectibles para Fallout 4.",
+        "paragraphs": [
+          "Tecido vermelho, letras em tom creme e espaço para as tuas cartas colecionáveis."
+        ]
+      },
+      "es": {
+        "title": "Fallout 4: Adelanto del álbum Atomic Collectibles",
+        "excerpt": "Un primer vistazo al álbum de Atomic Collectibles para Fallout 4.",
+        "paragraphs": [
+          "Tela roja, letras de color crema y espacio para tus cartas coleccionables."
+        ]
+      },
+      "fr": {
+        "title": "Fallout 4 : Aperçu de l’album Atomic Collectibles",
+        "excerpt": "Un premier aperçu de l’album Atomic Collectibles pour Fallout 4.",
+        "paragraphs": [
+          "Une couverture en tissu rouge, des lettres crème et de la place pour vos cartes à collectionner."
+        ]
+      }
+    },
+    "artwork": [
+      {
+        "src": "/assets/gaming/atomic-collectibles-binder-preview.png",
+        "width": 1920,
+        "height": 1080,
+        "caption": {
+          "en": "Design preview of a red cloth Atomic Collectibles binder, with front, back, spine, and close-ups of the print and paper edges.",
+          "de": "Designvorschau eines roten Atomic Collectibles-Sammelordners aus Stoff mit Vorderseite, Rückseite, Rücken und Nahaufnahmen von Druck und Papierkanten.",
+          "pt-PT": "Pré-visualização do álbum Atomic Collectibles em tecido vermelho: capa, contracapa, lombada e detalhes da impressão e do papel.",
+          "es": "Vista del diseño del álbum Atomic Collectibles en tela roja: portada, contraportada, lomo y detalles de la impresión y los bordes del papel.",
+          "fr": "Aperçu de l’album Atomic Collectibles en tissu rouge : couverture, dos, tranche et détails de l’impression et des bords du papier."
+        }
+      }
+    ]
   }
 ]

@@ -49,12 +49,12 @@ def load(root, langs):
     assert isinstance(posts,list)
     seen=set()
     for post in posts:
-        required={"slug","date","mod","translations","artwork"}
-        assert required <= set(post) <= required | {"also_covers"}
+        required={"slug","date","translations","artwork"}
+        assert (required | {"game"} == set(post)) if "game" in post else (required | {"mod"} <= set(post) <= required | {"mod","also_covers"})
         assert SLUG.fullmatch(post["slug"]) and post["slug"] not in seen
         seen.add(post["slug"])
         mod_games={m["slug"]:m["game"] for m in catalog["mods"]}
-        assert post["mod"] in mod_games
+        assert post["game"] in games if "game" in post else post["mod"] in mod_games
         also_covers=post.get("also_covers",[])
         assert isinstance(also_covers,list) and len(also_covers)==len(set(also_covers))
         assert all(slug != post["mod"] and mod_games.get(slug)==mod_games[post["mod"]] for slug in also_covers)
@@ -79,7 +79,7 @@ def load(root, langs):
         if "feature_post" in mod:
             assert mod["feature_post"] in post_index
             featured=post_index[mod["feature_post"]]
-            assert featured["mod"]==mod["slug"] and featured["artwork"]
+            assert featured.get("mod")==mod["slug"] and featured["artwork"]
             assert not mod["images"], "Use a single gallery source for featured mods"
     return catalog,posts
 
@@ -90,7 +90,7 @@ def news_entries(data,langs):
     return [
         {"id":"gaming-"+p["slug"],"projectId":"game-projects","date":p["date"],"pinned":False,
          "href":"/gaming/news/"+p["slug"]+"/",
-         "strings":{l:{"category":names[mods[p["mod"]]["game"]],"title":p["translations"][l]["title"],
+         "strings":{l:{"category":names[p["game"] if "game" in p else mods[p["mod"]]["game"]],"title":p["translations"][l]["title"],
                        "summary":p["translations"][l]["excerpt"]} for l in langs}}
         for p in sorted(posts,key=lambda p:(p["date"],p["slug"]),reverse=True)
     ]
@@ -131,12 +131,13 @@ def pages(data,langs,head,header,footer,copy,localized):
         if not images:return ""
         label=c("screenshots","Screenshots") if kind=="shots" else c("art","Promotional artwork")
         figures=[]
+        gallery_class="gaming-gallery gaming-gallery--teaser" if kind=="teaser" else "gaming-gallery"
         for pic in images:
             caption=pic["caption"]
             alts=" ".join(f'data-alt-{l.lower()}="{escape(caption[l],quote=True)}"' for l in langs)
             classes="gallery-item"+(" capture-image" if kind=="shots" else "")
             figures.append(f'<figure><a class="{classes}" href="{pic["src"]}"><img src="{pic["src"]}" width="{pic["width"]}" height="{pic["height"]}" alt="{escape(caption["en"],quote=True)}" {alts} loading="lazy" decoding="async"></a><figcaption>{translated(caption)}</figcaption></figure>')
-        return f'<section class="gaming-section" aria-labelledby="gallery-heading"><h2 id="gallery-heading">{label}</h2><div class="gaming-gallery">{"".join(figures)}</div><dialog class="gaming-lightbox" aria-labelledby="gallery-heading"><div class="lightbox-tools"><button type="button" data-gallery-prev class="control">{c("previous","Previous")}</button><button type="button" data-gallery-next class="control">{c("next","Next")}</button><button type="button" data-gallery-close class="control">{c("close","Close")}</button></div><img alt=""><p class="lightbox-caption" aria-live="polite"></p></dialog></section>'
+        return f'<section class="gaming-section" aria-labelledby="gallery-heading"><h2 id="gallery-heading">{label}</h2><div class="{gallery_class}">{"".join(figures)}</div><dialog class="gaming-lightbox" aria-labelledby="gallery-heading"><div class="lightbox-tools"><button type="button" data-gallery-prev class="control">{c("previous","Previous")}</button><button type="button" data-gallery-next class="control">{c("next","Next")}</button><button type="button" data-gallery-close class="control">{c("close","Close")}</button></div><img alt=""><p class="lightbox-caption" aria-live="polite"></p></dialog></section>'
     tiles=[]
     for g in games.values():
         count=sum(m["game"]==g["id"] and "superseded_by" not in m for m in mods.values())
@@ -193,13 +194,16 @@ def pages(data,langs,head,header,footer,copy,localized):
     body=f'<main id="main" class="shell gaming-main"><header class="page-intro gaming-intro"><p class="eyebrow">K2040 / Gaming</p><h1>{c("news","Gaming news")}</h1></header><section class="gaming-section"><div class="update-list" data-updates aria-live="polite"></div></section></main>'
     result["gaming/news/index.html"]=wrap("gamingNews","Gaming news","New gaming announcements.","/gaming/news/",body)
     for post in posts:
-        mod=mods[post["mod"]]
+        mod=mods.get(post.get("mod"))
+        game_id=mod["game"] if mod else post["game"]
         uri="/gaming/news/"+post["slug"]+"/"
-        downloads=button(modlink(mod),"details","View mod")+button(mod["nexus"],"nexus","Open on Nexus Mods","action action--quiet")
+        downloads=button(modlink(mod),"details","View mod")+button(mod["nexus"],"nexus","Open on Nexus Mods","action action--quiet") if mod else ""
         if post.get("also_covers"):
             downloads="".join(f'<a class="action action--quiet" href="{escape(item["nexus"],quote=True)}">{escape(item["title"])}</a>'
                               for item in [mod,*(mods[slug] for slug in post["also_covers"])])
         content="".join(f'<p data-post-locale="{l}">{escape(line)}</p>' for l in langs for line in post["translations"][l]["paragraphs"])
-        body=f'''<main id="main" class="shell gaming-main"><div class="note-back">{button("/gaming/news/","allNews","All gaming news","text-link")}</div><article class="note-article"><header class="note-article__header"><p class="eyebrow">{escape(games[mod["game"]]["title"])}</p><time datetime="{post["date"]}">{post["date"]}</time><h1 data-note-title>{localized(post,"title")}</h1><p data-note-summary>{localized(post,"excerpt")}</p></header><div class="note-article__body">{content}</div>{gallery(post["artwork"],"art")}<div class="actions">{downloads}</div></article></main>'''
+        actions=f'<div class="actions">{downloads}</div>' if downloads else ""
+        gallery_kind="art" if mod else "teaser"
+        body=f'''<main id="main" class="shell gaming-main"><div class="note-back">{button("/gaming/news/","allNews","All gaming news","text-link")}</div><article class="note-article"><header class="note-article__header"><p class="eyebrow">{escape(games[game_id]["title"])}</p><time datetime="{post["date"]}">{post["date"]}</time><h1 data-note-title>{localized(post,"title")}</h1><p data-note-summary>{localized(post,"excerpt")}</p></header><div class="note-article__body">{content}</div>{gallery(post["artwork"],gallery_kind)}{actions}</article></main>'''
         result[uri.lstrip("/")+"index.html"]=wrap("gamingArticle",post["translations"]["en"]["title"],post["translations"]["en"]["excerpt"],uri,body)
     return result
