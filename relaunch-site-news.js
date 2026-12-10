@@ -35,6 +35,40 @@ window.K2040_SITE_NEWS = [
     }
   },
   {
+    "id": "gaming-atomic-collectibles-binder",
+    "projectId": "game-projects",
+    "date": "2026-12-10",
+    "pinned": false,
+    "href": "/gaming/news/atomic-collectibles-binder/",
+    "strings": {
+      "en": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Atomic Collectibles binder preview",
+        "summary": "A first look at the Atomic Collectibles binder for Fallout 4."
+      },
+      "de": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Vorschau auf den Atomic Collectibles-Sammelordner",
+        "summary": "Ein erster Blick auf den Atomic Collectibles-Sammelordner für Fallout 4."
+      },
+      "pt-PT": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Primeiro olhar ao álbum Atomic Collectibles",
+        "summary": "Uma primeira espreitadela ao álbum Atomic Collectibles para Fallout 4."
+      },
+      "es": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Adelanto del álbum Atomic Collectibles",
+        "summary": "Un primer vistazo al álbum de Atomic Collectibles para Fallout 4."
+      },
+      "fr": {
+        "category": "Fallout 4",
+        "title": "Fallout 4 : Aperçu de l’album Atomic Collectibles",
+        "summary": "Un premier aperçu de l’album Atomic Collectibles pour Fallout 4."
+      }
+    }
+  },
+  {
     "id": "gaming-magazine-workshop-posters",
     "projectId": "game-projects",
     "date": "2026-12-08",
