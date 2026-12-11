@@ -964,5 +964,85 @@
         }
       }
     ]
+  },
+  {
+    "slug": "divi-dead-wip",
+    "date": "2026-12-11",
+    "game": "divi-dead",
+    "translations": {
+      "en": {
+        "title": "Divi-Dead Port: Sachiko route preview",
+        "excerpt": "Two screenshots from the Sachiko route test in Ren’Py.",
+        "paragraphs": [
+          "The port is still in development."
+        ]
+      },
+      "de": {
+        "title": "Divi-Dead-Port: Vorschau auf die Sachiko-Route",
+        "excerpt": "Zwei Screenshots aus dem Test der Sachiko-Route in Ren’Py.",
+        "paragraphs": [
+          "Die Portierung ist noch in Arbeit."
+        ]
+      },
+      "pt-PT": {
+        "title": "Port de Divi-Dead: antevisão da rota da Sachiko",
+        "excerpt": "Duas capturas de ecrã do teste da rota da Sachiko em Ren’Py.",
+        "paragraphs": [
+          "A adaptação ainda está em desenvolvimento."
+        ]
+      },
+      "es": {
+        "title": "Port de Divi-Dead: adelanto de la ruta de Sachiko",
+        "excerpt": "Dos capturas de la prueba de la ruta de Sachiko en Ren’Py.",
+        "paragraphs": [
+          "La adaptación sigue en desarrollo."
+        ]
+      },
+      "fr": {
+        "title": "Portage de Divi-Dead : aperçu de la route de Sachiko",
+        "excerpt": "Deux captures du test de la route de Sachiko dans Ren’Py.",
+        "paragraphs": [
+          "Le portage est encore en cours."
+        ]
+      }
+    },
+    "artwork": [
+      {
+        "src": "/assets/gaming/divi-dead-wip-preview.jpg",
+        "width": 1920,
+        "height": 1080,
+        "caption": {
+          "en": "Bedroom and dark swirl in the Divi-Dead port.",
+          "de": "Schlafzimmer und dunkler Wirbel in der Divi-Dead-Portierung.",
+          "pt-PT": "Quarto e redemoinho escuro no port de Divi-Dead.",
+          "es": "Dormitorio y remolino oscuro en la adaptación de Divi-Dead.",
+          "fr": "Chambre et tourbillon sombre dans le portage de Divi-Dead."
+        }
+      },
+      {
+        "src": "/assets/gaming/divi-dead-wip-bedroom.jpg",
+        "width": 1080,
+        "height": 1350,
+        "caption": {
+          "en": "A bedroom with a red bicycle and a dialogue box.",
+          "de": "Ein Schlafzimmer mit rotem Fahrrad und Dialogfeld.",
+          "pt-PT": "Quarto com uma bicicleta vermelha e uma caixa de diálogo.",
+          "es": "Dormitorio con una bicicleta roja y un cuadro de diálogo.",
+          "fr": "Chambre avec un vélo rouge et une boîte de dialogue."
+        }
+      },
+      {
+        "src": "/assets/gaming/divi-dead-wip-swirl.jpg",
+        "width": 1080,
+        "height": 1350,
+        "caption": {
+          "en": "A dark swirl above a dialogue box.",
+          "de": "Ein dunkler Wirbel über dem Dialogfeld.",
+          "pt-PT": "Redemoinho escuro sobre uma caixa de diálogo.",
+          "es": "Remolino oscuro sobre un cuadro de diálogo.",
+          "fr": "Tourbillon sombre au-dessus d’une boîte de dialogue."
+        }
+      }
+    ]
   }
 ]

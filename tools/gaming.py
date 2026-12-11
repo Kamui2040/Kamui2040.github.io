@@ -141,6 +141,8 @@ def pages(data,langs,head,header,footer,copy,localized):
     tiles=[]
     for g in games.values():
         count=sum(m["game"]==g["id"] and "superseded_by" not in m for m in mods.values())
+        if not count:
+            continue  # Keep teaser-only games out of the released mod catalogue.
         tiles.append(f'<a class="game-tile" href="/gaming/mods/#{g["id"]}">{art(g)}<div><h3>{escape(g["title"])}</h3><p>{count} {c("mods","Mods")}</p></div></a>')
     intro=c("intro","Browse my released mods by game. Download the current versions and read installation instructions on Nexus Mods.")
     featured_section=""
@@ -158,6 +160,8 @@ def pages(data,langs,head,header,footer,copy,localized):
     groups=[]
     for g in games.values():
         group_mods=[m for m in mods.values() if m["game"]==g["id"] and "superseded_by" not in m]
+        if not group_mods:
+            continue
         group_mods.sort(key=lambda m:post_index[m["feature_post"]]["date"] if m.get("feature_post") else "",reverse=True)
         cards="".join(modcard(m) for m in group_mods)
         groups.append(f'<section id="{g["id"]}" class="gaming-section game-group"><div class="game-group-header">{art(g)}<h2>{escape(g["title"])}</h2></div><div class="mod-grid">{cards}</div></section>')
