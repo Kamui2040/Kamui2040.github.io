@@ -151,3 +151,13 @@ K2040 promotional graphics using the established monochrome Vault 111 backdrop, 
 - `assets/gaming/pinup-mutant-menagerie-promo.webp` — 1920 × 1080; SHA-256 `ea6447261878f86b4f2e304f9b78384761f0d839d339a838cc89786433db5fe3`.
 - `assets/gaming/pinup-mutant-menagerie-collection.webp` — 1080 × 1350; SHA-256 `214ada39316649d2da3cdb8716de65a18be9e128f9d15cb01ec846cd1ed28ef7`.
 - `assets/gaming/pinup-mutant-menagerie-features.webp` — 1080 × 1350; SHA-256 `ff717ef915739e1583a24d84f8401b56bdf99b4b074ba65d87fd022e1ffe9ea4`.
+
+## Divi-Dead work-in-progress teaser (2026-12-11)
+
+Owner-supplied screenshots of the Ren’Py Sachiko route test with the approved K2040 frame and wordmark. The blurred backdrop uses the swirl visible in the original game scene. Original game artwork remains the property of its rights holders. No standalone game asset or build is included.
+
+- `assets/gaming/divi-dead-wip-preview.jpg` — SHA-256 `7367e53453e8cfc4151c6d2e2f78a7c890da287e9337a46455c666e170ab9c58`.
+
+- `assets/gaming/divi-dead-wip-bedroom.jpg` — SHA-256 `49a0ae0d2473c436e52bc3b1da46133f978bf06c96f307dc2c40e7138d361687`.
+
+- `assets/gaming/divi-dead-wip-swirl.jpg` — SHA-256 `ad71b63de93136867488ce4db0b06b1d2bae9266aea9694d9693e44383745710`.

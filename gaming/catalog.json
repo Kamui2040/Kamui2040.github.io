@@ -26,6 +26,15 @@
         "width": 1280,
         "height": 720
       }
+    },
+    {
+      "id": "divi-dead",
+      "title": "Divi-Dead",
+      "art": {
+        "src": "/assets/gaming/divi-dead-wip-preview.jpg",
+        "width": 1920,
+        "height": 1080
+      }
     }
   ],
   "mods": [

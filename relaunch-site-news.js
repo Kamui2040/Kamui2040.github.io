@@ -35,6 +35,40 @@ window.K2040_SITE_NEWS = [
     }
   },
   {
+    "id": "gaming-divi-dead-wip",
+    "projectId": "game-projects",
+    "date": "2026-12-11",
+    "pinned": false,
+    "href": "/gaming/news/divi-dead-wip/",
+    "strings": {
+      "en": {
+        "category": "Divi-Dead",
+        "title": "Divi-Dead Port: Sachiko route preview",
+        "summary": "Two screenshots from the Sachiko route test in Ren’Py."
+      },
+      "de": {
+        "category": "Divi-Dead",
+        "title": "Divi-Dead-Port: Vorschau auf die Sachiko-Route",
+        "summary": "Zwei Screenshots aus dem Test der Sachiko-Route in Ren’Py."
+      },
+      "pt-PT": {
+        "category": "Divi-Dead",
+        "title": "Port de Divi-Dead: antevisão da rota da Sachiko",
+        "summary": "Duas capturas de ecrã do teste da rota da Sachiko em Ren’Py."
+      },
+      "es": {
+        "category": "Divi-Dead",
+        "title": "Port de Divi-Dead: adelanto de la ruta de Sachiko",
+        "summary": "Dos capturas de la prueba de la ruta de Sachiko en Ren’Py."
+      },
+      "fr": {
+        "category": "Divi-Dead",
+        "title": "Portage de Divi-Dead : aperçu de la route de Sachiko",
+        "summary": "Deux captures du test de la route de Sachiko dans Ren’Py."
+      }
+    }
+  },
+  {
     "id": "gaming-magazine-racks",
     "projectId": "game-projects",
     "date": "2026-12-10",
