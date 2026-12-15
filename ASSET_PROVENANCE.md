@@ -161,3 +161,12 @@ Owner-supplied screenshots of the Ren’Py Sachiko route test with the approved 
 - `assets/gaming/divi-dead-wip-bedroom.jpg` — SHA-256 `49a0ae0d2473c436e52bc3b1da46133f978bf06c96f307dc2c40e7138d361687`.
 
 - `assets/gaming/divi-dead-wip-swirl.jpg` — SHA-256 `ad71b63de93136867488ce4db0b06b1d2bae9266aea9694d9693e44383745710`.
+
+## Atomic Collectibles release (2026-12-15)
+
+Owner-approved promotional compositions with AI-assisted Nuka Girls and Resident Evil artwork and an actual Fallout 4 gameplay screenshot of the Exchange Machine. No original game asset or mod archive is distributed here.
+
+- `assets/gaming/atomic-collectibles-overview.jpg` — 1280 × 720; SHA-256 `86ef08794963b19a58c7a29da0e8ffe3846b5d981fd465cee640859de22300bd`.
+- `assets/gaming/atomic-collectibles-nuka-girls.jpg` — 1080 × 1350; SHA-256 `9e988fdac1c24a63e9d83893b89dfbd741c8d80a23b2425b7d1484e715668dfb`.
+- `assets/gaming/atomic-collectibles-resident-evil.jpg` — 1080 × 1350; SHA-256 `d9544d9cf8b8e3b699d11c1f0efb01b360cdb38640cd63c36e04d4d0c3ecb023`.
+- `assets/gaming/atomic-collectibles-exchange-machine.png` — 1920 × 1080; SHA-256 `397689616e3a967e87b0120ac83a85e311f529d9d49a356eedde12e503751f8d`.

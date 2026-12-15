@@ -1072,6 +1072,58 @@
           "text": "Initial release: 22 standing and 24 rotating rack appearances, with a global texture replacer and optional functional Workshop racks."
         }
       ]
+    },
+    {
+      "slug": "atomic-collectibles",
+      "game": "fallout4",
+      "title": "K2040's Atomic Collectibles",
+      "nexus": "https://www.nexusmods.com/fallout4/mods/112629",
+      "description": {
+        "en": "Collect 275 trading cards across 11 Nuka Girls and Resident Evil series. Open packs, complete your Binder, fill settlement posters and trade duplicate cards. Choose HD or SD artwork and the series you want. Core and at least one collection are required. Fallout 4 Old Gen only.",
+        "de": "Sammle 275 Karten aus elf Nuka-Girls- und Resident-Evil-Serien. Öffne Kartenpackungen, vervollständige dein Sammelalbum, bestücke Siedlungsposter und tausche doppelte Karten. Wähle HD oder SD und deine gewünschten Serien. Core und mindestens eine Sammlung sind erforderlich. Nur für Fallout 4 Old Gen.",
+        "pt-PT": "Coleciona 275 cartas de onze séries de Nuka Girls e Resident Evil. Abre pacotes, completa o álbum, preenche cartazes nas povoações e troca cartas repetidas. Escolhe texturas HD ou SD e as séries que preferires. Requer o Core e pelo menos uma coleção. Apenas Fallout 4 Old Gen.",
+        "es": "Colecciona 275 cartas de once series de Nuka Girls y Resident Evil. Abre sobres, completa el álbum, llena los pósteres de los asentamientos e intercambia cartas repetidas. Elige texturas HD o SD y las series que prefieras. Requiere Core y al menos una colección. Solo Fallout 4 Old Gen.",
+        "fr": "Collectionnez 275 cartes réparties en onze séries Nuka Girls et Resident Evil. Ouvrez des paquets, complétez votre classeur, remplissez les affiches de vos colonies et échangez vos cartes en double. Choisissez les textures HD ou SD et les séries souhaitées. Core et au moins une collection sont nécessaires. Fallout 4 Old Gen uniquement."
+      },
+      "overview": {
+        "en": [
+          "Collect 275 trading cards across 11 Nuka Girls and Resident Evil series. Open packs, complete your Binder, fill settlement posters and trade duplicate cards. Choose HD or SD artwork and the series you want. Core and at least one collection are required. Fallout 4 Old Gen only.",
+          "Version 1.0.1 fixes an installer error in Vortex. Download the updated Core and collection files from Nexus Mods. This update changes the installers only."
+        ],
+        "de": [
+          "Sammle 275 Karten aus elf Nuka-Girls- und Resident-Evil-Serien. Öffne Kartenpackungen, vervollständige dein Sammelalbum, bestücke Siedlungsposter und tausche doppelte Karten. Wähle HD oder SD und deine gewünschten Serien. Core und mindestens eine Sammlung sind erforderlich. Nur für Fallout 4 Old Gen.",
+          "Version 1.0.1 behebt einen Installerfehler in Vortex. Lade die aktualisierten Core- und Sammlungsdateien bei Nexus Mods herunter. Das Update betrifft nur die Installer."
+        ],
+        "pt-PT": [
+          "Coleciona 275 cartas de onze séries de Nuka Girls e Resident Evil. Abre pacotes, completa o álbum, preenche cartazes nas povoações e troca cartas repetidas. Escolhe texturas HD ou SD e as séries que preferires. Requer o Core e pelo menos uma coleção. Apenas Fallout 4 Old Gen.",
+          "A versão 1.0.1 corrige um erro de instalação no Vortex. Descarrega os ficheiros atualizados do Core e das coleções no Nexus Mods. A atualização altera apenas os instaladores."
+        ],
+        "es": [
+          "Colecciona 275 cartas de once series de Nuka Girls y Resident Evil. Abre sobres, completa el álbum, llena los pósteres de los asentamientos e intercambia cartas repetidas. Elige texturas HD o SD y las series que prefieras. Requiere Core y al menos una colección. Solo Fallout 4 Old Gen.",
+          "La versión 1.0.1 corrige un error de instalación en Vortex. Descarga los archivos actualizados de Core y de las colecciones en Nexus Mods. La actualización solo cambia los instaladores."
+        ],
+        "fr": [
+          "Collectionnez 275 cartes réparties en onze séries Nuka Girls et Resident Evil. Ouvrez des paquets, complétez votre classeur, remplissez les affiches de vos colonies et échangez vos cartes en double. Choisissez les textures HD ou SD et les séries souhaitées. Core et au moins une collection sont nécessaires. Fallout 4 Old Gen uniquement.",
+          "La version 1.0.1 corrige une erreur d’installation dans Vortex. Téléchargez les fichiers Core et les collections mis à jour sur Nexus Mods. Seuls les installateurs changent."
+        ]
+      },
+      "images": [],
+      "feature_post": "atomic-collectibles",
+      "promo": {
+        "src": "/assets/gaming/atomic-collectibles-overview.jpg",
+        "width": 1280,
+        "height": 720
+      },
+      "changelog": [
+        {
+          "version": "1.0.1",
+          "text": "Version 1.0.1 fixes an installer error in Vortex. Download the updated Core and collection files from Nexus Mods. This update changes the installers only."
+        },
+        {
+          "version": "1.0",
+          "text": "Initial release."
+        }
+      ]
     }
   ]
 }

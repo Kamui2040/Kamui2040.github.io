@@ -35,6 +35,40 @@ window.K2040_SITE_NEWS = [
     }
   },
   {
+    "id": "gaming-atomic-collectibles",
+    "projectId": "game-projects",
+    "date": "2026-12-15",
+    "pinned": false,
+    "href": "/gaming/news/atomic-collectibles/",
+    "strings": {
+      "en": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: K2040's Atomic Collectibles 1.0.1",
+        "summary": "Collect 275 trading cards across 11 Nuka Girls and Resident Evil series. Open packs, complete your Binder, fill settlement posters and trade duplicate cards. Choose HD or SD artwork and the series you want. Core and at least one collection are required. Fallout 4 Old Gen only."
+      },
+      "de": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: K2040's Atomic Collectibles 1.0.1",
+        "summary": "Sammle 275 Karten aus elf Nuka-Girls- und Resident-Evil-Serien. Öffne Kartenpackungen, vervollständige dein Sammelalbum, bestücke Siedlungsposter und tausche doppelte Karten. Wähle HD oder SD und deine gewünschten Serien. Core und mindestens eine Sammlung sind erforderlich. Nur für Fallout 4 Old Gen."
+      },
+      "pt-PT": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: K2040's Atomic Collectibles 1.0.1",
+        "summary": "Coleciona 275 cartas de onze séries de Nuka Girls e Resident Evil. Abre pacotes, completa o álbum, preenche cartazes nas povoações e troca cartas repetidas. Escolhe texturas HD ou SD e as séries que preferires. Requer o Core e pelo menos uma coleção. Apenas Fallout 4 Old Gen."
+      },
+      "es": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: K2040's Atomic Collectibles 1.0.1",
+        "summary": "Colecciona 275 cartas de once series de Nuka Girls y Resident Evil. Abre sobres, completa el álbum, llena los pósteres de los asentamientos e intercambia cartas repetidas. Elige texturas HD o SD y las series que prefieras. Requiere Core y al menos una colección. Solo Fallout 4 Old Gen."
+      },
+      "fr": {
+        "category": "Fallout 4",
+        "title": "Fallout 4 : K2040's Atomic Collectibles 1.0.1",
+        "summary": "Collectionnez 275 cartes réparties en onze séries Nuka Girls et Resident Evil. Ouvrez des paquets, complétez votre classeur, remplissez les affiches de vos colonies et échangez vos cartes en double. Choisissez les textures HD ou SD et les séries souhaitées. Core et au moins une collection sont nécessaires. Fallout 4 Old Gen uniquement."
+      }
+    }
+  },
+  {
     "id": "gaming-divi-dead-wip",
     "projectId": "game-projects",
     "date": "2026-12-11",
