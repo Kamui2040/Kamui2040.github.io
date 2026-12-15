@@ -1044,5 +1044,90 @@
         }
       }
     ]
+  },
+  {
+    "slug": "atomic-collectibles",
+    "date": "2026-12-15",
+    "mod": "atomic-collectibles",
+    "translations": {
+      "en": {
+        "title": "Fallout 4: K2040's Atomic Collectibles 1.0.1",
+        "excerpt": "Collect 275 trading cards across 11 Nuka Girls and Resident Evil series. Open packs, complete your Binder, fill settlement posters and trade duplicate cards. Choose HD or SD artwork and the series you want. Core and at least one collection are required. Fallout 4 Old Gen only.",
+        "paragraphs": [
+          "Collect 275 trading cards across 11 Nuka Girls and Resident Evil series. Open packs, complete your Binder, fill settlement posters and trade duplicate cards. Choose HD or SD artwork and the series you want. Core and at least one collection are required. Fallout 4 Old Gen only.",
+          "Version 1.0.1 fixes an installer error in Vortex. Download the updated Core and collection files from Nexus Mods. This update changes the installers only."
+        ]
+      },
+      "de": {
+        "title": "Fallout 4: K2040's Atomic Collectibles 1.0.1",
+        "excerpt": "Sammle 275 Karten aus elf Nuka-Girls- und Resident-Evil-Serien. Öffne Kartenpackungen, vervollständige dein Sammelalbum, bestücke Siedlungsposter und tausche doppelte Karten. Wähle HD oder SD und deine gewünschten Serien. Core und mindestens eine Sammlung sind erforderlich. Nur für Fallout 4 Old Gen.",
+        "paragraphs": [
+          "Sammle 275 Karten aus elf Nuka-Girls- und Resident-Evil-Serien. Öffne Kartenpackungen, vervollständige dein Sammelalbum, bestücke Siedlungsposter und tausche doppelte Karten. Wähle HD oder SD und deine gewünschten Serien. Core und mindestens eine Sammlung sind erforderlich. Nur für Fallout 4 Old Gen.",
+          "Version 1.0.1 behebt einen Installerfehler in Vortex. Lade die aktualisierten Core- und Sammlungsdateien bei Nexus Mods herunter. Das Update betrifft nur die Installer."
+        ]
+      },
+      "pt-PT": {
+        "title": "Fallout 4: K2040's Atomic Collectibles 1.0.1",
+        "excerpt": "Coleciona 275 cartas de onze séries de Nuka Girls e Resident Evil. Abre pacotes, completa o álbum, preenche cartazes nas povoações e troca cartas repetidas. Escolhe texturas HD ou SD e as séries que preferires. Requer o Core e pelo menos uma coleção. Apenas Fallout 4 Old Gen.",
+        "paragraphs": [
+          "Coleciona 275 cartas de onze séries de Nuka Girls e Resident Evil. Abre pacotes, completa o álbum, preenche cartazes nas povoações e troca cartas repetidas. Escolhe texturas HD ou SD e as séries que preferires. Requer o Core e pelo menos uma coleção. Apenas Fallout 4 Old Gen.",
+          "A versão 1.0.1 corrige um erro de instalação no Vortex. Descarrega os ficheiros atualizados do Core e das coleções no Nexus Mods. A atualização altera apenas os instaladores."
+        ]
+      },
+      "es": {
+        "title": "Fallout 4: K2040's Atomic Collectibles 1.0.1",
+        "excerpt": "Colecciona 275 cartas de once series de Nuka Girls y Resident Evil. Abre sobres, completa el álbum, llena los pósteres de los asentamientos e intercambia cartas repetidas. Elige texturas HD o SD y las series que prefieras. Requiere Core y al menos una colección. Solo Fallout 4 Old Gen.",
+        "paragraphs": [
+          "Colecciona 275 cartas de once series de Nuka Girls y Resident Evil. Abre sobres, completa el álbum, llena los pósteres de los asentamientos e intercambia cartas repetidas. Elige texturas HD o SD y las series que prefieras. Requiere Core y al menos una colección. Solo Fallout 4 Old Gen.",
+          "La versión 1.0.1 corrige un error de instalación en Vortex. Descarga los archivos actualizados de Core y de las colecciones en Nexus Mods. La actualización solo cambia los instaladores."
+        ]
+      },
+      "fr": {
+        "title": "Fallout 4 : K2040's Atomic Collectibles 1.0.1",
+        "excerpt": "Collectionnez 275 cartes réparties en onze séries Nuka Girls et Resident Evil. Ouvrez des paquets, complétez votre classeur, remplissez les affiches de vos colonies et échangez vos cartes en double. Choisissez les textures HD ou SD et les séries souhaitées. Core et au moins une collection sont nécessaires. Fallout 4 Old Gen uniquement.",
+        "paragraphs": [
+          "Collectionnez 275 cartes réparties en onze séries Nuka Girls et Resident Evil. Ouvrez des paquets, complétez votre classeur, remplissez les affiches de vos colonies et échangez vos cartes en double. Choisissez les textures HD ou SD et les séries souhaitées. Core et au moins une collection sont nécessaires. Fallout 4 Old Gen uniquement.",
+          "La version 1.0.1 corrige une erreur d’installation dans Vortex. Téléchargez les fichiers Core et les collections mis à jour sur Nexus Mods. Seuls les installateurs changent."
+        ]
+      }
+    },
+    "artwork": [
+      {
+        "src": "/assets/gaming/atomic-collectibles-nuka-girls.jpg",
+        "width": 1080,
+        "height": 1350,
+        "caption": {
+          "en": "Nuka Girls Series I trading card (AI-assisted artwork).",
+          "de": "Sammelkarte aus Nuka Girls, Serie I (KI-unterstützte Illustration).",
+          "pt-PT": "Carta da Série I de Nuka Girls (ilustração com auxílio de IA).",
+          "es": "Carta de la serie I de Nuka Girls (ilustración asistida por IA).",
+          "fr": "Carte Nuka Girls, série I (illustration assistée par IA)."
+        }
+      },
+      {
+        "src": "/assets/gaming/atomic-collectibles-resident-evil.jpg",
+        "width": 1080,
+        "height": 1350,
+        "caption": {
+          "en": "Resident Evil Series I trading card (AI-assisted artwork).",
+          "de": "Sammelkarte aus Resident Evil, Serie I (KI-unterstützte Illustration).",
+          "pt-PT": "Carta da Série I de Resident Evil (ilustração com auxílio de IA).",
+          "es": "Carta de la serie I de Resident Evil (ilustración asistida por IA).",
+          "fr": "Carte Resident Evil, série I (illustration assistée par IA)."
+        }
+      },
+      {
+        "src": "/assets/gaming/atomic-collectibles-exchange-machine.png",
+        "width": 1920,
+        "height": 1080,
+        "caption": {
+          "en": "The Exchange Machine in Fallout 4 (gameplay screenshot).",
+          "de": "Der Tauschautomat in Fallout 4 (Screenshot aus dem Spiel).",
+          "pt-PT": "A máquina de trocas em Fallout 4 (captura de jogo).",
+          "es": "La máquina de intercambio en Fallout 4 (captura del juego).",
+          "fr": "La machine d’échange dans Fallout 4 (capture en jeu)."
+        }
+      }
+    ]
   }
 ]
