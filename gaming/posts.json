@@ -1129,5 +1129,78 @@
         }
       }
     ]
+  },
+  {
+    "slug": "quick-attach-menu-fusion",
+    "date": "2026-12-19",
+    "mod": "quick-attach-menu-fusion",
+    "translations": {
+      "en": {
+        "title": "Fallout 4: Quick Attach Menu for Fusion 1.0",
+        "excerpt": "Swap weapon attachments in Fallout 4 without visiting a workbench. Choose from six layouts and organize each weapon’s menu in Menu Builder.",
+        "paragraphs": [
+          "The standalone release puts Menu Builder and settings in Fusion Mod Settings. Equip a weapon and press Mouse 4 to open the menu.",
+          "Tested on Old Gen 1.10.163 and Anniversary Edition 1.11.240. AE support is experimental. Install F4SE, Fusion Framework and its Address Library prerequisite, and Runtime Database for your game version. Disable any other Quick Attach Menu installation."
+        ]
+      },
+      "de": {
+        "title": "Fallout 4: Quick Attach Menu for Fusion 1.0",
+        "excerpt": "Wechsle Waffenaufsätze in Fallout 4 direkt im Spiel, ohne Werkbank. Wähle aus sechs Layouts und passe das Menü für jede Waffe im Menu Builder an.",
+        "paragraphs": [
+          "In der eigenständigen Fusion-Version findest du den Menu Builder und die Einstellungen unter Fusion Mod Settings. Rüste eine Waffe aus und öffne das Menü mit Maustaste 4.",
+          "Getestet mit Old Gen 1.10.163 und Anniversary Edition 1.11.240. Die AE-Unterstützung ist experimentell. Installiere F4SE, Fusion Framework samt benötigter Address Library und die zu deiner Spielversion passende Runtime Database. Deaktiviere andere Quick Attach Menu-Installationen."
+        ]
+      },
+      "pt-PT": {
+        "title": "Fallout 4: Quick Attach Menu for Fusion 1.0",
+        "excerpt": "Troca acessórios de armas em Fallout 4 durante o jogo, sem precisares de uma bancada. Escolhe um de seis esquemas e organiza o menu de cada arma no Menu Builder.",
+        "paragraphs": [
+          "Na edição independente para Fusion, o Menu Builder e as opções estão nas definições do Fusion. Equipa uma arma e prime o botão 4 do rato para abrir o menu.",
+          "Testado no Old Gen 1.10.163 e na Anniversary Edition 1.11.240. O suporte para AE é experimental. Instala o F4SE, o Fusion Framework com a Address Library de que necessita e a Runtime Database compatível com a tua versão do jogo. Desativa outras instalações do Quick Attach Menu."
+        ]
+      },
+      "es": {
+        "title": "Fallout 4: Quick Attach Menu for Fusion 1.0",
+        "excerpt": "Cambia accesorios de armas en Fallout 4 sin pasar por un banco de trabajo. Elige entre seis diseños y organiza el menú de cada arma en Menu Builder.",
+        "paragraphs": [
+          "Esta edición independiente integra Menu Builder y las opciones en los ajustes de Fusion. Equipa un arma y pulsa el botón 4 del ratón para abrir el menú.",
+          "Probado en Old Gen 1.10.163 y Anniversary Edition 1.11.240. La compatibilidad con AE es experimental. Instala F4SE, Fusion Framework con su requisito Address Library y la Runtime Database correspondiente a tu versión del juego. Desactiva cualquier otra instalación de Quick Attach Menu."
+        ]
+      },
+      "fr": {
+        "title": "Fallout 4 : Quick Attach Menu for Fusion 1.0",
+        "excerpt": "Changez les accessoires de vos armes dans Fallout 4 sans passer par un établi. Choisissez parmi six présentations et organisez le menu de chaque arme dans Menu Builder.",
+        "paragraphs": [
+          "Dans cette édition indépendante, Menu Builder et les options sont intégrés aux réglages de Fusion. Équipez une arme, puis appuyez sur le bouton 4 de la souris pour ouvrir le menu.",
+          "Testé sur Old Gen 1.10.163 et Anniversary Edition 1.11.240. La prise en charge d’AE est expérimentale. Installez F4SE, Fusion Framework avec sa dépendance Address Library, et la Runtime Database correspondant à votre version du jeu. Désactivez toute autre installation de Quick Attach Menu."
+        ]
+      }
+    },
+    "artwork": [
+      {
+        "src": "/assets/gaming/quick-attach-menu-fusion-promo.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": {
+          "en": "Promotional composition with Cascade, Clock and Compact Hybrid in-game menu captures.",
+          "de": "Promo-Motiv mit Ingame-Aufnahmen von Cascade, Clock und Compact Hybrid.",
+          "pt-PT": "Composição promocional com capturas de Cascade, Clock e Compact Hybrid.",
+          "es": "Composición promocional con capturas de Cascade, Clock y Compact Hybrid.",
+          "fr": "Visuel promotionnel réunissant des captures des menus Cascade, Clock et Compact Hybrid."
+        }
+      },
+      {
+        "src": "/assets/gaming/quick-attach-menu-fusion-builder.webp",
+        "width": 1920,
+        "height": 1080,
+        "caption": {
+          "en": "Menu Builder in Fusion Settings, using a gameplay capture.",
+          "de": "Menu Builder in den Fusion-Einstellungen, aufgenommen im Spiel.",
+          "pt-PT": "Menu Builder nas definições do Fusion, capturado no jogo.",
+          "es": "Menu Builder en los ajustes de Fusion, capturado en el juego.",
+          "fr": "Menu Builder dans les réglages de Fusion, à partir d’une capture en jeu."
+        }
+      }
+    ]
   }
 ]

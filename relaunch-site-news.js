@@ -35,6 +35,40 @@ window.K2040_SITE_NEWS = [
     }
   },
   {
+    "id": "gaming-quick-attach-menu-fusion",
+    "projectId": "game-projects",
+    "date": "2026-12-19",
+    "pinned": false,
+    "href": "/gaming/news/quick-attach-menu-fusion/",
+    "strings": {
+      "en": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Quick Attach Menu for Fusion 1.0",
+        "summary": "Swap weapon attachments in Fallout 4 without visiting a workbench. Choose from six layouts and organize each weapon’s menu in Menu Builder."
+      },
+      "de": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Quick Attach Menu for Fusion 1.0",
+        "summary": "Wechsle Waffenaufsätze in Fallout 4 direkt im Spiel, ohne Werkbank. Wähle aus sechs Layouts und passe das Menü für jede Waffe im Menu Builder an."
+      },
+      "pt-PT": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Quick Attach Menu for Fusion 1.0",
+        "summary": "Troca acessórios de armas em Fallout 4 durante o jogo, sem precisares de uma bancada. Escolhe um de seis esquemas e organiza o menu de cada arma no Menu Builder."
+      },
+      "es": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Quick Attach Menu for Fusion 1.0",
+        "summary": "Cambia accesorios de armas en Fallout 4 sin pasar por un banco de trabajo. Elige entre seis diseños y organiza el menú de cada arma en Menu Builder."
+      },
+      "fr": {
+        "category": "Fallout 4",
+        "title": "Fallout 4 : Quick Attach Menu for Fusion 1.0",
+        "summary": "Changez les accessoires de vos armes dans Fallout 4 sans passer par un établi. Choisissez parmi six présentations et organisez le menu de chaque arme dans Menu Builder."
+      }
+    }
+  },
+  {
     "id": "gaming-atomic-collectibles",
     "projectId": "game-projects",
     "date": "2026-12-15",
