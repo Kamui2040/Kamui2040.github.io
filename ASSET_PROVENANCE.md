@@ -12,6 +12,8 @@ The wordmark and frame identity may not be represented as an external brand's as
 
 Both public PNG exports are 320 × 64 pixels. SHA-256: `ko-fi.png` = `c95a8f14e46ec900cbac3f24f697a24b93bf648edd54b2ad5649c04196114b07`; `monero-xmr.png` = `a11fa5c4b6c752fa402af9dbb910c115d643e2a6d3a1f5a2a59d04dbc298048c`.
 
+`assets/support/patreon.png` is the matching K2040 support button for Patreon. It uses the same original frame and reads “Support me on Patreon.” The 320 × 64 PNG has SHA-256 `f4ef79a038d6c498eaa6085c3354e2564937227f7422d55d7958f89ca2a436ce`.
+
 ## Gaming website media
 
 Owner-approved promotional illustrations. The magazine compositions use existing creator-approved AI-generated cover artwork, including two optional Creation Club covers, and the approved K2040 branding. These are artwork previews, not gameplay screenshots. No game assets, source masters or mod archives are distributed.
