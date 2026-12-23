@@ -35,6 +35,40 @@ window.K2040_SITE_NEWS = [
     }
   },
   {
+    "id": "gaming-fallout-4-qam-atomic-updates",
+    "projectId": "game-projects",
+    "date": "2026-12-23",
+    "pinned": false,
+    "href": "/gaming/news/fallout-4-qam-atomic-updates/",
+    "strings": {
+      "en": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Quick Attach Menu and Atomic Collectibles updates",
+        "summary": "Quick Attach Menu for Fusion 1.1.1 and Atomic Collectibles Core 2.1.1 are available now."
+      },
+      "de": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Updates für Quick Attach Menu und Atomic Collectibles",
+        "summary": "Quick Attach Menu für Fusion 1.1.1 und Atomic Collectibles Core 2.1.1 sind jetzt verfügbar."
+      },
+      "pt-PT": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Atualizações do Quick Attach Menu e Atomic Collectibles",
+        "summary": "Quick Attach Menu for Fusion 1.1.1 e Atomic Collectibles Core 2.1.1 já estão disponíveis."
+      },
+      "es": {
+        "category": "Fallout 4",
+        "title": "Fallout 4: Actualizaciones de Quick Attach Menu y Atomic Collectibles",
+        "summary": "Quick Attach Menu for Fusion 1.1.1 y Atomic Collectibles Core 2.1.1 ya están disponibles."
+      },
+      "fr": {
+        "category": "Fallout 4",
+        "title": "Fallout 4 : Mises à jour de Quick Attach Menu et Atomic Collectibles",
+        "summary": "Quick Attach Menu for Fusion 1.1.1 et Atomic Collectibles Core 2.1.1 sont disponibles."
+      }
+    }
+  },
+  {
     "id": "gaming-quick-attach-menu-fusion",
     "projectId": "game-projects",
     "date": "2026-12-19",

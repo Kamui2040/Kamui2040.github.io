@@ -1202,5 +1202,69 @@
         }
       }
     ]
+  },
+  {
+    "slug": "fallout-4-qam-atomic-updates",
+    "date": "2026-12-23",
+    "mod": "quick-attach-menu-fusion",
+    "translations": {
+      "en": {
+        "title": "Fallout 4: Quick Attach Menu and Atomic Collectibles updates",
+        "excerpt": "Quick Attach Menu for Fusion 1.1.1 and Atomic Collectibles Core 2.1.1 are available now.",
+        "paragraphs": [
+          "Version 1.1.1 improves shortcut capture and localized key labels, speeds up category filtering and allows additional compatible runtimes to attempt startup. Previously tested on Old Gen 1.10.163 and Anniversary Edition 1.11.240. Other versions are experimental. Install matching F4SE, Fusion Framework with Address Library, and Runtime Database. Disable other Quick Attach Menu installations.",
+          "Core 2.1.1 expands experimental FusionUI and FusionHUD compatibility. Previously tested on Old Gen 1.10.163 and Anniversary Edition 1.11.240. Other versions are experimental; the Native Binder retains its previous runtime support. Update the Core only and keep your existing collection assets."
+        ]
+      },
+      "de": {
+        "title": "Fallout 4: Updates für Quick Attach Menu und Atomic Collectibles",
+        "excerpt": "Quick Attach Menu für Fusion 1.1.1 und Atomic Collectibles Core 2.1.1 sind jetzt verfügbar.",
+        "paragraphs": [
+          "Version 1.1.1 verbessert Tastenkürzel und lokalisierte Tastenbeschriftungen, beschleunigt den Kategoriefilter und lässt weitere kompatible Spielversionen zu. Zuvor getestet mit Old Gen 1.10.163 und Anniversary Edition 1.11.240. Andere Versionen sind experimentell. Installiere passende Versionen von F4SE, Fusion Framework mit Address Library und Runtime Database. Deaktiviere andere Quick Attach Menu-Installationen.",
+          "Core 2.1.1 erweitert die experimentelle FusionUI- und FusionHUD-Kompatibilität. Zuvor getestet mit Old Gen 1.10.163 und Anniversary Edition 1.11.240. Andere Versionen sind experimentell; die bisherige Kompatibilität des Native Binders bleibt erhalten. Aktualisiere nur den Core und behalte die vorhandenen Sammlungsdateien."
+        ]
+      },
+      "pt-PT": {
+        "title": "Fallout 4: Atualizações do Quick Attach Menu e Atomic Collectibles",
+        "excerpt": "Quick Attach Menu for Fusion 1.1.1 e Atomic Collectibles Core 2.1.1 já estão disponíveis.",
+        "paragraphs": [
+          "A versão 1.1.1 melhora os atalhos e as legendas localizadas das teclas, acelera o filtro de categorias e permite tentar iniciar noutras versões compatíveis. Testado anteriormente no Old Gen 1.10.163 e na Anniversary Edition 1.11.240. Outras versões são experimentais. Instala versões compatíveis de F4SE, Fusion Framework com Address Library e Runtime Database. Desativa outras instalações do Quick Attach Menu.",
+          "O Core 2.1.1 amplia a compatibilidade experimental com FusionUI e FusionHUD. Testado anteriormente no Old Gen 1.10.163 e na Anniversary Edition 1.11.240. Outras versões são experimentais; o álbum nativo mantém a compatibilidade anterior. Atualiza apenas o Core e mantém os ficheiros das coleções."
+        ]
+      },
+      "es": {
+        "title": "Fallout 4: Actualizaciones de Quick Attach Menu y Atomic Collectibles",
+        "excerpt": "Quick Attach Menu for Fusion 1.1.1 y Atomic Collectibles Core 2.1.1 ya están disponibles.",
+        "paragraphs": [
+          "La versión 1.1.1 mejora los atajos y las etiquetas localizadas de teclas, acelera el filtro de categorías y permite intentar iniciar otras versiones compatibles. Probado anteriormente en Old Gen 1.10.163 y Anniversary Edition 1.11.240. Otras versiones son experimentales. Instala las versiones compatibles de F4SE, Fusion Framework con Address Library y Runtime Database. Desactiva otras instalaciones de Quick Attach Menu.",
+          "Core 2.1.1 amplía la compatibilidad experimental con FusionUI y FusionHUD. Probado anteriormente en Old Gen 1.10.163 y Anniversary Edition 1.11.240. Otras versiones son experimentales; el álbum nativo conserva su compatibilidad anterior. Actualiza solo el núcleo y conserva los archivos de las colecciones."
+        ]
+      },
+      "fr": {
+        "title": "Fallout 4 : Mises à jour de Quick Attach Menu et Atomic Collectibles",
+        "excerpt": "Quick Attach Menu for Fusion 1.1.1 et Atomic Collectibles Core 2.1.1 sont disponibles.",
+        "paragraphs": [
+          "La version 1.1.1 améliore les raccourcis et les libellés de touches localisés, accélère le filtre de catégories et permet de tenter le démarrage sur d’autres versions compatibles. Testé auparavant sur Old Gen 1.10.163 et Anniversary Edition 1.11.240. Les autres versions sont expérimentales. Installe des versions compatibles de F4SE, Fusion Framework avec Address Library et Runtime Database. Désactive les autres installations de Quick Attach Menu.",
+          "Core 2.1.1 élargit la compatibilité expérimentale avec FusionUI et FusionHUD. Testé auparavant sur Old Gen 1.10.163 et Anniversary Edition 1.11.240. Les autres versions sont expérimentales ; le classeur natif conserve sa compatibilité précédente. Mets à jour uniquement le Core et conserve les fichiers de collection."
+        ]
+      }
+    },
+    "artwork": [
+      {
+        "src": "/assets/gaming/fallout4-qam-atomic-updates.jpg",
+        "width": 1080,
+        "height": 1350,
+        "caption": {
+          "en": "Announcement card for Quick Attach Menu for Fusion 1.1.1 and Atomic Collectibles Core 2.1.1.",
+          "de": "Ankündigung für Quick Attach Menu für Fusion 1.1.1 und Atomic Collectibles Core 2.1.1.",
+          "pt-PT": "Cartaz de anúncio de Quick Attach Menu for Fusion 1.1.1 e Atomic Collectibles Core 2.1.1.",
+          "es": "Cartel de anuncio de Quick Attach Menu for Fusion 1.1.1 y Atomic Collectibles Core 2.1.1.",
+          "fr": "Visuel d’annonce de Quick Attach Menu for Fusion 1.1.1 et Atomic Collectibles Core 2.1.1."
+        }
+      }
+    ],
+    "also_covers": [
+      "atomic-collectibles"
+    ]
   }
 ]

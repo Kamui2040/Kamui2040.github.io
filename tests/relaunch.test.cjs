@@ -644,3 +644,25 @@ test("Workshop poster roundup includes every confirmed mod and locale",()=>{
  assert.equal(post.artwork.length,3);
  assert.equal(JSON.parse(file("gaming/catalog.json")).mods.filter(m=>m.feature_post===post.slug).length,0);
 });
+
+test("QAM and Atomic Collectibles update preserves release histories and links both mods",()=>{
+ const mods=JSON.parse(file("gaming/catalog.json")).mods;
+ const qam=mods.find(m=>m.slug==="quick-attach-menu-fusion");
+ const atomic=mods.find(m=>m.slug==="atomic-collectibles");
+ assert.deepEqual(qam.changelog.map(r=>r.version),["1.1.1","1.1","1.0"]);
+ assert.deepEqual(atomic.changelog.map(r=>r.version),["2.1.1","2.1","2.0","1.0.1","1.0"]);
+ assert.match(qam.changelog[0].text,/runtime layouts/);
+ assert.match(atomic.changelog[0].text,/Core-only update/);
+ const post=JSON.parse(file("gaming/posts.json")).find(p=>p.slug==="fallout-4-qam-atomic-updates");
+ assert.equal(post.mod,qam.slug);assert.deepEqual(post.also_covers,[atomic.slug]);
+ for(const locale of Object.keys(translations)){
+  const copy=post.translations[locale];
+  assert.ok(copy.excerpt.includes("1.1.1")&&copy.excerpt.includes("2.1.1"));
+  assert.ok(copy.paragraphs[0].includes("1.1.1")&&copy.paragraphs[1].includes("2.1.1"));
+ }
+ assert.equal(post.artwork.length,1);
+ for(const m of [qam,atomic]){
+  assert.notEqual(m.feature_post,post.slug);
+  assert.ok(file("gaming/news/fallout-4-qam-atomic-updates/index.html").includes('href="'+m.nexus+'"'));
+ }
+});
