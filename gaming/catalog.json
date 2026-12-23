@@ -1079,32 +1079,32 @@
       "title": "K2040's Atomic Collectibles",
       "nexus": "https://www.nexusmods.com/fallout4/mods/112629",
       "description": {
-        "en": "Collect 275 trading cards across 11 Nuka Girls and Resident Evil series. Open packs, complete your Binder, fill settlement posters and trade duplicate cards. Choose HD or SD artwork and the series you want. Core and at least one collection are required. Fallout 4 Old Gen only.",
-        "de": "Sammle 275 Karten aus elf Nuka-Girls- und Resident-Evil-Serien. Öffne Kartenpackungen, vervollständige dein Sammelalbum, bestücke Siedlungsposter und tausche doppelte Karten. Wähle HD oder SD und deine gewünschten Serien. Core und mindestens eine Sammlung sind erforderlich. Nur für Fallout 4 Old Gen.",
-        "pt-PT": "Coleciona 275 cartas de onze séries de Nuka Girls e Resident Evil. Abre pacotes, completa o álbum, preenche cartazes nas povoações e troca cartas repetidas. Escolhe texturas HD ou SD e as séries que preferires. Requer o Core e pelo menos uma coleção. Apenas Fallout 4 Old Gen.",
-        "es": "Colecciona 275 cartas de once series de Nuka Girls y Resident Evil. Abre sobres, completa el álbum, llena los pósteres de los asentamientos e intercambia cartas repetidas. Elige texturas HD o SD y las series que prefieras. Requiere Core y al menos una colección. Solo Fallout 4 Old Gen.",
-        "fr": "Collectionnez 275 cartes réparties en onze séries Nuka Girls et Resident Evil. Ouvrez des paquets, complétez votre classeur, remplissez les affiches de vos colonies et échangez vos cartes en double. Choisissez les textures HD ou SD et les séries souhaitées. Core et au moins une collection sont nécessaires. Fallout 4 Old Gen uniquement."
+        "en": "Collect 275 trading cards across 11 Nuka Girls and Resident Evil series. Open packs, complete your Binder, fill settlement posters and trade duplicate cards. Choose HD or SD artwork and the series you want. Core and at least one collection are required.",
+        "de": "Sammle 275 Karten aus elf Nuka-Girls- und Resident-Evil-Serien. Öffne Kartenpackungen, vervollständige dein Sammelalbum, bestücke Siedlungsposter und tausche doppelte Karten. Wähle HD oder SD und deine gewünschten Serien. Core und mindestens eine Sammlung sind erforderlich.",
+        "pt-PT": "Coleciona 275 cartas de onze séries de Nuka Girls e Resident Evil. Abre pacotes, completa o álbum, preenche cartazes nas povoações e troca cartas repetidas. Escolhe texturas HD ou SD e as séries que preferires. Requer o Core e pelo menos uma coleção.",
+        "es": "Colecciona 275 cartas de once series de Nuka Girls y Resident Evil. Abre sobres, completa el álbum, llena los pósteres de los asentamientos e intercambia cartas repetidas. Elige texturas HD o SD y las series que prefieras. Requiere Core y al menos una colección.",
+        "fr": "Collectionnez 275 cartes réparties en onze séries Nuka Girls et Resident Evil. Ouvrez des paquets, complétez votre classeur, remplissez les affiches de vos colonies et échangez vos cartes en double. Choisissez les textures HD ou SD et les séries souhaitées. Core et au moins une collection sont nécessaires."
       },
       "overview": {
         "en": [
-          "Collect 275 trading cards across 11 Nuka Girls and Resident Evil series. Open packs, complete your Binder, fill settlement posters and trade duplicate cards. Choose HD or SD artwork and the series you want. Core and at least one collection are required. Fallout 4 Old Gen only.",
-          "Version 1.0.1 fixes an installer error in Vortex. Download the updated Core and collection files from Nexus Mods. This update changes the installers only."
+          "Collect 275 trading cards across 11 Nuka Girls and Resident Evil series. Open packs, complete your Binder, fill settlement posters and trade duplicate cards. Choose HD or SD artwork and the series you want. Core and at least one collection are required.",
+          "Core 2.1.1 expands experimental FusionUI and FusionHUD compatibility. Previously tested on Old Gen 1.10.163 and Anniversary Edition 1.11.240. Other versions are experimental; the Native Binder retains its previous runtime support. Update the Core only and keep your existing collection assets."
         ],
         "de": [
-          "Sammle 275 Karten aus elf Nuka-Girls- und Resident-Evil-Serien. Öffne Kartenpackungen, vervollständige dein Sammelalbum, bestücke Siedlungsposter und tausche doppelte Karten. Wähle HD oder SD und deine gewünschten Serien. Core und mindestens eine Sammlung sind erforderlich. Nur für Fallout 4 Old Gen.",
-          "Version 1.0.1 behebt einen Installerfehler in Vortex. Lade die aktualisierten Core- und Sammlungsdateien bei Nexus Mods herunter. Das Update betrifft nur die Installer."
+          "Sammle 275 Karten aus elf Nuka-Girls- und Resident-Evil-Serien. Öffne Kartenpackungen, vervollständige dein Sammelalbum, bestücke Siedlungsposter und tausche doppelte Karten. Wähle HD oder SD und deine gewünschten Serien. Core und mindestens eine Sammlung sind erforderlich.",
+          "Core 2.1.1 erweitert die experimentelle FusionUI- und FusionHUD-Kompatibilität. Zuvor getestet mit Old Gen 1.10.163 und Anniversary Edition 1.11.240. Andere Versionen sind experimentell; die bisherige Kompatibilität des Native Binders bleibt erhalten. Aktualisiere nur den Core und behalte die vorhandenen Sammlungsdateien."
         ],
         "pt-PT": [
-          "Coleciona 275 cartas de onze séries de Nuka Girls e Resident Evil. Abre pacotes, completa o álbum, preenche cartazes nas povoações e troca cartas repetidas. Escolhe texturas HD ou SD e as séries que preferires. Requer o Core e pelo menos uma coleção. Apenas Fallout 4 Old Gen.",
-          "A versão 1.0.1 corrige um erro de instalação no Vortex. Descarrega os ficheiros atualizados do Core e das coleções no Nexus Mods. A atualização altera apenas os instaladores."
+          "Coleciona 275 cartas de onze séries de Nuka Girls e Resident Evil. Abre pacotes, completa o álbum, preenche cartazes nas povoações e troca cartas repetidas. Escolhe texturas HD ou SD e as séries que preferires. Requer o Core e pelo menos uma coleção.",
+          "O Core 2.1.1 amplia a compatibilidade experimental com FusionUI e FusionHUD. Testado anteriormente no Old Gen 1.10.163 e na Anniversary Edition 1.11.240. Outras versões são experimentais; o álbum nativo mantém a compatibilidade anterior. Atualiza apenas o Core e mantém os ficheiros das coleções."
         ],
         "es": [
-          "Colecciona 275 cartas de once series de Nuka Girls y Resident Evil. Abre sobres, completa el álbum, llena los pósteres de los asentamientos e intercambia cartas repetidas. Elige texturas HD o SD y las series que prefieras. Requiere Core y al menos una colección. Solo Fallout 4 Old Gen.",
-          "La versión 1.0.1 corrige un error de instalación en Vortex. Descarga los archivos actualizados de Core y de las colecciones en Nexus Mods. La actualización solo cambia los instaladores."
+          "Colecciona 275 cartas de once series de Nuka Girls y Resident Evil. Abre sobres, completa el álbum, llena los pósteres de los asentamientos e intercambia cartas repetidas. Elige texturas HD o SD y las series que prefieras. Requiere Core y al menos una colección.",
+          "Core 2.1.1 amplía la compatibilidad experimental con FusionUI y FusionHUD. Probado anteriormente en Old Gen 1.10.163 y Anniversary Edition 1.11.240. Otras versiones son experimentales; el álbum nativo conserva su compatibilidad anterior. Actualiza solo el núcleo y conserva los archivos de las colecciones."
         ],
         "fr": [
-          "Collectionnez 275 cartes réparties en onze séries Nuka Girls et Resident Evil. Ouvrez des paquets, complétez votre classeur, remplissez les affiches de vos colonies et échangez vos cartes en double. Choisissez les textures HD ou SD et les séries souhaitées. Core et au moins une collection sont nécessaires. Fallout 4 Old Gen uniquement.",
-          "La version 1.0.1 corrige une erreur d’installation dans Vortex. Téléchargez les fichiers Core et les collections mis à jour sur Nexus Mods. Seuls les installateurs changent."
+          "Collectionnez 275 cartes réparties en onze séries Nuka Girls et Resident Evil. Ouvrez des paquets, complétez votre classeur, remplissez les affiches de vos colonies et échangez vos cartes en double. Choisissez les textures HD ou SD et les séries souhaitées. Core et au moins une collection sont nécessaires.",
+          "Core 2.1.1 élargit la compatibilité expérimentale avec FusionUI et FusionHUD. Testé auparavant sur Old Gen 1.10.163 et Anniversary Edition 1.11.240. Les autres versions sont expérimentales ; le classeur natif conserve sa compatibilité précédente. Mets à jour uniquement le Core et conserve les fichiers de collection."
         ]
       },
       "images": [],
@@ -1115,6 +1115,18 @@
         "height": 720
       },
       "changelog": [
+        {
+          "version": "2.1.1",
+          "text": "Expanded experimental FusionUI and FusionHUD compatibility to additional Fallout 4 versions using Runtime Database. The Native Binder retains its previous runtime support. Existing settings, cards, gameplay and distribution are unchanged. Core-only update. Keep your existing artwork, community kit and sample."
+        },
+        {
+          "version": "2.1",
+          "text": "Added Anniversary Edition 1.11.240 support alongside Old Gen 1.10.163 in one Core installer. Updated FusionUI integration for compatible newer Fusion Framework releases. Improved the Fusion settings page: settings load during gameplay and pending changes remain visible until applied. Clarified eligible loot and drop-rate settings: 100% applies to matching newly generated inventories, not every container or enemy. Improved settings validation, menu recovery, registry lookups and stability. Moved Collector Log and Binder recipes into the Collectibles category at chemistry stations. Core-only update: keep the existing 2.0 asset packs, community kit and sample. Reinstall Core with your previous selections."
+        },
+        {
+          "version": "2.0",
+          "text": "Consolidated Core and all official collection installers into one download, with independent SD/HD asset packs. Core and assets can be installed in either order. Select All series or individual series manually; install the matching assets before playing. Clear vanilla manual installation presets and exact plugin/load-order instructions, with manual upgrade instructions. All installer choices are manual, without dependency or previous-installation detection. FusionHUD workshop grouping is a separate opt-in. Reign of the Tyrants remains optional and neither patch choice is recommended. Vendor distribution remains limited to Diamond City Surplus (Myrna and Percy) and Daisy's Discounts (Daisy). Corrected malformed DDS texture headers in Core, all four asset packs and the Community Sample without recompressing artwork. Clarified FusionUI Binder JPGs, updated the creator guide and kept the community expansion registration contract unchanged. Old Gen 1.10.163 only; plugin filenames, record IDs, scripts, artwork and existing gameplay balance are unchanged. Upgrading from 1.0/1.0.1 requires a one-time download of the corrected 2.0 assets. Future gameplay-only updates do not require new asset downloads."
+        },
         {
           "version": "1.0.1",
           "text": "Version 1.0.1 fixes an installer error in Vortex. Download the updated Core and collection files from Nexus Mods. This update changes the installers only."
@@ -1141,27 +1153,27 @@
         "en": [
           "Swap weapon attachments in Fallout 4 without visiting a workbench. Choose from six layouts and organize each weapon’s menu in Menu Builder.",
           "The standalone release puts Menu Builder and settings in Fusion Mod Settings. Equip a weapon and press Mouse 4 to open the menu.",
-          "Tested on Old Gen 1.10.163 and Anniversary Edition 1.11.240. AE support is experimental. Install F4SE, Fusion Framework and its Address Library prerequisite, and Runtime Database for your game version. Disable any other Quick Attach Menu installation."
+          "Version 1.1.1 improves shortcut capture and localized key labels, speeds up category filtering and allows additional compatible runtimes to attempt startup. Previously tested on Old Gen 1.10.163 and Anniversary Edition 1.11.240. Other versions are experimental. Install matching F4SE, Fusion Framework with Address Library, and Runtime Database. Disable other Quick Attach Menu installations."
         ],
         "de": [
           "Wechsle Waffenaufsätze in Fallout 4 direkt im Spiel, ohne Werkbank. Wähle aus sechs Layouts und passe das Menü für jede Waffe im Menu Builder an.",
           "In der eigenständigen Fusion-Version findest du den Menu Builder und die Einstellungen unter Fusion Mod Settings. Rüste eine Waffe aus und öffne das Menü mit Maustaste 4.",
-          "Getestet mit Old Gen 1.10.163 und Anniversary Edition 1.11.240. Die AE-Unterstützung ist experimentell. Installiere F4SE, Fusion Framework samt benötigter Address Library und die zu deiner Spielversion passende Runtime Database. Deaktiviere andere Quick Attach Menu-Installationen."
+          "Version 1.1.1 verbessert Tastenkürzel und lokalisierte Tastenbeschriftungen, beschleunigt den Kategoriefilter und lässt weitere kompatible Spielversionen zu. Zuvor getestet mit Old Gen 1.10.163 und Anniversary Edition 1.11.240. Andere Versionen sind experimentell. Installiere passende Versionen von F4SE, Fusion Framework mit Address Library und Runtime Database. Deaktiviere andere Quick Attach Menu-Installationen."
         ],
         "pt-PT": [
           "Troca acessórios de armas em Fallout 4 durante o jogo, sem precisares de uma bancada. Escolhe um de seis esquemas e organiza o menu de cada arma no Menu Builder.",
           "Na edição independente para Fusion, o Menu Builder e as opções estão nas definições do Fusion. Equipa uma arma e prime o botão 4 do rato para abrir o menu.",
-          "Testado no Old Gen 1.10.163 e na Anniversary Edition 1.11.240. O suporte para AE é experimental. Instala o F4SE, o Fusion Framework com a Address Library de que necessita e a Runtime Database compatível com a tua versão do jogo. Desativa outras instalações do Quick Attach Menu."
+          "A versão 1.1.1 melhora os atalhos e as legendas localizadas das teclas, acelera o filtro de categorias e permite tentar iniciar noutras versões compatíveis. Testado anteriormente no Old Gen 1.10.163 e na Anniversary Edition 1.11.240. Outras versões são experimentais. Instala versões compatíveis de F4SE, Fusion Framework com Address Library e Runtime Database. Desativa outras instalações do Quick Attach Menu."
         ],
         "es": [
           "Cambia accesorios de armas en Fallout 4 sin pasar por un banco de trabajo. Elige entre seis diseños y organiza el menú de cada arma en Menu Builder.",
           "Esta edición independiente integra Menu Builder y las opciones en los ajustes de Fusion. Equipa un arma y pulsa el botón 4 del ratón para abrir el menú.",
-          "Probado en Old Gen 1.10.163 y Anniversary Edition 1.11.240. La compatibilidad con AE es experimental. Instala F4SE, Fusion Framework con su requisito Address Library y la Runtime Database correspondiente a tu versión del juego. Desactiva cualquier otra instalación de Quick Attach Menu."
+          "La versión 1.1.1 mejora los atajos y las etiquetas localizadas de teclas, acelera el filtro de categorías y permite intentar iniciar otras versiones compatibles. Probado anteriormente en Old Gen 1.10.163 y Anniversary Edition 1.11.240. Otras versiones son experimentales. Instala las versiones compatibles de F4SE, Fusion Framework con Address Library y Runtime Database. Desactiva otras instalaciones de Quick Attach Menu."
         ],
         "fr": [
           "Changez les accessoires de vos armes dans Fallout 4 sans passer par un établi. Choisissez parmi six présentations et organisez le menu de chaque arme dans Menu Builder.",
           "Dans cette édition indépendante, Menu Builder et les options sont intégrés aux réglages de Fusion. Équipez une arme, puis appuyez sur le bouton 4 de la souris pour ouvrir le menu.",
-          "Testé sur Old Gen 1.10.163 et Anniversary Edition 1.11.240. La prise en charge d’AE est expérimentale. Installez F4SE, Fusion Framework avec sa dépendance Address Library, et la Runtime Database correspondant à votre version du jeu. Désactivez toute autre installation de Quick Attach Menu."
+          "La version 1.1.1 améliore les raccourcis et les libellés de touches localisés, accélère le filtre de catégories et permet de tenter le démarrage sur d’autres versions compatibles. Testé auparavant sur Old Gen 1.10.163 et Anniversary Edition 1.11.240. Les autres versions sont expérimentales. Installe des versions compatibles de F4SE, Fusion Framework avec Address Library et Runtime Database. Désactive les autres installations de Quick Attach Menu."
         ]
       },
       "images": [],
@@ -1172,6 +1184,14 @@
         "height": 1080
       },
       "changelog": [
+        {
+          "version": "1.1.1",
+          "text": "Improved shortcut capture for modifier combinations and non-US keyboard layouts. Display localized shortcut labels, including German umlauts, when the keyboard layout provides them. Optimized the global category filter without changing saved hidden categories. Improved Fusion 3.x compatibility. Optional refresh support no longer prevents QAM from starting when the core requirements are available. Removed the exact Next-Gen version restriction and allowed additional recognized runtime layouts to attempt startup when the required frameworks and capabilities are available."
+        },
+        {
+          "version": "1.1",
+          "text": "Added a searchable global category filter to Menu Builder. Search tolerates typos, and selected categories are hidden across all weapons. Fixed Close after applying so the menu closes after a successful attachment change. Kept the loaded ammo count on Old Gen when the weapon refreshes after the menu closes automatically. Added optional experimental weapon model refresh on Anniversary Edition 1.11.240. It re-equips the weapon without refilling the magazine."
+        },
         {
           "version": "1.0",
           "text": "Moves Quick Attach Menu and Menu Builder into Fusion Mod Settings. Includes six in-game attachment layouts and per-weapon menu organization."

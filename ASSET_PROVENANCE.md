@@ -172,3 +172,9 @@ Owner-approved promotional compositions with AI-assisted Nuka Girls and Resident
 - `assets/gaming/atomic-collectibles-nuka-girls.jpg` — 1080 × 1350; SHA-256 `9e988fdac1c24a63e9d83893b89dfbd741c8d80a23b2425b7d1484e715668dfb`.
 - `assets/gaming/atomic-collectibles-resident-evil.jpg` — 1080 × 1350; SHA-256 `d9544d9cf8b8e3b699d11c1f0efb01b360cdb38640cd63c36e04d4d0c3ecb023`.
 - `assets/gaming/atomic-collectibles-exchange-machine.png` — 1920 × 1080; SHA-256 `397689616e3a967e87b0120ac83a85e311f529d9d49a356eedde12e503751f8d`.
+
+## Fallout 4 combined mod update (2026-12-23)
+
+Owner-approved generic announcement card, composed from the existing monochrome Vault 111 backdrop, approved K2040 frame and wordmark. No gameplay screenshot or new artwork.
+
+- `assets/gaming/fallout4-qam-atomic-updates.jpg` — 1080 × 1350; SHA-256 `3d446da78cfff017c2cdff6f39ac43f54ab9a8164069313618a9cf29effd9fc7`.
